@@ -1,6 +1,32 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48cXZpIHB5bmZmPSJlYmoiPg0KCTxxdmkgcHluZmY9InBieS1reS0xMiB6by0zMCI+ICAgICANCgkJPHF2aSBweW5mZj0icG5lcSBwbmVxLWZnbmd2Zmd2cGYgdS0xMDAiPiANCgkJCTxxdmkgcHluZmY9InBuZXEtb2JxbCIgZmdseXI9ImNucXF2YXQ6IDEuMjVlcnogIXZ6Y2JlZ25hZyI+DQoJCQkJPHU1IHB5bmZmPSJwbmVxLWd2Z3lyIHNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iPkFyaiA8P2N1YyBycHViICRjbnRyX2d2Z3lyID8+PC91NT4NCgkJCQk8c2JleiBweW5mZj0iaHYgdGV2cSBycHBfc2JleiIgdnE9InNiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iIG5wZ3ZiYT0id25pbmZwZXZjZzpjYmZnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+KCkiPg0KCQkJCQk8P2N1YyANCgkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleigndXZxcXJhJywnJywic2Jlel8iLiR6cmd1YnF2cSwkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX2dieHJhX2FuenIoKSwkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX3VuZnUoKSk7DQoJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEsJ2puZXJ1Ymhmcl92cScsJycpOw0KCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdncmtnJywnSm5lcnViaGZyIFBicXInLCJzYmV6XyIuJHpyZ3VicXZxLCdqbmVydWJoZnJfcGJxcicsJycsJycsJycpOw0KCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdncmtnJywnSm5lcnViaGZyIEFuenInLCJzYmV6XyIuJHpyZ3VicXZxLCdqbmVydWJoZnJfYW56cicsJycsJycsJycpOw0KCQkJCQkJDQoJCQkJCT8+CQ0KCQkJCTwvc2Jlej4NCgkJCQk8b2U+CQ0KCQkJCTxxdmkgcHluZmY9Imh2IHRldnEgc2JleiI+DQoJCQkJCTxxdmkgcHluZmY9ImViaiBzdnJ5cSI+DQoJCQkJCQk8cXZpIHB5bmZmPSJnanJ5aXIganZxciBwYnloemEiPg0KCQkJCQkJCTxvaGdnYmEgZ2xjcj0ib2hnZ2JhIiBweW5mZj0ib2dhIG9nYS1maHBwcmZmIiBiYXB5dnB4PSJmbmlyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+KCkiPg0KCQkJCQkJCQk8diBweW5mZj0ic24gc24tZm5pciI+PC92PiBGbmlyDQoJCQkJCQkJPC9vaGdnYmE+DQoJCQkJCQkJDQoJCQkJCQkJPG9oZ2diYSBnbGNyPSJvaGdnYmEiIHB5bmZmPSJvZ2Egb2dhLXZhc2IiIGJhcHl2cHg9InBuYXByeV88P2N1YyBycHViICR6cmd1YnF2cSA/PigpIj4NCgkJCQkJCQkJPHYgcHluZmY9InNuIHNuLW5lZWJqLXlyc2ciPjwvdj4gT25weA0KCQkJCQkJCTwvb2hnZ2JhPg0KCQkJCQkJPC9xdmk+DQoJCQkJCTwvcXZpPg0KCQkJCTwvcXZpPg0KCQkJPC9xdmk+DQoJCTwvcXZpPiAgIA0KCTwvcXZpPg0KPC9xdmk+";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<div class="row">
+	<div class="col-xl-12 mb-30">     
+		<div class="card card-statistics h-100"> 
+			<div class="card-body" style="padding: 1.25rem !important">
+				<h5 class="card-title form_title_<?php echo $methodid ?>">New <?php echo $page_title ?></h5>
+				<form class="ui grid ecc_form" id="form_<?php echo $methodid ?>" action="javascript:post_<?php echo $methodid ?>()">
+					<?php 
+						$this->ecc_library->form('hidden','',"form_".$methodid,$this->security->get_csrf_token_name(),$this->security->get_csrf_hash());
+						$this->ecc_library->form('hidden','',"form_".$methodid,'warehouse_id','');
+						$this->ecc_library->form('text','Warehouse Code',"form_".$methodid,'warehouse_code','','','');
+						$this->ecc_library->form('text','Warehouse Name',"form_".$methodid,'warehouse_name','','','');
+						
+					?>	
+				</form>
+				<br>	
+				<div class="ui grid form">
+					<div class="row field">
+						<div class="twelve wide column">
+							<button type="button" class="btn btn-success" onclick="save_<?php echo $methodid ?>()">
+								<i class="fa fa-save"></i> Save
+							</button>
+							
+							<button type="button" class="btn btn-info" onclick="cancel_<?php echo $methodid ?>()">
+								<i class="fa fa-arrow-left"></i> Back
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>   
+	</div>
+</div>

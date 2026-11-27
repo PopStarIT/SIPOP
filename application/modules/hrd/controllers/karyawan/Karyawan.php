@@ -176,10 +176,10 @@ Class Karyawan extends CI_Controller {
 		$dashboard_table = array();
 		
 		$nav_button = array();
-		$nav_button[] = array('method_id' => 1017,'title' => 'Add', 'icon' => 'fa fa-plus', 'load' => 'karyawan/function_add');
-		$nav_button[] = array('method_id' => 1018,'title' => 'Edit', 'icon' => 'fa fa-pencil', 'load' => 'karyawan/function_edit');
-		$nav_button[] = array('method_id' => 1019,'title' => 'Delete', 'icon' => 'fa fa-trash-o', 'load' => 'karyawan/function_delete');
-		$nav_button[] = array('method_id' => 1074,'title' => 'Upload Excel', 'icon' => 'fa fa-upload', 'load' => 'karyawan/function_upload');
+		$nav_button[] = array('method_id' => 781017,'title' => 'Add', 'icon' => 'fa fa-plus', 'load' => 'karyawan/function_add');
+		$nav_button[] = array('method_id' => 781018,'title' => 'Edit', 'icon' => 'fa fa-pencil', 'load' => 'karyawan/function_edit');
+		$nav_button[] = array('method_id' => 781019,'title' => 'Delete', 'icon' => 'fa fa-trash-o', 'load' => 'karyawan/function_delete');
+		$nav_button[] = array('method_id' => 781074,'title' => 'Upload Excel', 'icon' => 'fa fa-upload', 'load' => 'karyawan/function_upload');
 			
 		//$nav_button[] = array('method_id' => 149,'title' => 'Add Employee', 'icon' => 'fa fa-plus', 'load' => 'purchase_order/function_add_from_request');
 		//$nav_button[] = array('method_id' => 142,'title' => 'Edit', 'icon' => 'fa fa-pencil', 'load' => 'purchase_order/function_edit');
@@ -476,7 +476,7 @@ Class Karyawan extends CI_Controller {
 		$return['valid'] = false;
 		$return['status_code'] = 501;
 		$return['message'] = "Internal Server Error";
-		
+		//var_dump($karyawan_id);die();	
 		if(count($_POST) > 0){
 			//--cek apakah proses edit atau add -------------
 			$this->load->model('main');

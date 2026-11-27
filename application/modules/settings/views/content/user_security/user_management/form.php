@@ -1,6 +1,59 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48cXZpIHB5bmZmPSJlYmoiPg0KCTxxdmkgcHluZmY9InBieS1reS0xMiB6by0zMCI+ICAgICANCgkJPHF2aSBweW5mZj0icG5lcSBwbmVxLWZnbmd2Zmd2cGYgdS0xMDAiPiANCgkJCTxxdmkgcHluZmY9InBuZXEtb2JxbCIgZmdseXI9ImNucXF2YXQ6IDEuMjVlcnogIXZ6Y2JlZ25hZyI+DQoJCQkJPHU1IHB5bmZmPSJwbmVxLWd2Z3lyIHNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iPjw/Y3VjIHJwdWIgJGNudHJfZ3ZneXIgPz48L3U1Pg0KCQkJCTxzYmV6IHB5bmZmPSJodiB0ZXZxIHJwcF9zYmV6IiB2cT0ic2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/PiIgbnBndmJhPSJ3bmluZnBldmNnOmNiZmdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4oKSI+DQoJCQkJCTw/Y3VjIA0KCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCd1dnFxcmEnLCcnLCJzYmV6XyIuJHpyZ3VicXZxLCRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfZ2J4cmFfYW56cigpLCRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfdW5mdSgpKTsNCgkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleigndXZxcXJhJywnJywic2Jlel8iLiR6cmd1YnF2cSwnaGZyZV92cScsJycpOw0KCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdncmtnJywnSGZyZWFuenInLCJzYmV6XyIuJHpyZ3VicXZxLCdoZnJlYW56cicsJycsJycsJycpOw0KCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdjbmZmamJlcScsJ0NuZmZqYmVxJywic2Jlel8iLiR6cmd1YnF2cSwnY25mZmpiZXEnLCcnLCcnLCcnKTsNCgkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignY25mZmpiZXEnLCdQYmFzdmV6IENuZmZqYmVxJywic2Jlel8iLiR6cmd1YnF2cSwncGJhc3Zlel9jbmZmamJlcScsJycsJycsJycpOw0KCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdncmtnJywnQW56cicsInNiZXpfIi4kenJndWJxdnEsJ2FuenInLCcnLCcnLCcnKTsNCgkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignZ3JrZycsJ1J6bnZ5Jywic2Jlel8iLiR6cmd1YnF2cSwncnpudnknLCcnLCcnLCcnKTsNCgkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignZ3JrZycsJ0N1YmFyJywic2Jlel8iLiR6cmd1YnF2cSwnY3ViYXInLCcnLCcnLCcnKTsNCgkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignZnJ5cnBnJywnRnJwaGV2Z2wgRWJ5cicsInNiZXpfIi4kenJndWJxdnEsJ2VieXJfdnEnLCcnLCcnLCdmcnBoZXZnbF9lYnlyJyk7DQoJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ2ZyeXJwZycsJ0hmcmUgRmduZ2hmJywic2Jlel8iLiR6cmd1YnF2cSwnaGZyZV9mZ25naGZfdnEnLCcnLCcnLCdoZnJlX2ZnbmdoZicpOw0KCQkJCQkJCQkJCQ0KCQkJCQk/PgkgDQoJCQkJDQoJCQkJPG9lPgkNCgkJCQk8dTUgcHluZmY9InBuZXEtZ3ZneXIgIj48P2N1YyBycHViICRjbnRyX2d2Z3lyID8+IEpiZXggQ2VicHJmZiBOcHByZmY8L3U1Pg0KCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCTw/Y3VjDQoJCQkJCQkkamJleF9jZWJwcmZmX3l2ZmcgPSAkZ3V2Zi0+ZnJmZnZiYS0+aGZyZXFuZ24oJ2piZXhfY2VicHJmZl95dmZnJyk7DQoJCQkJCQlzYmVybnB1KCRqYmV4X2NlYnByZmZfeXZmZyBuZiAkeHJsID0+ICRpbnlocil7DQoJCQkJCT8+DQoJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktNCI+DQoJCQkJCQkJPHF2aSBweW5mZj0ic2Jlei10ZWJoYyI+DQoJCQkJCQkJCTxxdmkgcHluZmY9InNiZXotcHVycHgiPg0KCQkJCQkJCQkJPHZhY2hnIHB5bmZmPSJzYmV6LXB1cnB4LXZhY2hnIGhmcmVfamJleF9jZWJwcmZmX3ZxIGhmcmVfamJleF9jZWJwcmZmX3ZxXzw/Y3VjIHJwdWIgJGlueWhyWydqYmV4X2NlYnByZmZfdnEnXSA/PiIgZ2xjcj0icHVycHhvYmsiIGFuenI9ImpiZXhfY2VicHJmZl92cVs8P2N1YyBycHViICRpbnloclsnamJleF9jZWJwcmZmX3ZxJ10gPz5dIiBpbnlocj0iMSIgPg0KCQkJCQkJCQkJPHlub3J5IHB5bmZmPSJzYmV6LXB1cnB4LXlub3J5IiBzYmU9InRldnFQdXJweCI+DQoJCQkJCQkJCQkJPD9jdWMgcnB1YiAkaW55aHJbJ2piZXhfY2VicHJmZiddID8+DQoJCQkJCQkJCQk8L3lub3J5Pg0KCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQk8L3F2aT4NCgkJCQkJCTwvcXZpPg0KCQkJCQk8P2N1Yw0KCQkJCQkJfQ0KCQkJCQk/Pg0KCQkJCTwvcXZpPg0KCQkJCTwvc2Jlej4NCgkJCQk8cXZpIHB5bmZmPSJodiB0ZXZxIHNiZXoiPg0KCQkJCQk8cXZpIHB5bmZmPSJlYmogc3ZyeXEiPg0KCQkJCQkJPHF2aSBweW5mZj0iZ2pyeWlyIGp2cXIgcGJ5aHphIj4NCgkJCQkJCQk8b2hnZ2JhIGdsY3I9Im9oZ2diYSIgcHluZmY9Im9nYSBvZ2EtZmhwcHJmZiIgYmFweXZweD0iZm5pcl88P2N1YyBycHViICR6cmd1YnF2cSA/PigpIj4NCgkJCQkJCQkJPHYgcHluZmY9InNuIHNuLWZuaXIiPjwvdj4gRm5pcg0KCQkJCQkJCTwvb2hnZ2JhPg0KCQkJCQkJCQ0KCQkJCQkJCTxvaGdnYmEgZ2xjcj0ib2hnZ2JhIiBweW5mZj0ib2dhIG9nYS12YXNiIiBiYXB5dnB4PSJwbmFwcnlfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4oKSI+DQoJCQkJCQkJCTx2IHB5bmZmPSJzbiBzbi1uZWViai15cnNnIj48L3Y+IE9ucHgNCgkJCQkJCQk8L29oZ2diYT4NCgkJCQkJCTwvcXZpPg0KCQkJCQk8L3F2aT4NCgkJCQk8L3F2aT4NCgkJCTwvcXZpPg0KCQk8L3F2aT4gICANCgk8L3F2aT4NCjwvcXZpPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<div class="row">
+	<div class="col-xl-12 mb-30">     
+		<div class="card card-statistics h-100"> 
+			<div class="card-body" style="padding: 1.25rem !important">
+				<h5 class="card-title form_title_<?php echo $methodid ?>"><?php echo $page_title ?></h5>
+				<form class="ui grid ecc_form" id="form_<?php echo $methodid ?>" action="javascript:post_<?php echo $methodid ?>()">
+					<?php 
+						$this->ecc_library->form('hidden','',"form_".$methodid,$this->security->get_csrf_token_name(),$this->security->get_csrf_hash());
+						$this->ecc_library->form('hidden','',"form_".$methodid,'user_id','');
+						$this->ecc_library->form('text','Username',"form_".$methodid,'username','','','');
+						$this->ecc_library->form('password','Password',"form_".$methodid,'password','','','');
+						$this->ecc_library->form('password','Confirm Password',"form_".$methodid,'confirm_password','','','');
+						$this->ecc_library->form('text','Name',"form_".$methodid,'name','','','');
+						$this->ecc_library->form('text','Email',"form_".$methodid,'email','','','');
+						$this->ecc_library->form('text','Phone',"form_".$methodid,'phone','','','');
+						$this->ecc_library->form('select','Security Role',"form_".$methodid,'role_id','','','security_role');
+						$this->ecc_library->form('select','User Status',"form_".$methodid,'user_status_id','','','user_status');
+										
+					?>	 
+				
+				<br>	
+				<h5 class="card-title "><?php echo $page_title ?> Work Process Access</h5>
+				<div class="row">
+					<?php
+						$work_process_list = $this->session->userdata('work_process_list');
+						foreach($work_process_list as $key => $value){
+					?>
+						<div class="col-xl-4">
+							<div class="form-group">
+								<div class="form-check">
+									<input class="form-check-input user_work_process_id user_work_process_id_<?php echo $value['work_process_id'] ?>" type="checkbox" name="work_process_id[<?php echo $value['work_process_id'] ?>]" value="1" >
+									<label class="form-check-label" for="gridCheck">
+										<?php echo $value['work_process'] ?>
+									</label>
+								</div>
+							</div>
+						</div>
+					<?php
+						}
+					?>
+				</div>
+				</form>
+				<div class="ui grid form">
+					<div class="row field">
+						<div class="twelve wide column">
+							<button type="button" class="btn btn-success" onclick="save_<?php echo $methodid ?>()">
+								<i class="fa fa-save"></i> Save
+							</button>
+							
+							<button type="button" class="btn btn-info" onclick="cancel_<?php echo $methodid ?>()">
+								<i class="fa fa-arrow-left"></i> Back
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>   
+	</div>
+</div>

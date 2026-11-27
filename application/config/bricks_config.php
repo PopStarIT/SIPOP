@@ -35,6 +35,7 @@ foreach($config_array as $key => $value){
 }
 
 $config['api_url'] = 'http://localhost:8082/api_ecc/api/';
+//$config['api_url'] = 'http://192.168.99.8:8082/api_ecc/api/';
 $config['api_username'] = 'admin';
 $config['api_key'] = 'DUNHILLMILD';
 $config['bricks_config_path'] = $config_path;

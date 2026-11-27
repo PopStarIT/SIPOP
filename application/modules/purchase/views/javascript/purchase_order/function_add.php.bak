@@ -1,4 +1,4 @@
-?><script type="text/javascript">  
+<script type="text/javascript">  
 	function nav_button_<?php echo $function ?>(){
 		new_purchase_order = 1;
 		purchase_order_id = 0;
@@ -36,6 +36,7 @@
 		
 		$('.panel_<?php echo $methodid ?>_panel_detail').show();
 		$('.panel_<?php echo $methodid ?>_panel_purchase_request').hide();
+		$('.panel_<?php echo $methodid ?>_proforma_invoice').hide();
 		$("#table_<?php echo $methodid ?>_detail").trigger('reloadGrid');
 		
 		// change_mat_item(-1);

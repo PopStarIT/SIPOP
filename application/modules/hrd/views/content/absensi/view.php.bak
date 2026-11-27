@@ -257,7 +257,7 @@
 				       <div class="col-sm-10">
 					  <?php 
 					    //$this->ecc_library->form('select_pop','Keterangan Absen',"form_".$methodid,'keterangan_absen','','','plh_keterangan_absen');
-					    $this->ecc_library->form2('select_pop_line','Keteranganx',"form_".$methodid,'keterangan_absen','','','get_keterangan_absen','8');
+					    $this->ecc_library->form2('select_pop_line','Keterangan',"form_".$methodid,'keterangan_absen','','','get_keterangan_absen','8');
 					   ?>
 					 </div>
 				   </div>

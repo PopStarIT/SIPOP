@@ -5,8 +5,9 @@
 		if (id) { 
 			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id);   
 
-			$('#panel_content_<?php echo $methodid ?>').show();
+			$('#panel_content_<?php echo $methodid ?>').hide();
 			$('#panel_content_form_<?php echo $methodid ?>').show();
+			$('.panel_<?php echo $methodid ?>_proforma_invoice').hide();
 			$('.form_title_<?php echo $methodid ?>').html('Edit <?php echo $page_title ?>');
 			
 			edit_<?php echo $methodid?>(row.r1);

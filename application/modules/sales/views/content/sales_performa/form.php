@@ -1,6 +1,207 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48cXZpIHB5bmZmPSJlYmoiPg0KCTxxdmkgcHluZmY9InBieS1reS0xMiI+ICAgICANCgkJPHF2aSBweW5mZj0icG5lcSBwbmVxLWZnbmd2Zmd2cGYgdS0xMDAiPiANCgkJCTxxdmkgcHluZmY9InBuZXEtb2JxbCIgZmdseXI9ImNucXF2YXQ6IDEuMjVlcnogIXZ6Y2JlZ25hZyI+DQoJCQkJPHU1IHB5bmZmPSJwbmVxLWd2Z3lyIHNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iPjw/Y3VjIHJwdWIgJGNudHJfZ3ZneXIgPz48L3U1Pg0KCQkJCTxxdmkgcHluZmY9ImdubyBnbm8tb2JlcXJlIj4NCgkJCQkJPGh5IHB5bmZmPSJhbmkgYW5pLWdub2Ygc2Jlel9nbm9fPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iIGVieXI9Imdub3l2ZmciPg0KCQkJCQkJPHl2IHB5bmZmPSJhbmktdmdyeiI+DQoJCQkJCQkJPG4gcHluZmY9ImFuaS15dmF4IG5wZ3ZpciBmdWJqIiB2cT0iZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl91cm5xcmUiIHFuZ24tZ2J0dHlyPSJnbm8iIHVlcnM9IiNwYmFncmFnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl91cm5xcmUiIGVieXI9ImdubyIgbmV2bi1wYmFnZWJ5Zj0icGJhZ3JhZ188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fdXJucXJlIiBuZXZuLWZyeXJwZ3JxPSJnZWhyIj4NCgkJCQkJCQkJVXJucXJlDQoJCQkJCQkJPC9uPgkNCgkJCQkJCTwveXY+DQoJCQkJCQkNCgkJCQkJCTx5diBweW5mZj0iYW5pLXZncnoiPg0KCQkJCQkJCTxuIHB5bmZmPSJhbmkteXZheCIgdnE9Imdub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IiBxbmduLWdidHR5cj0iZ25vIiB1ZXJzPSIjcGJhZ3JhZ188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IiBlYnlyPSJnbm8iIG5ldm4tcGJhZ2VieWY9InBiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X3FyZ252eSIgbmV2bi1mcnlycGdycT0iZ2VociI+DQoJCQkJCQkJCVFyZ252eQ0KCQkJCQkJCTwvbj4JDQoJCQkJCQk8L3l2Pg0KCQkJCQk8L2h5Pg0KCQkJCQkNCgkJCQkJPHF2aSBweW5mZj0iZ25vLXBiYWdyYWciPg0KCQkJCQkJPHF2aSBweW5mZj0iZ25vX3BoZmdiel9ycHAgZ25vLWNuYXIgc25xciBucGd2aXIgZnViaiIgdnE9InBiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X3VybnFyZSIgZWJ5cj0iZ25vY25hcnkiIG5ldm4teW5vcnl5cnFvbD0iZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl91cm5xcmUiPg0KCQkJCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCQkJCTxxdmkgcHluZmY9InBieS1reS0xMiB6by0xMCB6eS0xMCI+DQoJCQkJCQkJCQk8c2JleiBweW5mZj0iaHYgdGV2cSBycHBfc2JleiIgdnE9InNiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iIG5wZ3ZiYT0id25pbmZwZXZjZzpjYmZnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+KCkiPg0KCQkJCQkJCQkJCTw/Y3VjIA0KCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEsJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc19nYnhyYV9hbnpyKCksJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc191bmZ1KCkpOw0KCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEsJ2ZueXJmX2NyZXNiZXpuX3ZxJywnJyk7DQoJCQkJCQkJCQkJCQ0KCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJDQoJCQkJCQkJCQkJPHF2aSBweW5mZj0iZWJqIj4NCgkJCQkJCQkJCQkJPHF2aSBweW5mZj0icGJ5LWt5LTQiPg0KCQkJCQkJCQkJCQkJPD9jdWMgDQoJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdncmtnJywnRm55cmYgQ2Vic2Jlem4gQWInLCJzYmV6XyIuJHpyZ3VicXZxLCdmbnlyZl9jcmVzYmV6bl9hYicsJycsJycsJycpOw0KCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleigncW5ncicsJ0ZueXJmIENlYnNiZXpuIFFuZ3InLCJzYmV6XyIuJHpyZ3VicXZxLCdmbnlyZl9jcmVzYmV6bl9xbmdyJywnJywnJywnJyk7DQoJCQkJCQkJCQkJCQ0KCQkJCQkJCQkJCQkJPz4NCgkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCQ0KCQkJCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktNCI+DQoJCQkJCQkJCQkJCQk8P2N1YyANCgkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ2ZyeXJwZycsJ1BoZmdienJlJywic2Jlel8iLiR6cmd1YnF2cSwnY25lZ2FyZV92cScsJycsJycsJ3BoZmdienJlJyk7DQoJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdmcnlycGcnLCdQaGVlcmFwdnJmJywic2Jlel8iLiR6cmd1YnF2cSwncGhlZXJhcHZyZl92cScsJycsJycsJ3BoZWVyYXB2cmYnKTsJCQkJCQkNCgkJCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJPC9zYmV6Pg0KCQkJCQkJCQkJDQoJCQkJCQkJCQk8cXZpIHB5bmZmPSJodiB0ZXZxIHNiZXoiPg0KCQkJCQkJCQkJCTxxdmkgcHluZmY9ImViaiBzdnJ5cSI+DQoJCQkJCQkJCQkJCTxxdmkgcHluZmY9ImdqcnlpciBqdnFyIHBieWh6YSI+DQoJCQkJCQkJCQkJCQk8b2hnZ2JhIGdsY3I9Im9oZ2diYSIgcHluZmY9Im9nYSBvZ2EtZmhwcHJmZiIgYmFweXZweD0iZm5pcl88P2N1YyBycHViICR6cmd1YnF2cSA/PigpIj4NCgkJCQkJCQkJCQkJCQk8diBweW5mZj0ic24gc24tZm5pciI+PC92PiBGbmlyIFVybnFyZQ0KCQkJCQkJCQkJCQkJPC9vaGdnYmE+DQoJCQkJCQkJCQkJCQkNCgkJCQkJCQkJCQkJCTxvaGdnYmEgZ2xjcj0ib2hnZ2JhIiBweW5mZj0ib2dhIG9nYS12YXNiIiBiYXB5dnB4PSJwbmFwcnlfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4oKSI+DQoJCQkJCQkJCQkJCQkJPHYgcHluZmY9InNuIHNuLW5lZWJqLXlyc2ciPjwvdj4gT25weA0KCQkJCQkJCQkJCQkJPC9vaGdnYmE+DQoJCQkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCTwvcXZpPg0KCQkJCQkJPC9xdmk+DQoJCQkJCQkNCgkJCQkJCTxxdmkgcHluZmY9Imdub19waGZnYnpfcnBwIGduby1jbmFyIHNucXIiIHZxPSJwYmFncmFnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9xcmdudnkiIGVieXI9Imdub2NuYXJ5IiBuZXZuLXlub3J5eXJxb2w9Imdub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5Ij4NCgkJCQkJCQk8P2N1Yw0KCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9xcmdudnkiLCdmbnlyZl9jcmVzYmV6bl92cScsJycsJycsJycpOw0KCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9xcmdudnkiLCdmbnlyZl9jcmVzYmV6bl9xcmdudnlfdnEnLCcnLCcnLCcnKTsNCgkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCd1dnFxcmEnLCcnLCJzYmV6XyIuJHpyZ3VicXZxLiJfcXJnbnZ5IiwnY25lZ2FyZV92cScsJycsJycsJycpOw0KCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9xcmdudnkiLCdwaGVlcmFwdnJmX3ZxJywnJywnJywnJyk7DQoJCQkJCQkJPz4NCgkJCQkJCQk8cXZpIHB5bmZmPSJlYmogY25hcnlfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY25hcnlfZm55cmZfYmVxcmUgem8tMTAiID4NCgkJCQkJCQkJPHF2aSBweW5mZj0icGJ5LWt5LTEyIj4NCgkJCQkJCQkJCTw/Y3VjIA0KCQkJCQkJCQkJCSRya2dlbl9zdnJ5cSA9IG5lZW5sKCk7DQoJCQkJCQkJCQkJJHJrZ2VuX3N2cnlxW10gPSBuZWVubCgnc3ZyeXEnID0+ICdjbmVnYXJlX3ZxJywnc2Jlel92cScgPT4gJ3NiZXpfJy4gJHpyZ3VicXZxIC4nX3FyZ252eV9jbmVnYXJlX3ZxJyk7DQoJCQkJCQkJCQkJJHJrZ2VuX3N2cnlxW10gPSBuZWVubCgnc3ZyeXEnID0+ICdwaGVlcmFwdnJmX3ZxJywnc2Jlel92cScgPT4gJ3NiZXpfJy4gJHpyZ3VicXZxIC4nX3FyZ252eV9waGVlcmFwdnJmX3ZxJyk7DQoJCQkJCQkJCQkJJHJrZ2VuX3N2cnlxW10gPSBuZWVubCgnc3ZyeXEnID0+ICdmbnlyZl9jcmVzYmV6bl9xcmdudnlfdnEnLCdzYmV6X3ZxJyA9PiAnc2Jlel8nLiAkenJndWJxdnEgLidfcXJnbnZ5X2ZueXJmX2NyZXNiZXpuX3FyZ252eV92cScpOw0KCQkJCQkJCQkJCSRya2dlbl9jbmVueiA9IG5lZW5sKCd6cmd1YnF2cSc9PiAkenJndWJxdnEsJ3JrZ2VuX2NuZW56JyA9PiAkcmtnZW5fc3ZyeXEpOw0KCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+d2R0ZXZxKCR6cmd1YnF2cS4iX2ZueXJmX2JlcXJlIiwgJHFuZnVvYm5lcV9nbm95clsnc3ZyeXFfZm55cmZfYmVxcmUnXSwgJHFuZnVvYm5lcV9nbm95clsnc3ZyeXFfZm55cmZfYmVxcmVfeWJucXFuZ24nXSwkcmtnZW5fY25lbnopOyANCgkJCQkJCQkJCT8+DQoJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCTwvcXZpPiANCgkJCQkJCQkNCgkJCQkJCQk8cXZpIHB5bmZmPSJlYmoiPg0KCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktMTIiPg0KCQkJCQkJCQkJPD9jdWMgDQoJCQkJCQkJCQkJJHJrZ2VuX2NuZW56ID0gbmVlbmwoJ3pyZ3VicXZxJz0+ICR6cmd1YnF2cSwncmtnZW5fY25lbnonID0+IG5lZW5sKDAgPT4gbmVlbmwoJ3N2cnlxJyA9PiAnZm55cmZfY3Jlc2Jlem5fdnEnLCdzYmV6X3ZxJyA9PiAnc2Jlel8nLiAkenJndWJxdnEgLidfcXJnbnZ5X2ZueXJmX2NyZXNiZXpuX3ZxJykpKTsNCgkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPndkdGV2cSgkenJndWJxdnEuIl9xcmdudnkiLCAkcW5mdW9ibmVxX2dub3lyWydzdnJ5cV9xcmdudnknXSwgJHFuZnVvYm5lcV9nbm95clsnc3ZyeXFfcXJnbnZ5X3libnFxbmduJ10sJHJrZ2VuX2NuZW56KTsgDQoJCQkJCQkJCQk/Pg0KCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQk8L3F2aT4NCgkJCQkJCTwvcXZpPg0KCQkJCQk8L3F2aT4NCgkJCQk8L3F2aT4NCgkJCTwvcXZpPg0KCQk8L3F2aT4gICANCgk8L3F2aT4NCjwvcXZpPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<style type="text/css">
+.modal-dialogxxx {
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  bottom: 0;
+  left: 0;
+  z-index: 10040;
+  overflow: auto;
+  overflow-y: auto;
+}
+
+.modal {
+   position: absolute;
+   top: 150px;
+   right: 50px;
+   bottom: 0;
+   left: 0px;
+   z-index: 10040;
+   overflow: auto;
+   overflow-y: auto;
+}
+
+</style>
+<div class="row">
+	<div class="col-xl-12">     
+		<div class="card card-statistics h-100"> 
+			<div class="card-body" style="padding: 1.25rem !important">
+				<h5 class="card-title form_title_<?php echo $methodid ?>"><?php echo $page_title ?></h5>
+				<div class="tab tab-border">
+					<ul class="nav nav-tabs form_tab_<?php echo $methodid ?>" role="tablist">
+						<li class="nav-item">
+							<a class="nav-link active show" id="tab_<?php echo $methodid; ?>_header" data-toggle="tab" href="#content_<?php echo $methodid; ?>_header" role="tab" aria-controls="content_<?php echo $methodid; ?>_header" aria-selected="true">
+								Header
+							</a>	
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" id="tab_<?php echo $methodid; ?>_detail" data-toggle="tab" href="#content_<?php echo $methodid; ?>_detail" role="tab" aria-controls="content_<?php echo $methodid; ?>_detail" aria-selected="true">
+								Detail
+							</a>	
+						</li>
+					</ul>
+					
+					<div class="tab-content">
+						<div class="tab_custom_ecc tab-pane fade active show" id="content_<?php echo $methodid; ?>_header" role="tabpanel" aria-labelledby="tab_<?php echo $methodid; ?>_header">
+							<div class="row">
+								<div class="col-xl-12 mb-10 ml-10">
+									<form class="ui grid ecc_form" id="form_<?php echo $methodid ?>" action="javascript:post_<?php echo $methodid ?>()">
+										<?php 
+											$this->ecc_library->form('hidden','',"form_".$methodid,$this->security->get_csrf_token_name(),$this->security->get_csrf_hash());
+											$this->ecc_library->form('hidden','',"form_".$methodid,'sales_performa_id','');
+											
+										?>
+										
+										<div class="row">
+											<div class="col-xl-4">
+												<?php 
+													$this->ecc_library->form('text','Sales Proforma No',"form_".$methodid,'sales_performa_no','','','');
+													$this->ecc_library->form('date','Sales Proforma Date',"form_".$methodid,'sales_performa_date','','','');
+											
+												?>
+											</div>
+											
+											<div class="col-xl-4">
+												<?php 
+													$this->ecc_library->form('select','Customer',"form_".$methodid,'partner_id','','','customer');
+													$this->ecc_library->form('select','Currencies',"form_".$methodid,'currencies_id','','','currencies');						
+												?>
+											</div>
+										</div>
+									</form>
+									
+									<div class="ui grid form">
+										<div class="row field">
+											<div class="twelve wide column">
+												<button type="button" class="btn btn-success" onclick="save_<?php echo $methodid ?>()">
+													<i class="fa fa-save"></i> Save Header
+												</button>
+												
+												<button type="button" class="btn btn-info" onclick="cancel_<?php echo $methodid ?>()">
+													<i class="fa fa-arrow-left"></i> Back
+												</button>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						
+						<div class="tab_custom_ecc tab-pane fade" id="content_<?php echo $methodid; ?>_detail" role="tabpanel" aria-labelledby="tab_<?php echo $methodid; ?>_detail">
+							<?php
+								$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'sales_performa_id','','','');
+								$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'sales_performa_detail_id','','','');
+								$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'partner_id','','','');
+								$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'currencies_id','','','');
+							?>
+							<div class="row panel_<?php echo $methodid ?>_panel_sales_order mb-10" >
+								<div class="col-xl-12">
+									<?php 
+										$extra_field = array();
+										$extra_field[] = array('field' => 'partner_id','form_id' => 'form_'. $methodid .'_detail_partner_id');
+										$extra_field[] = array('field' => 'currencies_id','form_id' => 'form_'. $methodid .'_detail_currencies_id');
+										$extra_field[] = array('field' => 'sales_performa_detail_id','form_id' => 'form_'. $methodid .'_detail_sales_performa_detail_id');
+										$extra_param = array('methodid'=> $methodid,'extra_param' => $extra_field);
+										$this->ecc_library->jqgrid($methodid."_sales_order", $dashboard_table['field_sales_order'], $dashboard_table['field_sales_order_loaddata'],$extra_param); 
+									?>
+								</div>
+							</div> 
+							
+							<div class="row">
+								<div class="col-xl-12">
+									<?php 
+										$extra_param = array('methodid'=> $methodid,'extra_param' => array(0 => array('field' => 'sales_performa_id','form_id' => 'form_'. $methodid .'_detail_sales_performa_id')));
+										$this->ecc_library->jqgrid($methodid."_detail", $dashboard_table['field_detail'], $dashboard_table['field_detail_loaddata'],$extra_param); 
+									?>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>   
+	</div>
+</div>
+
+<div class="modal fade" id="mdl_form_add" tabindex="-1" role="dialog" aria-labelledby="dailyModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+       <div class="modal-content">
+	      <div class="modal-header">
+            <h5 class="modal-title" id="dailyModalLabel">Add Data</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+			 </div>
+		  <form class="ui grid ecc_form" id="form_<?php echo $methodid ?>_template_spec" action="javascript:new_template_<?php echo $methodid ?>()">
+		     <div class="modal-body">
+			     <?php
+			       $this->ecc_library->form('hidden', '', "form_" . $methodid, $this->security->get_csrf_token_name(), $this->security->get_csrf_hash());
+				 ?>
+			      <input type="hidden" id="form_<?php echo $methodid ?>_sales_performa_detail_id" name="sales_performa_detail_id" class="form-control" >
+				  <input type="hidden" id="form_<?php echo $methodid ?>_performa_id" name="sales_performa_id" class="form-control">
+				 <div class="col-xl-10">
+		          <div class="form-group row">
+				     <div class="col-sm-4">
+				        <label for="absen_id" class="control-label">item Code</label>
+					  </div>
+					 <div class="col-sm-4">
+					   <input type="text"  id="form_<?php echo $methodid ?>_item_code" name="item_code" class="form-control" readonly='readonly'>
+					 </div>
+		          </div>
+		       </div>
+			   
+			   <div class="col-xl-10">
+		          <div class="form-group row">
+				     <div class="col-sm-4">
+				        <label for="absen_id" class="control-label">Komposisi</label>
+					  </div>
+					 <div class="col-sm-8">
+					   <input type="text"  id="form_<?php echo $methodid ?>_komposisi" name="komposisi" class="form-control" >
+					 </div>
+		          </div>
+		       </div>
+				
+				<div class="col-xl-10">
+		          <div class="form-group row">
+				     <div class="col-sm-4">
+				        <label for="absen_id" class="control-label">Netto</label>
+					  </div>
+					 <div class="col-sm-4">
+					   <input type="text"  id="form_<?php echo $methodid ?>_netto" name="netto" class="form-control" >
+					 </div>
+		          </div>
+		       </div>
+			   
+			    <div class="col-xl-10">
+		          <div class="form-group row">
+				     <div class="col-sm-4">
+				        <label for="absen_id" class="control-label">Bruto</label>
+					  </div>
+					 <div class="col-sm-4">
+					   <input type="text"  id="form_<?php echo $methodid ?>_bruto" name="bruto" class="form-control" >
+					 </div>
+					
+				  </div>
+				</div>
+				
+				<div class="col-xl-10">
+		          <div class="form-group row">
+				     <div class="col-sm-8">
+				       <button type="button" class="btn btn-success" onclick="javascript:post_<?php echo $methodid ?>_edit();">
+					     <i class="fa fa-save"></i> Save
+				       </button>
+					    <button type="button" class="btn btn-danger"  data-dismiss="modal">
+					     <i class="fa fa-pencil"></i> Cancel
+				       </button>
+					 </div>
+		          </div>
+		       </div>
+			    
+			 </div>
+		 </form
+		 
+         
+	  </div>
+    </div>
+ </div>

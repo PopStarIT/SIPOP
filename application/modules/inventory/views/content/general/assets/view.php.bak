@@ -1,4 +1,4 @@
-?><div class="container-fluid">
+<div class="container-fluid">
 	<div id="panel_content_<?php echo $methodid ?>">
 		<div class="row">
 			<div class="col-xl-12">
@@ -51,7 +51,7 @@
 																		</div>
 																	</div>  
 																</form>
-																<button type="button" class="btn btn-default" onclick="javascript:print_<?php echo $methodid ?>_asset('xlsx');">
+															<button type="button" class="btn btn-default" onclick="javascript:print_<?php echo $methodid ?>_asset('xlsx');">
 																	<i class="fa fa-search"></i> Print Xlsx
 																</button>
 															</div>
@@ -113,9 +113,7 @@
 															</div>
 														 </div>  
 													  </form>
-													  <button type="button" class="btn btn-default" onclick="javascript:print_<?php echo $methodid ?>_outgoing('xlsx');">
-														<i class="fa fa-search"></i> Print Xlsx
-													  </button>
+													 
 												   </div>
 												</div>
 												

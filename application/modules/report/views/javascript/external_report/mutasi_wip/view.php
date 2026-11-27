@@ -61,7 +61,7 @@
 	function search_<?php echo $methodid ?>(){
 		date_start = $('#form_<?php echo $methodid ?>_date_start').val();
 		date_end = $('#form_<?php echo $methodid ?>_date_end').val();  
-	  
+	 // alert(date_end);
 		$("#table_<?php echo $methodid ?>").jqGrid('setGridParam', 
 			{
 				postData: {

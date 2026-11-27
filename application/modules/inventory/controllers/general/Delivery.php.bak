@@ -99,11 +99,11 @@ Class Delivery extends CI_Controller {
 		if(count($_POST) > 0){
 			
 			if($delivery_id){
-				$this->rpc_service->setSP("dbo.sp_delivery_approve");
-				$this->rpc_service->addField('delivery_id',$delivery_id);
+				$this->rpc_service_portal->setSP("dbo.sp_delivery_approve");
+				$this->rpc_service_portal->addField('delivery_id',$delivery_id);
 			}
 					
-			$result = $this->rpc_service->resultJSON();
+			$result = $this->rpc_service_portal->resultJSON();
 			// print_r($result);
 			
 			$data = array();
@@ -147,11 +147,11 @@ Class Delivery extends CI_Controller {
 		if(count($_POST) > 0){
 			
 			if($delivery_id){
-				$this->rpc_service->setSP("dbo.sp_delivery_cancel_approve");
-				$this->rpc_service->addField('delivery_id',$delivery_id);
+				$this->rpc_service_portal->setSP("dbo.sp_delivery_cancel_approve");
+				$this->rpc_service_portal->addField('delivery_id',$delivery_id);
 			}
 					
-			$result = $this->rpc_service->resultJSON();
+			$result = $this->rpc_service_portal->resultJSON();
 			// print_r($result);
 			
 			$data = array();
@@ -195,11 +195,11 @@ Class Delivery extends CI_Controller {
 		if(count($_POST) > 0){
 			
 			if($delivery_id){
-				$this->rpc_service->setSP("dbo.sp_delivery_delete");
-				$this->rpc_service->addField('delivery_id',$delivery_id);
+				$this->rpc_service_portal->setSP("dbo.sp_delivery_delete");
+				$this->rpc_service_portal->addField('delivery_id',$delivery_id);
 			}
 					
-			$result = $this->rpc_service->resultJSON();
+			$result = $this->rpc_service_portal->resultJSON();
 			// print_r($result);
 			
 			$data = array();
@@ -260,10 +260,10 @@ Class Delivery extends CI_Controller {
 		if(count($_POST) > 0){
 			
 			if($delivery_id){
-				$this->rpc_service->setSP("dbo.sp_delivery_edit");
-				$this->rpc_service->addField('delivery_id',$delivery_id);
+				$this->rpc_service_portal->setSP("dbo.sp_delivery_edit");
+				$this->rpc_service_portal->addField('delivery_id',$delivery_id);
 			} else {
-				$this->rpc_service->setSP("dbo.sp_delivery_add");
+				$this->rpc_service_portal->setSP("dbo.sp_delivery_add");
 			}	
 			
 			if($delivery_type_id == 1){
@@ -274,7 +274,7 @@ Class Delivery extends CI_Controller {
 						$data['quantity_delivered'] = $value;
 						$data['delivery_detail_id'] = 0;
 						
-						$this->rpc_service->addAttributeChild('dt' ,$data);
+						$this->rpc_service_portal->addAttributeChild('dt' ,$data);
 					}
 				}
 			} else if ($delivery_type_id == 2){
@@ -285,19 +285,19 @@ Class Delivery extends CI_Controller {
 						$data['quantity_delivered'] = $value;
 						$data['delivery_detail_id'] = 0;
 						
-						$this->rpc_service->addAttributeChild('dt' ,$data);
+						$this->rpc_service_portal->addAttributeChild('dt' ,$data);
 					}
 				}
 			}
 			
-			$this->rpc_service->addField('delivery_no',$delivery_no);
-			$this->rpc_service->addField('delivery_date',$delivery_date);
-			$this->rpc_service->addField('delivery_type_id',$delivery_type_id);
-			$this->rpc_service->addField('partner_id',$partner_id);
-			$this->rpc_service->addField('bc_out_header_id',$bc_out_header_id);
-			$this->rpc_service->addField('sales_order_transfer_id',$sales_order_transfer_id);
+			$this->rpc_service_portal->addField('delivery_no',$delivery_no);
+			$this->rpc_service_portal->addField('delivery_date',$delivery_date);
+			$this->rpc_service_portal->addField('delivery_type_id',$delivery_type_id);
+			$this->rpc_service_portal->addField('partner_id',$partner_id);
+			$this->rpc_service_portal->addField('bc_out_header_id',$bc_out_header_id);
+			$this->rpc_service_portal->addField('sales_order_transfer_id',$sales_order_transfer_id);
 						
-			$result = $this->rpc_service->resultJSON();
+			$result = $this->rpc_service_portal->resultJSON();
 			
 			
 			$data = array();
@@ -348,7 +348,7 @@ Class Delivery extends CI_Controller {
 		$delivery_type_id = isset($_POST['delivery_type_id']) ? $_POST['delivery_type_id'] : 0;
 		$bc_out_header_id = isset($_POST['bc_out_header_id']) ? is_numeric($_POST['bc_out_header_id']) ? $_POST['bc_out_header_id'] : -1  : -1;
 		$partner_id = isset($_POST['partner_id']) ? is_numeric($_POST['partner_id']) ? $_POST['partner_id'] : -1  : -1;
-		//print_r($delivery_type_id);
+		
 		$return = array();
 		$return['valid'] = false;
 		$return['message'] = "Internal Server Error";
@@ -376,8 +376,7 @@ Class Delivery extends CI_Controller {
 				$new_row[] = $this->mainconfig->get_decimal_format($value[6],12);
 				$new_row[] = $this->mainconfig->get_decimal_format($value[7],12);
 				$new_row[] = $value[8];
-				$new_row[] =  "<input name=\"bc_out_barang_id[". $value[0] ."]\" type=\"hidden\" value=\"". $value[0] ."\" /><input class=\"form-control\" name=\"quantity_delivered[". $value[0] ."]\" type=\"text\" placeholder=\"This Received\" value=\"".$this->mainconfig->get_decimal_format($value[6],12)."\" />";
-				
+				$new_row[] = $value[6];
 				//$new_row[] = "<input name=\"bc_out_barang_id[". $value[0] ."]\" type=\"hidden\" value=\"". $value[0] ."\" /><input class=\"form-control\" name=\"quantity_delivered[". $value[0] ."]\" type=\"text\" placeholder=\"This Received\" value=\"". $this->mainconfig->get_decimal_format2($this_order[$key],12) ."\" />";
 				$new_row[] = $value[9];
 				$new_row[] = $this->mainconfig->get_decimal_format($value[11],12);
@@ -568,15 +567,13 @@ Class Delivery extends CI_Controller {
 
       $sp = "dbo.sp_rpt_delivery";
             
-      $this->rpc_service->setSP(array("sp"=>$sp,"mode"=>"2","debug"=>"1"));
-      $this->rpc_service->addField('delivery_id',$delivery_id);
-      $this->rpc_service->addField('format',$format);
-      $this->rpc_service->addField2('temp_folder',sys_get_temp_dir());
-      $this->rpc_service->addField('sort','b.item_code asc');  
-     // $result = $this->rpc_service->resultJSON();
-	// $result = $this->rpc_service->resultXML();
-	//$result = $this->rpc_service->resultPrint2_coba();
-      $result = $this->rpc_service->resultPrint2();
+      $this->rpc_service_portal->setSP(array("sp"=>$sp,"mode"=>"2","debug"=>"1"));
+      $this->rpc_service_portal->addField('delivery_id',$delivery_id);
+      $this->rpc_service_portal->addField('format',$format);
+      $this->rpc_service_portal->addField('temp_folder',sys_get_temp_dir());
+      $this->rpc_service_portal->addField('sort','b.item_code asc');  
+      
+      $result = $this->rpc_service_portal->resultPrint2();
       echo json_encode($result);
    }
 }

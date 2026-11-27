@@ -39,29 +39,27 @@
 							if(isset($tab['content'])){
 								echo "<div class=\"row\">";
 								foreach($tab['content'] as $tab_content){
+									
+									if(!isset($tab_content['menu_tile'])){
+										$tab_content['menu_tile']='tile-primary';
+							          }
 									//var_dump($data_method[$tab_content['method_id']]);
 									// javascript:add_tab(13,'Account Groups','accounting/maintenance/account_group','fa fa-align-justify');
 									$permision = $this->authentication->permission_check($tab_content['method_id']);
 									if($permision){
-										echo "<div class=\"col-xl-3 col-lg-6 col-md-6\">";	
+										echo "<div class=\"col-auto\">";
+										//echo "<div class=\"col-xl-3 col-lg-6 col-md-6\">";	
+										//echo "<div class=\"col-xl-2 col-lg-8 col-md-8\">";	
 										echo "<a href=\"javascript:add_tab(". $tab_content['method_id'] .", '". $tab_content['menu_name'] ."' , '". $data_method[$tab_content['method_id']]['link'] ."','". $tab_content['menu_icon'] ."');\" class=\"tile tile-primary tile-valign\">";	
+										//echo "<a href=\"javascript:add_tab(". $tab_content['method_id'] .", '". $tab_content['menu_name'] ."' , '". $data_method[$tab_content['method_id']]['link'] ."','". $tab_content['menu_icon'] ."');\" class=\"tile ".$tab_content['menu_tile']." tile-valign\">";	
 										echo "<span class=\"". $tab_content['menu_icon'] ."\"></span>";	
-										echo "<div class=\"informer informer-default\">". $tab_content['menu_name'] ."</div>";	
+										//echo "<div class=\"informer informer-default\">". $tab_content['menu_name'] ."</div>";	
 										echo "<div class=\"informer informer-default dir-br\">". $tab_content['menu_name'] ."</div>";	
 										echo "</a>";	
 										echo "</div>";	
 									}
 									
-									$permision_pop = $this->authentication->permission_check_pop($tab_content['method_id']);
-									if($permision_pop){
-										echo "<div class=\"col-xl-3 col-lg-6 col-md-6\">";	
-										echo "<a href=\"javascript:add_tab(". $tab_content['method_id'] .", '". $tab_content['menu_name'] ."' , '". $data_method[$tab_content['method_id']]['link'] ."','". $tab_content['menu_icon'] ."');\" class=\"tile tile-primary tile-valign\">";	
-										echo "<span class=\"". $tab_content['menu_icon'] ."\"></span>";	
-										echo "<div class=\"informer informer-default\">". $tab_content['menu_name'] ."</div>";	
-										echo "<div class=\"informer informer-default dir-br\">". $tab_content['menu_name'] ."</div>";	
-										echo "</a>";	
-										echo "</div>";	
-									}
+									
 								}
 								echo "</div>";
 							} 

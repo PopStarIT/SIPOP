@@ -78,11 +78,11 @@
 			
 			<?php 
 				//$permision = $this->authentication->permission_check(1015);
-				$permission_pop = $this->authentication->permission_check_pop(1015);
+				$permission_pop = $this->authentication->permission_check_pop(781015);
 				if($permission_pop){
 			?>
 			<li>
-				<a href="javascript:add_tab(1015,'Hrd','hrd','fa fa-users');">
+				<a href="javascript:add_tab(781015,'Hrd','hrd','fa fa-users');">
 					<div class="pull-left">
 						<i class="fa fa-users"></i>
 						<span class="right-nav-text">HRD</span>
@@ -123,14 +123,29 @@
 			<?php } ?>
 			
 			<?php 
-				$permission_pop = $this->authentication->permission_check_pop(1075);
+				$permission_pop = $this->authentication->permission_check_pop(781075);
 				if($permission_pop){
 			?>
 			<li>
-				<a href="javascript:add_tab(1075,'Pattern','pattern','fa fa-puzzle-piece');">
+				<a href="javascript:add_tab(781075,'Pattern','pattern','fa fa-puzzle-piece');">
 					<div class="pull-left">
 						<i class="fa fa-puzzle-piece"></i>
-						<span class="right-nav-text">Pattern</span>
+						<span class="right-nav-text">PATTERN</span>
+					</div>
+					<div class="clearfix"></div>
+				</a>
+			</li>
+			<?php } ?>
+			
+			<?php 
+				$permission_pop = $this->authentication->permission_check_pop(781112);
+				if($permission_pop){
+			?>
+			<li>
+				<a href="javascript:add_tab(781112,'Warehouse','warehouse','fa fa-building');">
+					<div class="pull-left">
+						<i class="fa fa-puzzle-piece"></i>
+						<span class="right-nav-text">WAREHOUSE</span>
 					</div>
 					<div class="clearfix"></div>
 				</a>

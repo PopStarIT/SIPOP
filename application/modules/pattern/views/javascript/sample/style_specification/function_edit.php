@@ -1,8 +1,9 @@
 <script type="text/javascript">  
 	function nav_button_<?php echo $function ?>()
 	{	
+	
 		var id = jQuery("#table_<?php echo $methodid ?>").jqGrid('getGridParam','selrow');
-		//alert(id);
+		// alert(id);
 		if (id) { 
 			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id);   
 			//alert(row);

@@ -98,10 +98,8 @@
 		}
 	</style>
 </head>
-<body>
-<script type="text/javascript">
-		window.print();
-	</script>
+<body onload='window.print();'>
+  
  <!--  <h2>ID Card <?php //echo $page_title; ?> </h2> -->
    <?php
   // print_r($_GET);

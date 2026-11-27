@@ -99,7 +99,7 @@ Class Api extends CI_Controller {
 			// $api_list[] = 'pool_withdraw';
 			// $api_list[] = 'pool_reinvest';
 			// $api_list[] = 'my_pool_reward';
-			
+			//$result = $this->bricksapi->$request();	
 			if(in_array($request,$api_list)){
 				$api_token = isset($_REQUEST['api_token']) ? htmlentities($_REQUEST['api_token']) : null;
 				$authentication = $this->bricksapi->authentication_token($api_token);

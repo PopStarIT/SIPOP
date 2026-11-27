@@ -7,6 +7,10 @@
 
 			$('#panel_content_<?php echo $methodid ?>').hide();
 			$('#panel_content_form_<?php echo $methodid ?>').show();
+			
+			$('.panel_<?php echo $methodid ?>_form_proforma').hide();
+		    $('.panel_<?php echo $methodid ?>_panel_header').show();
+			$('.panel_<?php echo $methodid ?>_proforma_invoice').hide();
 			$('.form_title_<?php echo $methodid ?>').html('Edit <?php echo $page_title ?>');
 			
 			edit_<?php echo $methodid?>(row.r1);

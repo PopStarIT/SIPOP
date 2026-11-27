@@ -1,8 +1,8 @@
 <script type="text/javascript">  
-	
-   function nav_button_<?php echo $function ?>(){
-		var row;		
-		if(row = table_<?php echo $methodid ?>.api().row('.selected').data()){
+function nav_button_<?php echo $function ?>(){
+   var id = jQuery("#table_<?php echo $methodid ?>").jqGrid('getGridParam','selrow');
+		if (id) { 
+			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id);
 			swal({
 				title: "Confirm Print ?",
             input: 'select',
@@ -25,7 +25,7 @@
                
                var data_send={
                   '<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>'
-                  ,delivery_id:row[0]
+                  ,delivery_id:row.r1
                   ,format:format
                }; 
       
@@ -37,18 +37,19 @@
                   complete: function(){
                   },
                   success: function(msg){
-					//  alert(msg.xfile);
                      if (!msg.valid){  
                         show_error('show','error',msg.des);
                         return false;
                      }else{
-						// alert('<?php echo $methodid ?>');
                         download_file('<?php echo $methodid ?>',msg.xfile,msg.namafile,'<?php echo $this->security->get_csrf_token_name() ?>','<?php echo $this->security->get_csrf_hash() ?>'); 
                         return false; 
                      } 
                   }
                }) ; 
-              
+               
+               
+               
+               // $('#form_<?php echo $methodid ?>_print').submit();
 				} else if (result.dismiss === swal.DismissReason.cancel) {
 					swal.closeModal();	
 				}

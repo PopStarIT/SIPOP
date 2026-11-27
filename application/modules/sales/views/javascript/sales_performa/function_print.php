@@ -1,6 +1,60 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCiAgIA0KICAgc2hhcGd2YmEgYW5pX29oZ2diYV88P2N1YyBycHViICRzaGFwZ3ZiYSA/Pigpew0KCQlpbmUgdnEgPSB3RGhyZWwoIiNnbm95cl88P2N1YyBycHViICR6cmd1YnF2cSA/PiIpLndkVGV2cSgndHJnVGV2cUNuZW56JywnZnJ5ZWJqJyk7DQoJCXZzICh2cSkgeyANCgkJCWluZSBlYmogPSB3RGhyZWwoIiNnbm95cl88P2N1YyBycHViICR6cmd1YnF2cSA/PiIpLndkVGV2cSgndHJnRWJqUW5nbicsdnEpOw0KCQkJZmpueSh7DQoJCQkJZ3ZneXI6ICJQYmFzdmV6IENldmFnID8iLA0KICAgICAgICAgICAgdmFjaGc6ICdmcnlycGcnLA0KICAgICAgICAgICAgdmFjaGdCY2d2YmFmOiB7DQogICAgICAgICAgICAgICAnY3FzJzogJ0NRUycsDQogICAgICAgICAgICAgICAna3lmayc6ICdLWUZLJywNCiAgICAgICAgICAgIH0sDQoJCQkJZ2xjcjogImRocmZndmJhIiwNCgkJCQlxbmF0cmVaYnFyOiBnZWhyLA0KCQkJCWZ1YmpQbmFwcnlPaGdnYmE6ICEwLA0KCQkJCXBiYXN2ZXpPaGdnYmFQeW5mZjogIm9nYSBvZ2EtcW5hdHJlIHotMSIsDQoJCQkJcG5hcHJ5T2hnZ2JhUHluZmY6ICJvZ2Egb2dhLWZycGJhcW5lbCB6LTEiLA0KCQkJCXBiYXN2ZXpPaGdnYmFHcmtnOiAiQ2V2YWciLA0KCQkJCXBuYXByeU9oZ2diYUdya2c6ICJQbmFwcnkiLA0KCQkJCW9ucHhxZWJjOiBnZWhyLA0KCQkJCW55eWJqQmhnZnZxclB5dnB4IDogc255ZnIsDQoJCQl9KS5ndXJhKChlcmZoeWcpID0+IHsNCgkJCQl2cyAoZXJmaHlnLmlueWhyKSB7DQogICAgICAgICAgICAgICBzYmV6bmcgPSBlcmZoeWcuaW55aHI7DQogICAgICAgICAgICAgICANCiAgICAgICAgICAgICAgIGluZSBxbmduX2ZyYXE9IHsNCiAgICAgICAgICAgICAgICAgICc8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfZ2J4cmFfYW56cigpID8+JzogJzw/Y3VjIHJwdWIgJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc191bmZ1KCkgPz4nDQogICAgICAgICAgICAgICAgICAsZm55cmZfY3Jlc2Jlem5fdnE6ZWJqLmUxDQogICAgICAgICAgICAgICAgICAsc2Jlem5nOnNiZXpuZw0KICAgICAgICAgICAgICAgfTsgDQogICAgICANCiAgICAgICAgICAgICAgICQubnduayh7DQogICAgICAgICAgICAgICAgICBnbGNyOiAiQ0JGRyIsDQogICAgICAgICAgICAgICAgICBoZXk6b25mcmhleSArICc8P2N1YyBycHViICRweW5mZl9oZXYgPz4vY2V2YWdfZm55cmZfY2Vic2Jlem4nLA0KICAgICAgICAgICAgICAgICAgcW5nbjogcW5nbl9mcmFxLA0KICAgICAgICAgICAgICAgICAgcW5nbkdsY3IgOiAnd2ZiYScsDQogICAgICAgICAgICAgICAgICBwYnpjeXJncjogc2hhcGd2YmEoKXsNCiAgICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgICBmaHBwcmZmOiBzaGFwZ3ZiYSh6ZnQpew0KICAgICAgICAgICAgICAgICAgICAgdnMgKCF6ZnQuaW55dnEpeyAgDQogICAgICAgICAgICAgICAgICAgICAgICBmdWJqX3JlZWJlKCdmdWJqJywncmVlYmUnLHpmdC5xcmYpOw0KICAgICAgICAgICAgICAgICAgICAgICAgZXJnaGVhIHNueWZyOw0KICAgICAgICAgICAgICAgICAgICAgfXJ5ZnJ7DQogICAgICAgICAgICAgICAgICAgICAgICBxYmpheWJucV9zdnlyKCc8P2N1YyBycHViICR6cmd1YnF2cSA/PicsemZ0LmtzdnlyLHpmdC5hbnpuc3Z5ciwnPD9jdWMgcnB1YiAkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX2dieHJhX2FuenIoKSA/PicsJzw/Y3VjIHJwdWIgJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc191bmZ1KCkgPz4nKTsgDQogICAgICAgICAgICAgICAgICAgICAgICBlcmdoZWEgc255ZnI7IA0KICAgICAgICAgICAgICAgICAgICAgfSANCiAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgIH0pIDsgDQogICAgICAgICAgICAgICANCgkJCQl9IHJ5ZnIgdnMgKGVyZmh5Zy5xdmZ6dmZmID09PSBmam55LlF2Znp2ZmZFcm5mYmEucG5hcHJ5KSB7DQoJCQkJCWZqbnkucHliZnJaYnFueSgpOwkNCgkJCQl9DQoJCQl9KTsNCgkJfSByeWZyIHsNCgkJCWZ1YmpfcmVlYmUoImZ1YmoiLCdSZWViZScsJ0N5cm5mciBmcnlycGcgZWJqJyk7DQoJCX0NCgl9DQo8L2ZwZXZjZz4=";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+   
+   function nav_button_<?php echo $function ?>(){
+		var id = jQuery("#table_<?php echo $methodid ?>").jqGrid('getGridParam','selrow');
+		if (id) { 
+			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id);
+			swal({
+				title: "Confirm Print ?",
+            input: 'select',
+            inputOptions: {
+               'pdf': 'PDF',
+               'xlsx': 'XLSX',
+            },
+				type: "question",
+				dangerMode: true,
+				showCancelButton: !0,
+				confirmButtonClass: "btn btn-danger m-1",
+				cancelButtonClass: "btn btn-secondary m-1",
+				confirmButtonText: "Print",
+				cancelButtonText: "Cancel",
+				backdrop: true,
+				allowOutsideClick : false,
+			}).then((result) => {
+				if (result.value) {
+               format = result.value;
+               
+               var data_send= {
+                  '<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>'
+                  ,sales_performa_id:row.r1
+                  ,format:format
+               }; 
+      
+               $.ajax({
+                  type: "POST",
+                  url:baseurl + '<?php echo $class_uri ?>/print_sales_proforma',
+                  data: data_send,
+                  dataType : 'json',
+                  complete: function(){
+                  },
+                  success: function(msg){
+					
+                     if (!msg.valid){  
+                        show_error('show','error',msg.des);
+                        return false;
+                     }else{
+                        download_file('<?php echo $methodid ?>',msg.xfile,msg.namafile,'<?php echo $this->security->get_csrf_token_name() ?>','<?php echo $this->security->get_csrf_hash() ?>'); 
+                        return false; 
+                     } 
+                  }
+               }) ; 
+               
+				} else if (result.dismiss === swal.DismissReason.cancel) {
+					swal.closeModal();	
+				}
+			});
+		} else {
+			show_error("show",'Error','Please select row');
+		}
+	}
+</script>

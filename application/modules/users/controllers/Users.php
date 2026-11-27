@@ -167,8 +167,9 @@ class Users extends CI_Controller {
 			$this->rpc_service->setSP("dbo.sp_user_login");
 			$this->rpc_service->addField('username',$username);
 			$this->rpc_service->addField('password',md5($password));
-			
+			//var_dump(md5($password)); die();
 			$result = $this->rpc_service->resultJSON();
+			//$result = $this->rpc_service->resultJSON_pop();
 			//echo $result->XML->saveXML();die;
 			//$kode='p4Lm7578t';
 			//var_dump(md5($kode));

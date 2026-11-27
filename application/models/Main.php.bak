@@ -108,7 +108,14 @@ class Main extends CI_Model {
 				$this->db_pop->insert($table, $data);
 				// return $this->db->insert_id();
 				break;
-				
+		    
+			case 'insert_2':
+				$insert=$this->db_pop->insert($table, $data);
+				$isi['id_data']=  $this->db_pop->insert_id();
+				$isi['pesan'] = $insert;
+				 return $isi ; 
+				break;
+			
 			case 'insert_batch':
 				$this->db_pop->insert_batch($table, $data);
 				break;
@@ -129,12 +136,19 @@ class Main extends CI_Model {
 		
 	}
 	
+	function insert_pop2($table, $data=array(), $note=null){
+		return $this->audit_pop('insert_2',$table,$data,null,$note);	
+	}
+	
 	function insert_pop($table, $data=array(), $note=null){
 		return $this->audit_pop('insert',$table,$data,null,$note);	
 	}
 		
 	function insert($table, $data=array(), $note=null){
 		return $this->audit('insert',$table,$data,null,$note);	
+	}
+	function insert_batch_pop($table, $data=array(), $note=null){
+		$this->audit('insert_batch',$table,$data,null,$note);	
 	}
 	
 	function insert_batch($table, $data=array(), $note=null){
@@ -151,7 +165,7 @@ class Main extends CI_Model {
 	function delete($table,$where=array(),$note=null){
 		$this->audit('delete',$table,null,$where,$note);
 	}
-	
+		
 	function delete_pop($table,$where=array(),$note=null){
 		$this->audit_pop('delete',$table,null,$where,$note);
 	}
@@ -320,6 +334,62 @@ class Main extends CI_Model {
 		}
 	}
 	
+	function getData_performa($table,$key=null,$where=null,$group=null,$order=null,$limit=null,$offset=0){
+		$this->db->select('sales_performa_id as id, sales_performa_no as value, sales_performa_no as text');
+		$this->db->from($table);
+		//$this->db->select('*');
+		//$this->db->from($table);
+		
+		if(isset($key)){
+			$this->db->where('id', $key);
+		}
+		//var_dump($where);
+		if(isset($where)){
+			foreach($where as $key=>$value){
+				if(is_array($value)){
+					$this->db->where_in($key,$value);	
+				} else {
+					$this->db->where($key,$value);
+				}
+			}
+		}
+		
+		if(isset($group)){
+			$this->db->group_by($group); 
+		}
+		
+		if(isset($order)){
+			if(is_array($order)){
+				$order = implode(',',$order);
+			} 
+			
+			$this->db->order_by($order);
+		}
+		
+		if(isset($limit)){
+			$this->db->limit($limit,$offset);
+		}
+		
+		$query = $this->db->get();
+		//var_dump($query);	
+		$error = $this->db->error();
+		if($error['code'] !== '00000'){
+			$return = new StdClass();
+			$return->valid = 'false';
+			$return->message = $error['message'];
+			return array($return);
+		} else {
+			if($query->num_rows() > 0){
+				return $query->result_array();
+			} else {
+				return false;
+			}
+		}
+	}
+	
+	
+	
+	
 	function getData_pop($table,$key=null,$where=null,$group=null,$order=null,$limit=null,$offset=0){
 		$this->db_pop->select('*');
 		$this->db_pop->from($table);
@@ -479,6 +549,38 @@ class Main extends CI_Model {
 		//	$this->db->like($field,$keyword);
 			$this->db_pop->where($field,$keyword);
 		}
+		return $this->db_pop->get()->result_array();
+	}
+	
+	public function find_data_pop($table,$field,$keyword=null,$limit=null){
+		$this->db_pop->select('*');
+		$this->db_pop->from($table);
+		if(!empty($keyword)){
+		//	$this->db->like($field,$keyword);
+			$this->db_pop->where($field,$keyword);
+		}
+		
+		if(!empty($limit)){
+		//	$this->db->like($field,$keyword);
+			$this->db_pop->limit($limit);
+		}
+		return $this->db_pop->get()->result_array();
+	}
+	
+	public function cari_gambar($field,$keyword=null,$field2,$keyword2=null,$limit=null){
+		$this->db_pop->select('*');
+		$this->db_pop->from('dbo.dt_style_spec_image');
+		if(!empty($keyword)){
+		//	$this->db->like($field,$keyword);
+			 $this->db_pop->where($field,$keyword);
+			 $this->db_pop->where($field2,$keyword2);
+		}
+		
+		if(!empty($limit)){
+		//	$this->db->like($field,$keyword);
+			$this->db_pop->limit($limit);
+		}
+		//var_dump($this->db_pop->get());
 		return $this->db_pop->get()->result_array();
 	}
 	
@@ -829,6 +931,445 @@ class Main extends CI_Model {
       return $selisih-$libur1-$libur2;
 	  // return $libur2;
     }
+	
+	function spec_detail($header_id,$basic){
+				//var_dump($basic);die();
+          //validasi untuk cek basic
+          if ($basic=='S'){
+			  $sql='SELECT a.style_spec_detail_id as r1,
+                  a.style_spec_header_id as r2,
+                  b.uraian AS r3,
+                  a.style_spec_detail_measure as r4,
+                  a.style_spec_detail_nilai as r5,
+		
+		          a.style_spec_detail_nilai - a.formula_spec_xs as r6,
+		          (a.style_spec_detail_nilai - a.formula_spec_xs) + a.formula_spec_pattern_xs as r7,
+		          ((a.style_spec_detail_nilai - a.formula_spec_xs) + a.formula_spec_pattern_xs) - (a.style_spec_detail_nilai - a.formula_spec_xs) as r8,
+		
+		          a.style_spec_detail_nilai as r9,
+		          a.style_spec_detail_nilai + a.formula_spec_pattern_s  as r10,
+		          (a.style_spec_detail_nilai + a.formula_spec_pattern_s) - a.style_spec_detail_nilai  as r11,
+		
+		          a.style_spec_detail_nilai + a.formula_spec_m as r12,
+		          a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_pattern_s as r13,
+		          (a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_pattern_s)-(a.style_spec_detail_nilai + a.formula_spec_m) as r14,
+		    
+                  a.style_spec_detail_nilai + (a.formula_spec_m + a.formula_spec_l) as r15,
+		          a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_l + a.formula_spec_pattern_l as r16,
+		          (a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_l + a.formula_spec_pattern_l) - (a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_l) as r17,
+		
+                  a.style_spec_detail_nilai + (a.formula_spec_m + a.formula_spec_l + a.formula_spec_xl ) as r18,
+		          a.style_spec_detail_nilai + (a.formula_spec_m + a.formula_spec_l + a.formula_spec_xl ) + a.formula_spec_pattern_xl as r19,
+		          (a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_l + a.formula_spec_xl  + a.formula_spec_pattern_xl) - (a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_l + a.formula_spec_xl ) as r20,
+		
+		          a.style_spec_detail_nilai + (a.formula_spec_m + a.formula_spec_m + a.formula_spec_xl + a.formula_spec_xxl  ) as r21,
+		          a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_m + a.formula_spec_xl + a.formula_spec_xxl + a.formula_spec_pattern_xxl as r22,
+		          (a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_m + a.formula_spec_xl + a.formula_spec_xxl + a.formula_spec_pattern_xxl)- (a.style_spec_detail_nilai + a.formula_spec_m + a.formula_spec_m + a.formula_spec_xl + a.formula_spec_xxl ) as r23,
+		
+                  a.style_spec_detail_note as r24
+                  FROM dbo.dt_style_spec_detail a
+                  LEFT JOIN dbo.dt_pilih b ON b.pilih_id = a.style_spec_detail_size_id
+                  WHERE a.style_spec_header_id='.$header_id.' order by a.style_spec_detail_id asc';
+				  
+          }	else  if ($basic=='M'){
+			  $sql='SELECT a.style_spec_detail_id as r1,
+ 				 a.style_spec_header_id as r2,
+                 b.uraian AS r3,
+                 a.style_spec_detail_measure as r4,
+		         a.style_spec_detail_nilai as r5,
+		         a.style_spec_detail_nilai - (a.formula_spec_s + a.formula_spec_xs) as r6,
+		        (a.style_spec_detail_nilai - a.formula_spec_s + a.formula_spec_xs) + a.formula_spec_pattern_xs as r7,
+		        ((a.style_spec_detail_nilai - a.formula_spec_s + a.formula_spec_xs) + a.formula_spec_pattern_xs ) - (a.style_spec_detail_nilai - (a.formula_spec_s + a.formula_spec_xs)) as r8,
+		        a.style_spec_detail_nilai - a.formula_spec_s as r9,
+		        (a.style_spec_detail_nilai - a.formula_spec_s) + a.formula_spec_pattern_s as r10,
+		        ((a.style_spec_detail_nilai - a.formula_spec_s) + a.formula_spec_pattern_s ) - (a.style_spec_detail_nilai - a.formula_spec_s) as r11,
+		        a.style_spec_detail_nilai as r12,
+		        a.style_spec_detail_nilai + a.formula_spec_pattern_m as r13,
+		        (a.style_spec_detail_nilai + a.formula_spec_pattern_m) - a.style_spec_detail_nilai as r14,
+		        a.style_spec_detail_nilai + a.formula_spec_l as r15,
+		        a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_pattern_l as r16,
+		        (a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_pattern_l)-(a.style_spec_detail_nilai + a.formula_spec_l) as r17,
+		        a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_xl as r18,
+                a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_xl + a.formula_spec_pattern_xl as r19,
+		        (a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_xl + a.formula_spec_pattern_xl)-(a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_xl) as r20,
+		        
+		        a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_xl + a.formula_spec_xxl as r21,
+		        a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_xl + a.formula_spec_xxl + a.formula_spec_pattern_xxl as r22,
+		        (a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_xl + a.formula_spec_xxl + a.formula_spec_pattern_xxl)-(a.style_spec_detail_nilai + a.formula_spec_l + a.formula_spec_xl + a.formula_spec_xxl) as r23,
+		
+                a.style_spec_detail_note as r24
+                FROM dbo.dt_style_spec_detail a
+                LEFT JOIN dbo.dt_pilih b ON b.pilih_id = a.style_spec_detail_size_id
+                WHERE a.style_spec_header_id='.$header_id.' order by a.style_spec_detail_id asc';
+				
+		  }	else{
+			  $sql='SELECT a.style_spec_detail_id as r1,
+               a.style_spec_header_id as r2,
+               b.uraian AS r3,
+               a.style_spec_detail_measure as r4,
+		       a.style_spec_detail_nilai as r5,
+		       a.style_spec_detail_nilai - (a.formula_spec_s + a.formula_spec_m + a.formula_spec_xs )  as r6,
+		       (a.style_spec_detail_nilai - (a.formula_spec_s + a.formula_spec_m + a.formula_spec_xs)) + a.formula_spec_pattern_xs   as r7,
+		       ((a.style_spec_detail_nilai - (a.formula_spec_s + a.formula_spec_m + a.formula_spec_xs)) + a.formula_spec_pattern_xs)-(a.style_spec_detail_nilai - (a.formula_spec_s + a.formula_spec_m + a.formula_spec_xs ))  as r8,
+		
+		       a.style_spec_detail_nilai - (a.formula_spec_m + a.formula_spec_s )  as r9,
+		       (a.style_spec_detail_nilai - (a.formula_spec_m + a.formula_spec_s)) + a.formula_spec_pattern_s   as r10,
+		       ((a.style_spec_detail_nilai - (a.formula_spec_m + a.formula_spec_s)) + a.formula_spec_pattern_s)-(a.style_spec_detail_nilai - (a.formula_spec_m + a.formula_spec_s ))  as r11,
+		
+		       a.style_spec_detail_nilai - a.formula_spec_m as r12,
+		       (a.style_spec_detail_nilai - a.formula_spec_m) + a.formula_spec_pattern_m  as r13,
+		       ((a.style_spec_detail_nilai - a.formula_spec_m) + a.formula_spec_pattern_m) - (a.style_spec_detail_nilai - a.formula_spec_m) as r14,
+			   
+		       a.style_spec_detail_nilai as r15,
+		       a.style_spec_detail_nilai + a.formula_spec_pattern_l as r16,
+		       (a.style_spec_detail_nilai + a.formula_spec_pattern_l) - a.style_spec_detail_nilai as r17,
+			   
+		       a.style_spec_detail_nilai + a.formula_spec_xl as r18,
+				       a.style_spec_detail_nilai + a.formula_spec_xl + a.formula_spec_pattern_xl as r19,
+		       (a.style_spec_detail_nilai + a.formula_spec_xl + a.formula_spec_pattern_xl)- (a.style_spec_detail_nilai + a.formula_spec_xl) as r20,
+			   
+		       a.style_spec_detail_nilai + a.formula_spec_xl + a.formula_spec_xxl  as r21,
+		       a.style_spec_detail_nilai + a.formula_spec_xl + a.formula_spec_xxl  + a.formula_spec_pattern_xxl as r22,
+		       (a.style_spec_detail_nilai + a.formula_spec_xl + a.formula_spec_xxl  + a.formula_spec_pattern_xxl)-(a.style_spec_detail_nilai + a.formula_spec_xl + a.formula_spec_xxl ) as r23,
+		
+		        a.style_spec_detail_note as r24
+                FROM dbo.dt_style_spec_detail a
+                LEFT JOIN dbo.dt_pilih b ON b.pilih_id = a.style_spec_detail_size_id
+                WHERE a.style_spec_header_id='.$header_id.' order by a.style_spec_detail_id asc';
+		  }			  
+		
+			
+		$query=$this->db_pop->query($sql);
+		return $query->result_array();	
+		//return $this->db_pop->get($sql)->result_array();	 
+	}
+	function getJoin($select,$table,$key=null,$joins,$where=null){
+		$this->db->select('a.sales_performa_id, a.sales_performa_no, a.sales_performa_date, b.partner_name, b.partner_address, b.partner_city, c.currencies_code');
+		$this->db->from('dbo.dt_sales_performa a');
+		$this->db->join('dbo.dt_partner b','a.partner_id = b.partner_id','left');
+		$this->db->join('dbo.dt_currencies c','a.currencies_id = c.currencies_id','left');
+		$this->db->where('a.sales_performa_id=1000');
+		$query = $this->db->get();
+		return $query->result_array();
+	}
+	
+	
+	//     $data_field = array(
+    //        'NameProduct' => 'product.IdProduct',
+    //        'IdProduct' => 'product.NameProduct',
+    //        'NameCategory' => 'category.NameCategory',
+    //        'IdCategory' => 'category.IdCategory'
+    //        );
+    //    $data_join = array
+    //               ( 'product' => 'product_category.IdProduct = product.IdProduct',
+    //                 'category' => 'product_category.IdCategory = category.IdCategory',
+    //                 'product' => 'product_category.IdProduct = product.IdProduct'
+    //               );
+    //   $product_category = $this->mmain->GetDataWhereExtenseJoin('product_category', $data_field, $data_join);
+	
+	public function Get_Join($table,$fields,$data,$where) {
+       //pega os campos passados para o select
+       foreach($fields as $coll => $value){
+           $this->db->select($value);
+       }
+       //pega a tabela
+       $this->db->from($table);
+       //pega os campos do join
+       foreach($data as $coll => $value){
+           $this->db->join($coll, $value,'left');
+       }
+	   
+	   if(isset($where)){
+		   foreach($where as $key=>$value){
+			   if(is_array($value)){
+					$this->db->where_in($key,$value);	
+				} else {
+			   $this->db->where($key,$value);
+				}
+		   }
+	   }
+	   
+	   //obtem os valores
+       $query = $this->db->get();
+       //retorna o resultado
+       return $query->result();
+	   
+		$error = $this->db->error();
+		if($error['code'] !== '00000'){
+			$return = new StdClass();
+			$return->valid = 'false';
+			$return->message = $error['message'];
+			return array($return);
+		} else {
+			if($query->num_rows() > 0){
+				return $query->result_array();
+			} else {
+				return false;
+			}
+		}
+   }
+   
+   
+	public function Get_Join_pop($table,$fields,$data,$where) {
+       //pega os campos passados para o select
+       foreach($fields as $coll => $value){
+           $this->db_pop->select($value);
+       }
+       //pega a tabela
+       $this->db_pop->from($table);
+       //pega os campos do join
+       foreach($data as $coll => $value){
+           $this->db_pop->join($coll, $value,'left');
+       }
+	   
+	   if(isset($where)){
+		   foreach($where as $key=>$value){
+			   if(is_array($value)){
+					$this->db_pop->where_in($key,$value);	
+				} else {
+			   $this->db_pop->where($key,$value);
+				}
+		   }
+	   }
+	   
+	   //obtem os valores
+       $query = $this->db_pop->get();
+       //retorna o resultado
+       return $query->result();
+	   
+		$error = $this->db_pop->error();
+		if($error['code'] !== '00000'){
+			$return = new StdClass();
+			$return->valid = 'false';
+			$return->message = $error['message'];
+			return array($return);
+		} else {
+			if($query->num_rows() > 0){
+				return $query->result_array();
+			} else {
+				return false;
+			}
+		}
+   }
+	
+	 function decimalToFraction2($decimal) 
+      {
+          // Determine decimal precision and extrapolate multiplier required to convert to integer
+          $precision = strpos(strrev($decimal), '.') ?: 0;
+          $multiplier = pow(10, $precision);
+          
+          // Calculate initial numerator and denominator
+          $numerator = $decimal * $multiplier;
+          $denominator = 1 * $multiplier;
+          
+          // Extract whole number from numerator
+          $whole = floor($numerator / $denominator);
+          $numerator = $numerator % $denominator;
+          
+          // Find greatest common divisor between numerator and denominator and reduce accordingly
+          $factor = gmp_intval(gmp_gcd($numerator, $denominator));
+          $numerator /= $factor;
+          $denominator /= $factor;
+          
+          // Create fraction value
+          $fraction = [];
+          $whole && $fraction[] = $whole;
+          $numerator && $fraction[] = "{$numerator}/{$denominator}";
+          
+          return implode(' ', $fraction);
+      }
+	  
+	  function fractionToDecimal2($fraction) 
+        {
+            // Split fraction into whole number and fraction components
+            preg_match('/^(?P<whole>\d+)?\s?((?P<numerator>\d+)\/(?P<denominator>\d+))?$/', $fraction, $components);
+            
+            // Extract whole number, numerator, and denominator components
+			//sscanf($fraction, "%d/%d", $numerator, $denominator);
+            $whole = $components['whole'] ?: 0;
+            $numerator = $components['numerator'] ?: 0;
+            $denominator = $components['denominator'] ?: 0;
+            
+            // Create decimal value
+            $decimal = $whole;
+            $numerator && $denominator && $decimal += ($numerator/$denominator);
+            
+            return $decimal;
+        }
+		
+		function get_tracing_bahan_baku($tglAwal,$tglAkhir,$where,$order=null,$limit=null,$offset=0){
+			
+		$sql="SELECT a.item_id as r1
+		            ,a.category as r2
+					,a.item_code as r3
+					,a.nama as r4
+					,a.unit as r5
+					,a.saldo_awal as r6
+					,a.pemasukan as r7
+					,a.pengeluaran as r8
+					,a.penyesuaian as r9
+					,a.stock_akhir as r10
+					,b.doc_from as r11
+					,b.doc_no as r12
+					,b.doc_date as r13
+					,b.quantity as r14
+					,c.quantity_total as r15
+			FROM (
+	 select j.item_id as item_id,k.item_category_name as category,a.item_base_code as item_code, a.item_base_name as nama, b.uom_code as unit
+, COALESCE(c.quantity,0) as saldo_awal
+, COALESCE(d.quantity,0) as pemasukan
+, COALESCE(e.quantity,0) * -1 as pengeluaran
+, COALESCE(f.quantity,0) as penyesuaian
+, COALESCE(c.quantity,0) + COALESCE(d.quantity,0) + COALESCE(e.quantity,0) + COALESCE(f.quantity,0) as stock_akhir
+from dbo.dt_mst_item_base a
+	Left Join dbo.ref_uom b ON a.uom_id = b.uom_id
+	Left Join dbo.sp_mutasi_saldo_awal('".$tglAwal."') c ON a.item_base_id = c.item_base_id
+	Left Join dbo.sp_mutasi_pemasukan('".$tglAwal."','".$tglAkhir."') d ON a.item_base_id = d.item_base_id
+	Left Join dbo.sp_mutasi_pengeluaran('".$tglAwal."','".$tglAkhir."') e ON a.item_base_id = e.item_base_id
+	Left Join dbo.sp_mutasi_penyesuaian('".$tglAwal."','".$tglAkhir."') f ON a.item_base_id = f.item_base_id
+	Left Join dbo.sp_mutasi_stock_opname('".$tglAwal."','".$tglAkhir."') g ON a.item_base_id = g.item_base_id
+	LEFT JOIN dbo.dt_mst_item_category h ON a.item_category_id = h.item_category_id
+	Left Join dbo.prm_custom_item_type i ON h.custom_item_type_id = i.custom_item_type_id 
+	LEFT JOIN dbo.dt_mst_item j ON a.item_base_id=j.item_base_id
+	LEFT JOIN dbo.dt_mst_item_category k ON a.item_category_id=k.item_category_id
+	where  i.custom_item_type_id = 1 
+	) a 
+	LEFT JOIN (SELECT * FROM dbo.view_data_assets_incoming WHERE receive_date >= '2019-08-01' AND receive_date <= '".$tglAkhir."') b ON a.item_code=b.item_code
+	LEFT JOIN (
+	select 
+	item_code
+	,sum(quantity) as quantity_total
+	, sum(quantity_used) as used
+	, sum(left_qty) as left_quantity
+	FROM dbo.view_data_assets_incoming 	WHERE receive_date >= '".$tglAwal."' AND receive_date <= '".$tglAkhir."' group by item_code 
+	) c ON b.item_code=c.item_code ".$where." limit '".$limit."' OFFSET '".$offset."' " ;
+	 //var_dump();
+	     $query=$this->db->query($sql);
+		return $query->result_array();	
+	
+		}
+		
+		function total_contract_subcon($where){
+			$sql="SELECT sum(e.quantity_subcon) FROM dbo.dt_contract_subcon a 
+		 LEFT JOIN dbo.dt_partner c ON a.partner_id = c.partner_id
+		 LEFT JOIN dbo.dt_subcon_out b ON a.contract_subcon_id = b.contract_subcon_id
+     LEFT JOIN dbo.dt_subcon_out_detail e ON b.subcon_out_id = e.subcon_out_id
+		 LEFT JOIN dbo.dt_mst_item d ON e.item_id = d.item_id where a.contract_subcon_id=".$where." GROUP by a.contract_subcon_id";
+		  $query=$this->db->query($sql);
+		  return $query->result_array();	
+		}
+		
+		function total_subcon_perdetail($where){
+			$sql="SELECT d.item_id,d.item_code,d.item_name,sum(e.quantity_subcon) as jumlah  FROM dbo.dt_contract_subcon a 
+		 LEFT JOIN dbo.dt_partner c ON a.partner_id = c.partner_id
+		 LEFT JOIN dbo.dt_subcon_out b ON a.contract_subcon_id = b.contract_subcon_id
+     LEFT JOIN dbo.dt_subcon_out_detail e ON b.subcon_out_id = e.subcon_out_id
+		 LEFT JOIN dbo.dt_mst_item d ON e.item_id = d.item_id where a.contract_subcon_id=".$where." GROUP by a.contract_subcon_id,d.item_code,d.item_name,d.item_id";
+		  $query=$this->db->query($sql);
+		  return $query->result_array();	
+		}
+				 
+		
+		function jumlah_tracing_bahan_baku($tglAwal,$tglAkhir,$where){
+		$sql="SELECT count(a.item_id) FROM (
+	 select j.item_id as item_id,k.item_category_name as category,a.item_base_code as item_code, a.item_base_name as nama, b.uom_code as unit
+, COALESCE(c.quantity,0) as saldo_awal
+, COALESCE(d.quantity,0) as pemasukan
+, COALESCE(e.quantity,0) * -1 as pengeluaran
+, COALESCE(f.quantity,0) as penyesuaian
+, COALESCE(c.quantity,0) + COALESCE(d.quantity,0) + COALESCE(e.quantity,0) + COALESCE(f.quantity,0) as stock_akhir
+from dbo.dt_mst_item_base a
+	Left Join dbo.ref_uom b ON a.uom_id = b.uom_id
+	Left Join dbo.sp_mutasi_saldo_awal('".$tglAwal."') c ON a.item_base_id = c.item_base_id
+	Left Join dbo.sp_mutasi_pemasukan('".$tglAwal."','".$tglAkhir."') d ON a.item_base_id = d.item_base_id
+	Left Join dbo.sp_mutasi_pengeluaran('".$tglAwal."','".$tglAkhir."') e ON a.item_base_id = e.item_base_id
+	Left Join dbo.sp_mutasi_penyesuaian('".$tglAwal."','".$tglAkhir."') f ON a.item_base_id = f.item_base_id
+	Left Join dbo.sp_mutasi_stock_opname('".$tglAwal."','".$tglAkhir."') g ON a.item_base_id = g.item_base_id
+	LEFT JOIN dbo.dt_mst_item_category h ON a.item_category_id = h.item_category_id
+	Left Join dbo.prm_custom_item_type i ON h.custom_item_type_id = i.custom_item_type_id 
+	LEFT JOIN dbo.dt_mst_item j ON a.item_base_id=j.item_base_id
+	LEFT JOIN dbo.dt_mst_item_category k ON a.item_category_id=k.item_category_id
+	where  i.custom_item_type_id = 1 
+	) a 
+	LEFT JOIN (SELECT * FROM dbo.view_data_assets_incoming WHERE receive_date >= '2019-08-01' AND receive_date <= '".$tglAkhir."') b ON a.item_code=b.item_code
+	LEFT JOIN (
+	select 
+	item_code
+	,sum(quantity) as quantity_total
+	, sum(quantity_used) as used
+	, sum(left_qty) as left_quantity
+	FROM dbo.view_data_assets_incoming 	WHERE receive_date >= '".$tglAwal."' AND receive_date <= '".$tglAkhir."' group by item_code 
+	) c ON b.item_code=c.item_code ".$where." " ;
+	     $query=$this->db->query($sql);
+		return $query->result_array();	
+	
+		}
+		
+		function get_tracing_production($tglAwal,$tglAkhir,$where,$order=null,$limit=null,$offset=0){
+			
+		$sql="SELECT a.work_order_production_id as r1,
+              g.work_process_name as r2,
+              f.work_order_production_type as r3,
+              a.work_order_production_no as r4,
+              a.work_order_production_date as r5,
+              b.work_order_plan_no as r6,
+              b.work_order_plan_date as r7,
+	          l.custom_type_name as r8,
+		      k.bc_no as r9,
+		      k.bc_date as r10,
+              e.work_order_production_status as r11,
+              c.username as r12,
+              a.create_date as r13,
+              d.username as r14,
+              a.edit_date as r15,
+              a.work_order_plan_id as r16,
+              a.work_order_production_status_id as r17,
+              a.work_process_id as r18,
+              a.create_user_id as r19,
+              a.edit_user_id as r20,
+              a.work_order_production_type_id as r21,
+              f.reject as r22
+              FROM dbo.dt_work_order_production a
+               LEFT JOIN dbo.dt_work_order_plan b ON a.work_order_plan_id = b.work_order_plan_id
+               LEFT JOIN dbo.dt_user c ON a.create_user_id = c.user_id
+               LEFT JOIN dbo.dt_user d ON a.edit_user_id = d.user_id
+               LEFT JOIN dbo.prm_work_order_production_status e ON a.work_order_production_status_id = e.work_order_production_status_id
+               LEFT JOIN dbo.prm_work_order_production_type f ON a.work_order_production_type_id = f.work_order_production_type_id
+               LEFT JOIN dbo.dt_work_process g ON a.work_process_id = g.work_process_id
+	           	 LEFT JOIN dbo.dt_stock_move h ON  a.work_order_production_id=h.work_order_production_id
+	           	 LEFT JOIN dbo.dt_bc_out_barang_supply i ON h.stock_move_id=i.stock_move_id
+	           	 LEFT JOIN dbo.dt_bc_out_barang j ON i.bc_out_barang_id=j.bc_out_barang_id
+	           	 LEFT JOIN dbo.dt_bc_out_header k ON j.bc_out_header_id=k.bc_out_header_id
+				 LEFT JOIN dbo.prm_custom_type l ON k.custom_type_id=l.custom_type_id
+				 WHERE a.work_order_production_date >= '".$tglAwal."' AND a.work_order_production_date <= '".$tglAkhir."' ".$where." limit '".$limit."' OFFSET '".$offset."' " ;
+	 //var_dump();
+	     $query=$this->db->query($sql);
+		return $query->result_array();	
+	
+		}
+		
+		function jumlah_tracing_production($tglAwal,$tglAkhir,$where){
+		$sql="SELECT count(a.work_order_production_id)
+              FROM dbo.dt_work_order_production a
+               LEFT JOIN dbo.dt_work_order_plan b ON a.work_order_plan_id = b.work_order_plan_id
+               LEFT JOIN dbo.dt_user c ON a.create_user_id = c.user_id
+               LEFT JOIN dbo.dt_user d ON a.edit_user_id = d.user_id
+               LEFT JOIN dbo.prm_work_order_production_status e ON a.work_order_production_status_id = e.work_order_production_status_id
+               LEFT JOIN dbo.prm_work_order_production_type f ON a.work_order_production_type_id = f.work_order_production_type_id
+               LEFT JOIN dbo.dt_work_process g ON a.work_process_id = g.work_process_id
+	           	 LEFT JOIN dbo.dt_stock_move h ON  a.work_order_production_id=h.work_order_production_id
+	           	 LEFT JOIN dbo.dt_bc_out_barang_supply i ON h.stock_move_id=i.stock_move_id
+	           	 LEFT JOIN dbo.dt_bc_out_barang j ON i.bc_out_barang_id=j.bc_out_barang_id
+	           	 LEFT JOIN dbo.dt_bc_out_header k ON j.bc_out_header_id=k.bc_out_header_id
+				 LEFT JOIN dbo.prm_custom_type l ON k.custom_type_id=l.custom_type_id
+				  WHERE a.work_order_production_date >= '".$tglAwal."' AND a.work_order_production_date <= '".$tglAkhir."' ".$where." " ;
+	 //var_dump();
+	     $query=$this->db->query($sql);
+		return $query->result_array();	
+	
+		}
+		
+
 }
 
 ?>

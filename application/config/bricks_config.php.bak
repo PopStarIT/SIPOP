@@ -19,6 +19,7 @@ $config_array['class_config'] = 'class_config.json';
 $config_array['method_config'] = 'method_config.json';
 $config_array['role_config'] = 'role_config.json';
 $config_array['menu_config'] = 'menu_config.json';
+$config_array['role_username_config'] = 'role_username_config.json';
 
 
 foreach($config_array as $key => $value){
@@ -33,7 +34,8 @@ foreach($config_array as $key => $value){
 
 }
 
-$config['api_url'] = 'http://localhost:8082/api_ecc/api/';
+//$config['api_url'] = 'http://localhost:8082/api_ecc/api/';
+$config['api_url'] = 'http://192.168.99.8:8082/api_ecc/api/';
 $config['api_username'] = 'admin';
 $config['api_key'] = 'DUNHILLMILD';
 $config['bricks_config_path'] = $config_path;

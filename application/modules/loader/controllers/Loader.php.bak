@@ -13,8 +13,8 @@ Class Loader extends CI_Controller {
 		$param_pop = isset($_POST['param_pop']) ? $_POST['param_pop'] : '';
 		$q = isset($_REQUEST['q']) ? htmlentities($_REQUEST['q']) : false;
 		$id = isset($_REQUEST['id']) ? htmlentities($_REQUEST['id']) : false;
-		 $item_code = isset($_REQUEST['item_code']) ? htmlentities($_REQUEST['item_code']) : '';
-		//var_dump($param);
+		$item_code = isset($_REQUEST['item_code']) ? htmlentities($_REQUEST['item_code']) : '';
+	     //var_dump($param);
 		//var_dump($id);
 		//var_dump($param);
 		//print_r($item_code);
@@ -26,6 +26,21 @@ Class Loader extends CI_Controller {
 		$view_list['gender'] = array('view' => 'dbo.view_list_pilih_gender', 'order'=>'value');
 		$view_list['plh_karyawan'] = array('view' => 'dbo.view_list_pilih_karyawan', 'order'=>'value');
 		$view_list['plh_divisi'] = array('view' => 'dbo.view_list_pilih_divisi', 'order'=>'value');
+
+
+
+
+
+// Ini Dari Haris
+$view_list['style_spec_detail'] = array('view' => 'dbo.view_list_pilih_spec', 'order' => 'text');
+
+
+
+
+
+
+
+		
 		$view_list['plh_departement'] = array('view' => 'dbo.view_list_pilih_departement', 'order'=>'value');
 		$view_list['plh_status'] = array('view' => 'dbo.view_list_pilih_status_karyawan', 'order'=>'value');
 		$view_list['plh_jabatan'] = array('view' => 'dbo.view_list_pilih_jabatan', 'order'=>'value');
@@ -128,7 +143,14 @@ Class Loader extends CI_Controller {
 		$view_list['username'] = array('view' => 'dbo.view_list_username', 'order'=>'value');
 		$view_list['size'] = array('view' => 'dbo.view_list_pilih_size', 'order'=>'id');
 		$view_list['sub_style'] = array('view' => 'dbo.view_list_pilih_sub_style', 'order'=>'id');
-		
+		$view_list['model_spec'] = array('view' => 'dbo.view_list_pilih_model_spec', 'order'=>'id');
+		$view_list['performa_invoice'] = array('view' => 'dbo.dt_sales_performa', 'key' => 'sales_performa_id');
+		$view_list['group_specification'] = array('view' => 'dbo.view_list_specification_group', 'order'=>'value');
+		//$view_list['data_list_po_warehouse'] = array('view' => 'dbo.view_list_purchase_order_ecc', 'order'=>'id');
+		$view_list['data_list_po_warehouse'] = array('view' => 'dbo.view_list_po_warehouse_ecc', 'order'=>'id');
+		$view_list['data_list_fabric_receive'] = array('view' => 'dbo.view_list_fabric_shipment', 'order'=>'id');
+		//$view_list['supplier'] = array('view' => 'dbo.view_list_supplier', 'order'=>'value');
+				
 		$data_list = array();
 		$data_list['data_bank'] = array('view' => 'dbo.view_bank', 'key' => 'bank_id');
 		$data_list['data_contract_subcon'] = array('view' => 'dbo.view_contract_subcon', 'key' => 'contract_subcon_id');
@@ -143,7 +165,33 @@ Class Loader extends CI_Controller {
 		$data_list['data_customer'] = array('view' => 'dbo.view_customer', 'key' => 'partner_id');
 		$data_list['data_purchase_request'] = array('view' => 'dbo.view_purchase_request','view_detail' => 'dbo.view_purchase_request_detail','view_detail_session' => 'purchase_request','detail_session_key' => 'purchase_request_index','detail_session_seq' => 'purchase_request_seq', 'key' => 'purchase_request_id');
 		$data_list['data_purchase_order'] = array('view' => 'dbo.view_purchase_order','view_detail' => 'dbo.view_purchase_order_detail','view_detail_session' => 'purchase_order','detail_session_key' => 'purchase_order_index','detail_session_seq' => 'purchase_order_seq', 'key' => 'purchase_order_id');
+		$data_list['data_purchase_order_warehouse'] = array('view' => 'dbo.view_purchase_order_warehouse','view_detail' => 'dbo.view_purchase_order_detail','view_detail_session' => 'purchase_order','detail_session_key' => 'purchase_order_index','detail_session_seq' => 'purchase_order_seq', 'key' => 'purchase_order_id');
+		$data_list['data_fabric_shipment'] = array('view' => 'dbo.view_fabric_shipment','view_detail' => 'dbo.view_fabric_shipment_detail','view_detail_session' => 'fabric_shipment','detail_session_key' => 'fabric_shipment_index','detail_session_seq' => 'fabric_shipment_seq', 'key' => 'fabric_shipment_id');
+		
+		$data_list['data_fabric_warehouse_receive'] = array('view' => 'dbo.view_fabric_warehouse_receive','view_detail' => 'dbo.view_fabric_warehouse_receive_detail','key' => 'fabric_warehouse_receive_id');
+		
+		$data_list['data_fabric_shipment_receive'] = array('view' => 'dbo.view_fabric_shipment','view_detail' => 'dbo.view_fabric_shipment_detail','view_detail_receive' => 'dbo.view_fabric_warehouse_receive_detail','key' => 'fabric_shipment_id');
+		
+		$data_list['data_fabric_shipment_detail'] = array('view' => 'dbo.view_fabric_shipment','view_detail' => 'dbo.view_fabric_shipment_detail','view_detail_session' => 'fabric_shipment','detail_session_key' => 'fabric_shipment_index','detail_session_seq' => 'fabric_shipment_seq', 'key' => 'fabric_shipment_id');
+		
 		$data_list['data_karyawan'] = array('view' => 'dbo.view_karyawan','view_biodata' => 'dbo.view_karyawan_biodata','view_keluarga' => 'dbo.view_karyawan_keluarga','view_dokumen' => 'dbo.view_karyawan_dokumen','view_detail_session' => 'karyawan','detail_session_key' => 'karyawan_index','detail_session_seq' => 'karyawan_seq', 'key' => 'karyawan_id');
+
+
+
+
+//dari haris
+
+$data_list['data_spec_detailx'] = array('view' => 'dbo.view_spec_detail', 'key' => 'style_spec_detail_id');
+
+
+
+
+
+
+
+
+
+
 		
 		$data_list['data_karyawan_edit'] = array('view' => 'dbo.view_karyawan_all','view_detail' => 'dbo.view_karyawan_keluarga','view_dokumen' => 'dbo.view_karyawan_dokumen','view_detail_session' => 'karyawan','detail_session_key' => 'karyawan_index','detail_session_seq' => 'karyawan_seq', 'key' => 'karyawan_id');
 		
@@ -233,9 +281,17 @@ Class Loader extends CI_Controller {
 		$data_list['data_cust_trans_detail_gl'] = array('view' => 'dbo.view_cust_trans_invoice_detail_gl', 'key' => 'cust_trans_detail_id');
 		$data_list['data_cust_trans_detail'] = array('view' => 'dbo.view_cust_trans_invoice_detail', 'key' => 'cust_trans_detail_id');
 		
-		$data_list['data_style_specification_edit'] = array('view' => 'dbo.view_spec_header','view_detail' => 'dbo.view_spec_detail','view_trims' => 'dbo.view_style_spec_trim','detail_session_seq' => 'style_spec_header_id_seq', 'key' => 'style_spec_header_id');
+		$data_list['data_style_specification_edit'] = array('view' => 'dbo.view_spec_header','view_detail' => 'dbo.view_spec_detail','view_trims' => 'dbo.view_spec_trims','view_image' => 'dbo.view_spec_image','detail_session_seq' => 'style_spec_header_id_seq', 'key' => 'style_spec_header_id');
 			
 		$data_list['data_style_specification_detail'] = array('view' => 'dbo.view_spec_detail', 'key' => 'style_spec_detail_id');
+		$data_list['data_style_spec_trims'] = array('view' => 'dbo.view_spec_trims', 'key' => 'style_spec_trims_id');
+		$data_list['data_shipment_detail_list'] = array('view' => 'dbo.view_fabric_shipment_list', 'key' => 'fabric_shipment_list_id');
+		$data_list['data_fabric_shipment_detail_list'] = array('view' => 'dbo.view_fabric_shipment_detail','key' => 'fabric_shipment_detail_id');
+		
+		
+		//$data_list['data_performa_invoice'] = array('view' => 'dbo.dt_sales_performa', 'key' => 'sales_performa_id');
+		
+		//$data_list['data_performa_invoice'] = array('view' => 'dbo.dt_sales_performa', 'key' => 'sales_performa_id');
 		
 		//$data_list['data_purchase_order'] = array('view' => 'dbo.view_purchase_order','view_detail' => 'dbo.view_purchase_order_detail','view_detail_session' => 'purchase_order','detail_session_key' => 'purchase_order_index','detail_session_seq' => 'purchase_order_seq', 'key' => 'purchase_order_id');
 		
@@ -324,6 +380,15 @@ Class Loader extends CI_Controller {
 		$get[] = 'get_keterangan_absen';
 		$get[] = 'get_keterangan_line';
 		$get[] = 'get_list_style';
+		$get[] = 'get_list_spec_group';
+		$get[] = 'get_list_item_central';
+		$get[] = 'get_list_item_fabric';
+		$get[] = 'get_list_item_barang';
+		$get[] = 'get_list_item_barang_shipment';
+		$get[] = 'get_list_detil_shipment';
+		$get[] = 'get_temp_shipment_detail';
+		
+		
 				
 		$offset = 0;
 		$limit = 100;
@@ -540,8 +605,188 @@ Class Loader extends CI_Controller {
 				
 				$return['results'] = $return;
 			}
+			if($param == 'get_list_spec_group'){
+				
+				$where = array();
+				
+				if($q){
+					$where["value like '%". $q ."%' AND 1="] = 1;
+				}
+				
+				
+				//$return[] = array("id"=>0,"value"=>'-',"text"=>'-');
+				$return[] = array("id"=>-99,"value"=>'Create ..',"text"=>'Create ..');
+				
+				$data_table = $this->main->getData_pop('dbo.view_list_pilih_model_spec', null, $where, null, null);
+				if($data_table){
+					foreach($data_table as $key => $value){
+						$return[] = array("id"=>$value['id'],"value"=>$value['value'],"text"=>$value['text']);
+					}
+				}
+				
+				$return['results'] = $return;
+			}
 			
-						
+			if($param == 'get_list_item_central'){
+				
+				$where = array();
+				//console.log($param);
+				//if($q){
+				//	$where["value like '%". $q ."%' AND 1="] = 1;
+				//}
+				
+				if($id){
+					$where['id'] = $id;
+				}
+				
+				//$return[] = array("id"=>-99,"value"=>'Create ..',"text"=>'Create ..');
+				//view_list_item_central
+				$data_table = $this->main->getData_pop('dbo.view_list_item_central', null, $where, null, null);
+				//$return[] = array("id"=>'',"value"=>'-',"text"=>'-');
+				if($data_table){
+					foreach($data_table as $key => $value){
+						$return[] = array("id"=>$value['id'],"value"=>$value['value'],"text"=>$value['text']);
+					}
+				}
+				
+				$return['results'] = $return;
+			}
+			
+			
+			
+			if($param == 'get_list_item_fabric'){
+				// var_dump($_REQUEST);
+			    $purchase_order_ecc_id = isset($_REQUEST['purchase_order_warehouse_id']) ? is_numeric($_REQUEST['purchase_order_warehouse_id']) ? $_REQUEST['purchase_order_warehouse_id']  : -1 : -1;
+			
+			    $where = array();
+				$where['purchase_order_id'] = $purchase_order_ecc_id;
+				//$where['id'] = $purchase_order_ecc_id;
+				if($id){
+					if($id == -1){
+						$limit = 1;
+					} else {
+						$where["id"] = $id;
+					}
+				} else {
+					if($q){
+						$where["value like '%". $q ."%' AND 1="] = 1;
+					}
+				}
+				
+				$order = "value asc";
+				
+				$data_table = $this->main->getData_pop('dbo.view_list_item_fabric', null, $where, null, $order , $limit, $offset);
+				//var_dump($data_table);
+				if($data_table){
+					foreach($data_table as $key => $value){
+						$return[] = array("id"=>$value['id'],"value"=>$value['value'],"text"=>$value['text']);
+					}
+				}
+				
+				$return['results'] = $return;
+				
+			}
+			
+            if($param == 'get_list_item_barang'){
+				// var_dump($_REQUEST);
+			    $purchase_order_ecc_id = isset($_REQUEST['purchase_order_warehouse_id']) ? is_numeric($_REQUEST['purchase_order_warehouse_id']) ? $_REQUEST['purchase_order_warehouse_id']  : -1 : -1;
+				$item_fabric_id = isset($_REQUEST['item_fabric_id']) ? is_numeric($_REQUEST['item_fabric_id']) ? $_REQUEST['item_fabric_id']  : -1 : -1;
+			  
+			    $where = array();
+				$where['purchase_order_id'] = $purchase_order_ecc_id;
+				$where['item_fabric_id'] = $item_fabric_id;
+				
+				//var_dump($where);
+				if($id){
+					if($id == -1){
+						$limit = 1;
+					} else {
+						$where["id"] = $id;
+					}
+				} else {
+					if($q){
+						$where["value like '%". $q ."%' AND 1="] = 1;
+					}
+				}
+				
+				$order = "value asc";
+				
+				$data_table = $this->main->getData_pop('dbo.view_list_item_barang', null, $where, null, $order , $limit, $offset);
+				//var_dump($data_table);
+				if($data_table){
+					foreach($data_table as $key => $value){
+						$return[] = array("id"=>$value['id'],"value"=>$value['value'],"text"=>$value['text']);
+					}
+				}
+				
+				$return['results'] = $return;
+				
+			}
+			
+			 if($param == 'get_list_item_barang_shipment'){
+				$fabric_shipment_detail_id = isset($_REQUEST['fabric_shipment_detail_id']) ? is_numeric($_REQUEST['fabric_shipment_detail_id']) ? $_REQUEST['fabric_shipment_detail_id']  : -1 : -1;
+				$data_shipment_detail = $this->main->find_data_pop('dbo.dt_fabric_shipment_detail','fabric_shipment_detail_id',$fabric_shipment_detail_id);
+				
+				$where = array();
+				$where['purchase_order_id'] = $data_shipment_detail[0]['purchase_order_id'];
+				$where['item_fabric_id'] = $data_shipment_detail[0]['item_fabric_id'];
+				
+				//var_dump($where);
+				if($id){
+					if($id == -1){
+						$limit = 1;
+					} else {
+						$where["id"] = $id;
+					}
+				} else {
+					if($q){
+						$where["value like '%". $q ."%' AND 1="] = 1;
+					}
+				}
+				
+				$order = "value asc";
+				
+				$data_table = $this->main->getData_pop('dbo.view_list_item_barang', null, $where, null, $order , $limit, $offset);
+				//var_dump($data_table);
+				if($data_table){
+					foreach($data_table as $key => $value){
+						$return[] = array("id"=>$value['id'],"value"=>$value['value'],"text"=>$value['text']);
+					}
+				}
+				
+				$return['results'] = $return;
+			 }
+			 
+			  if($param == 'get_list_detil_shipment'){
+				$id = isset($_REQUEST['fabric_shipment_detail_id']) ? is_numeric($_REQUEST['fabric_shipment_detail_id']) ? $_REQUEST['fabric_shipment_detail_id']  : -1 : -1;
+							
+				$where = array();
+			
+				if($id){
+					if($id == -1){
+						$limit = 1;
+					} else {
+						$where["id"] = $id;
+					}
+				} else {
+					if($q){
+						$where["value like '%". $q ."%' AND 1="] = 1;
+					}
+				}
+				
+				$order = "value asc";
+				
+				$data_table = $this->main->getData_pop('dbo.view_list_fabric_shipment_detail', null, $where, null, $order , $limit, $offset);
+			
+				if($data_table){
+					foreach($data_table as $key => $value){
+						$return[] = array("id"=>$value['id'],"value"=>$value['value'],"text"=>$value['text']);
+					}
+				}
+				
+				$return['results'] = $return;
+			 }
+			
 			if($param == 'get_item_detail'){
 				$where = array();
 				
@@ -697,6 +942,7 @@ Class Loader extends CI_Controller {
 				
 				
 			}
+						
 			
 			if($param == 'get_purchase_data'){
 				//var_dump('get euy');
@@ -790,6 +1036,29 @@ Class Loader extends CI_Controller {
 				
 				$return['results'] = $return;
 			}
+			
+			if($param == 'get_temp_shipment_detail'){
+				//$po_warehouse_id = isset($_REQUEST['po_warehouse_id']) ? htmlentities($_REQUEST['po_warehouse_id']) : false;
+				$po_warehouse_id = isset($_REQUEST['po_warehouse_id']) ? is_numeric($_REQUEST['po_warehouse_id']) ? $_REQUEST['po_warehouse_id']  : -1 : -1;
+				$item_id = isset($_REQUEST['item_id']) ? is_numeric($_REQUEST['item_id']) ? $_REQUEST['item_id']  : -1 : -1;
+				//$data_shipment_detail = $this->main->find_data_pop('dbo.dt_purchase_order_warehouse_detail','purchase_order_id',$po_warehouse_id);
+                $limit=1;				
+				
+				$where = array();
+				$where['purchase_order_id'] = $po_warehouse_id;
+				$where['item_id'] = $item_id;
+				//var_dump($where);
+				//$order = "value asc";
+				$order = "purchase_order_warehouse_detail";
+				
+				$data_table = $this->main->getData_pop('dbo.dt_purchase_order_warehouse_detail', null, $where, null, $order , $limit, $offset);
+				//var_dump($data_table[0]);
+				$return['purchase_order_detail_id']=$data_table[0]['purchase_order_detail_id'];
+				$return['purchase_order_warehouse_detail']=$data_table[0]['purchase_order_warehouse_detail'];
+				$return['results'] = $return;
+				
+			}
+			
 			
 			if($param == 'get_grn_custom'){
 				$partner_id = isset($_REQUEST['partner_id']) ? is_numeric($_REQUEST['partner_id']) ? $_REQUEST['partner_id']  : -1 : -1;
@@ -913,6 +1182,7 @@ Class Loader extends CI_Controller {
 				$return['results'] = $return;
 			}
 			
+			
 			if($param == 'get_work_order_detail_item'){
 				$work_order_plan_id = isset($_REQUEST['work_order_plan_id']) ? is_numeric($_REQUEST['work_order_plan_id']) ? $_REQUEST['work_order_plan_id']  : -1 : -1;
 				$work_process_id = isset($_REQUEST['work_process_id']) ? is_numeric($_REQUEST['work_process_id']) ? $_REQUEST['work_process_id']  : -1 : -1;
@@ -943,6 +1213,8 @@ Class Loader extends CI_Controller {
 				
 				$return['results'] = $return;
 			}
+			
+			
 			
 			if($param == 'get_work_order_detail_item_from_plan'){
 				$work_order_plan_id = isset($_REQUEST['work_order_plan_id']) ? is_numeric($_REQUEST['work_order_plan_id']) ? $_REQUEST['work_order_plan_id']  : -1 : -1;
@@ -1426,7 +1698,8 @@ Class Loader extends CI_Controller {
 		}
 		
 		if(isset($view_list[$param])){
-			//var_dump($id);
+			
+			//var_dump($param);die();
 			$where = array();
 			
 			if($id){
@@ -1437,7 +1710,11 @@ Class Loader extends CI_Controller {
 				}
 			} else {
 				if($q){
-					$where["value like '%". trim($q) ."%' AND 1="] = 1;
+					if($param == 'performa_invoice'){
+						$where["sales_performa_no like '%". trim($q) ."%' AND 1="] = 1;
+					}else{
+					   $where["value like '%". trim($q) ."%' AND 1="] = 1;
+					}
 				}
 			}
 			
@@ -1456,10 +1733,26 @@ Class Loader extends CI_Controller {
 			//var_dump("text param ".$param_pop);
 			//if ($param=='username'){
 			if ($param_pop=='db_pop'){
-			 $data_table = $this->main->getData_pop($view_list[$param]['view'], null, $where, null, $order , $limit, $offset);	
+				  //var_dump("dbsipop");die();
+			      $data_table = $this->main->getData_pop($view_list[$param]['view'], null, $where, null, $order , $limit, $offset);	
+			 
+			}else if($param == 'performa_invoice'){
+				 //var_dump("ecc");die();
+			  $data_table = $this->main->getData_performa('dbo.dt_sales_performa', null, $where, null, $order , $limit, $offset);
+			 //var_dump($data_table);
 			}else{
-			$data_table = $this->main->getData($view_list[$param]['view'], null, $where, null, $order , $limit, $offset);
+					if ($param=='username'){
+						 $data_table = $this->main->getData_pop($view_list[$param]['view'], null, $where, null, $order , $limit, $offset);	
+					}else{
+			            $data_table = $this->main->getData($view_list[$param]['view'], null, $where, null, $order , $limit, $offset);
+					}
 			}
+			
+			//$view_list['data_list_fabric_receive'] = array('view' => 'dbo.view_list_fabric_shipment', 'order'=>'id');
+			if($param == 'data_list_fabric_receive'){
+				$return[] = array("id"=>0,"value"=>'-',"text"=>'-');
+			}
+			
 			if($data_table){
 				foreach($data_table as $key => $value){
 					$return[] = array("id"=>$value['id'],"value"=>$value['value'],"text"=>$value['text']);
@@ -1490,17 +1783,20 @@ Class Loader extends CI_Controller {
 				} else {
 					$where[$data_list[$param]['key']] = $id;
 				}
-					//var_dump($where);die();
+			   // var_dump($id);die();
 				//var_dump($param);
 			//	$data_table = $this->main->getData($data_list[$param]['view'], null, $where, null, $order , $limit, $offset);
 				//$data_table = $this->main->getData_pop('dbo.view_po_detail_pop', null, $where, null, $order , $limit, $offset);
+				
 				if($param == 'data_purchase_order_detail'){
-					$data_table = $this->main->getData_pop('dbo.view_po_detail_pop', null, $where, null, $order , $limit, $offset);
+					//$data_table = $this->main->getData_pop('dbo.view_po_detail_pop', null, $where, null, $order , $limit, $offset);
+					$data_table = $this->main->getData_pop('dbo.view_purchase_order_warehouse_detail', null, $where, null, $order , $limit, $offset);
 				}else{
 					if($param_pop=='db_pop'){
 				       $data_table = $this->main->getData_pop($data_list[$param]['view'], null, $where, null, $order , $limit, $offset);
 					}else{
 					  $data_table = $this->main->getData($data_list[$param]['view'], null, $where, null, $order , $limit, $offset);
+					 var_dump($data_table);
 					}
 				}
 				//var_dump($data_table);
@@ -1521,10 +1817,9 @@ Class Loader extends CI_Controller {
 					}
 				}
 				
-				
 				if(isset($data_list[$param]['view_detail'])){
 					$where[$data_list[$param]['key']] = $id;
-					//console.log($param_pop);
+					//var_dump($data_list[$param]['key']);
 					if($param_pop=='db_pop'){
 				      $data_table = $this->main->getData_pop($data_list[$param]['view_detail'], null, $where, null, $order , $limit, $offset);
 					}else{
@@ -1553,7 +1848,7 @@ Class Loader extends CI_Controller {
 							$seq = 1;
 							$session_data = array();
 							foreach($data_table as $dt_table){
-								$row[$data_list[$param]['detail_session_key']] = $seq;
+								$row[$data_list[$param]['detail_session_seq']] = $seq;
 								foreach($dt_table as $key=>$value){
 									if(is_numeric($value)){
 										if(substr(substr($value,-13),0,1) == '.'){
@@ -1585,6 +1880,65 @@ Class Loader extends CI_Controller {
 							$this->session->set_userdata($newdata);	
 						}
 					}
+				}
+				
+				//=> 'dbo.view_spec_image''
+				if(isset($data_list[$param]['view_image'])){
+				   $where[$data_list[$param]['key']] = $id;
+				   $img_array = array();
+					//console.log($param_pop);
+					if($param_pop=='db_pop'){
+				      $data_table = $this->main->getData_pop($data_list[$param]['view_image'], null, $where, null, $order , $limit, $offset);
+					}else{
+					   $data_table = $this->main->getData($data_list[$param]['view_image'], null, $where, null, $order , $limit, $offset);
+					}
+					
+					if($data_table){
+					  foreach($data_table as $key=>$data){
+						foreach($data as $k=>$v){
+							//$return[$key][$k] = $v;
+							//$img_array[$key][$k] = $v;
+							if ( $k=='style_spec_name_images'){
+								//$img_array[$k]=$v;
+								$name_images=$v;
+							}
+							if($k=='style_spec_images_seri'){
+								$img_array[$v]=$name_images;							
+							}
+							//$img_array[$key]['style_spec_name_images']=$v;
+						}
+					  }
+					}else{
+						$img_array=0;
+					}						
+					$return['image'] = $img_array;
+				}
+				
+				if(isset($data_list[$param]['view_detail_receive'])){
+				   $where[$data_list[$param]['key']] = $id;
+				   $img_array = array();
+					//console.log($param_pop);
+					if($param_pop=='db_pop'){
+				      $data_table = $this->main->getData_pop($data_list[$param]['view_detail_receive'], null, $where, null, $order , $limit, $offset);
+					}else{
+					   $data_table = $this->main->getData($data_list[$param]['view_detail_receive'], null, $where, null, $order , $limit, $offset);
+					}
+					
+					if($data_table){
+					foreach($data_table as $key=>$data){
+						foreach($data as $k=>$v){
+							if(is_numeric($v)){
+								if(substr(substr($v,-13),0,1) == '.'){
+									$return[$key][$k] = $this->mainconfig->get_decimal_format3($v,12);
+								} else {
+									$return[$key][$k] = $v;
+								}
+							} else {
+								$return[$key][$k] = $v;
+							}
+						}
+					}
+				  }
 				}
 			}
 		}
@@ -1748,6 +2102,139 @@ Class Loader extends CI_Controller {
 				} 
 				fclose($fp); 
 				 unlink($filename);	
+				exit("ok");
+		}
+		else {
+			die('The provided file path: ' . $filename .' is not valid.');
+		}
+    	
+	}	
+	
+	function download_file_copy() {
+		///	get the file mime type using the file extension
+					
+		$saveAs=isset($_POST['saveAs'])?$_POST['saveAs']:'';  
+		$filename=isset($_POST['filename'])?$_POST['filename']:'';  
+	    $extension = strtolower( pathinfo( basename( $saveAs ), PATHINFO_EXTENSION ) );
+		set_time_limit(0);
+		 //var_dump($saveAs);
+         //var_dump($extension);
+		// our list of mime types
+		$mime_types = array(
+
+		'txt' => 'text/plain',
+		'htm' => 'text/html',
+		'html' => 'text/html',
+		'php' => 'text/html',
+		'css' => 'text/css',
+		'js' => 'application/javascript',
+		'json' => 'application/json',
+		'xml' => 'application/xml',
+		'swf' => 'application/x-shockwave-flash',
+		'flv' => 'video/x-flv',
+
+		// images
+		'png' => 'image/png',
+		'jpe' => 'image/jpeg',
+		'jpeg' => 'image/jpeg',
+		'jpg' => 'image/jpeg',
+		'gif' => 'image/gif',
+		'bmp' => 'image/bmp',
+		'ico' => 'image/vnd.microsoft.icon',
+		'tiff' => 'image/tiff',
+		'tif' => 'image/tiff',
+		'svg' => 'image/svg+xml',
+		'svgz' => 'image/svg+xml',
+
+		// archives
+		'zip' => 'application/zip',
+		'rar' => 'application/x-rar-compressed',
+		'exe' => 'application/x-msdownload',
+		'msi' => 'application/x-msdownload',
+		'cab' => 'application/vnd.ms-cab-compressed',
+
+		// audio/video
+		'mp3' => 'audio/mpeg',
+		'qt' => 'video/quicktime',
+		'mov' => 'video/quicktime',
+
+		// adobe
+		'pdf' => 'application/pdf',
+		'psd' => 'image/vnd.adobe.photoshop',
+		'ai' => 'application/postscript',
+		'eps' => 'application/postscript',
+		'ps' => 'application/postscript',
+
+		// ms office
+		'doc' => 'application/msword',
+		'rtf' => 'application/rtf',
+		//'xls' => 'application/msexcel',
+		'xlsx'	=>'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+		'xls' => 'application/vnd.ms-excel',
+		'ppt' => 'application/vnd.ms-powerpoint',
+		//'xls'	=>	array('application/vnd.ms-excel', 'application/msexcel', 'application/x-msexcel', 'application/x-ms-excel', 'application/x-excel', 'application/x-dos_ms_excel', 'application/xls', 'application/x-xls', 'application/excel', 'application/download', 'application/vnd.ms-office', 'application/msword','application/octet-stream'),
+         //'xlsx'	=>	array('application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'application/zip', 'application/vnd.ms-excel', 'application/msword', 'application/x-zip','application/octet-stream'),
+
+		// open office
+		'odt' => 'application/vnd.oasis.opendocument.text',
+		'ods' => 'application/vnd.oasis.opendocument.spreadsheet',
+		);
+
+		// Set a default mime if we can't find it
+	
+		if( !isset( $mime_types[$extension] ) )
+		{
+		$mime = 'application/octet-stream';
+		}
+		else
+		{
+		$mime = ( is_array( $mime_types[$extension] ) ) ? $mime_types[$extension][0] : $mime_types[$extension];
+		}
+		//	var_dump($mime);
+	//	var_dump($filename);
+		//$filename='application/vnd.ms-excel';
+		//$filename='list1_20231031_042426_408792.xls';
+		//	$filename='C:/Users/Ali/AppData/Local/Temp/list1_20231031_042426_408792.xls';
+		
+         //var_dump($mime_types[$extension]);
+		
+	   // var_dump($filename);die();
+		if(file_exists($filename)) {
+		
+				if( strstr( $_SERVER['HTTP_USER_AGENT'], "MSIE" ) )
+				{
+					header("Content-Type: application/force-download");
+					header( 'Content-Type: "'.$mime.'"' );
+					header("Content-Disposition: attachment; filename=\"".basename($saveAs)."\";" ); 
+					header( 'Expires: 0' );
+					header( 'Cache-Control: must-revalidate, post-check=0, pre-check=0' );
+					header( "Content-Transfer-Encoding: binary" );
+					header( 'Pragma: public' );
+					header( "Content-Length: ".filesize( $filename ) );
+				}
+				else
+				{
+					header( "Pragma: public" );
+					header( "Expires: 0" );
+					header( "Cache-Control: must-revalidate, post-check=0, pre-check=0" );
+					header( "Cache-Control: private", false );
+					header("Content-Type: application/force-download");
+					header( "Content-Type: ".$mime, true, 200 );
+					header("Content-Type: application/download");
+					header( 'Content-Length: '.filesize( $filename ) );
+					header("Content-Disposition: attachment; filename=\"".basename($saveAs)."\";" ); 
+					header( "Content-Transfer-Encoding: binary" );
+				}
+		
+				flush(); // this doesn't really matter.
+				$fp = fopen($filename, "r");
+				while (!feof($fp))
+				{
+					echo fread($fp, 65536);
+					flush(); // this is essential for large downloads
+				} 
+				fclose($fp); 
+				// unlink($filename);	
 				exit("ok");
 		}
 		else {

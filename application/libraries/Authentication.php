@@ -11,6 +11,8 @@ Class Authentication  {
 		$this->CI->load->library('mainconfig');	
 		//var_dump('fdgdfg');
 		/* Application Config */
+		
+		$role_username_config=array();
 		$config = $this->CI->config->config;
 		$base_config = $config['base_config'];
 		$module_config = $config['module_config'];
@@ -90,6 +92,7 @@ Class Authentication  {
 			$data_method[$key]['link'] = $this->generate_link($key);
 		}
 		
+		//var_dump($data_method[$key]['link']);
 		$this->data['data_method'] = $data_method;
 		
 		$this->data['dir_template'] = $dir_template;
@@ -131,6 +134,7 @@ Class Authentication  {
 		
 		$methodid = 0;
 		$tokenid = 0;
+		//print_r($tokenid);
 	//	var_dump($method_config[$classid]);
 		
 		if(isset($method_config[$classid])){
@@ -147,23 +151,36 @@ Class Authentication  {
 		
 	//echo $role_id;
 		// print_r($role_config[$role_id]);
-		// print_r($tokenid);
+		
 		//print_r($role_username_config);
 	//	print_r($user_id);
 		//print_r($role_config[$role_id]);
-		//var_dump($tokenid);
-		//var_dump($role_config[$role_id]);die();
+		//var_dump($role_config[$role_id]);
+		//var_dump($role_username_config);
+		//var_dump($role_username_config);
+		//var_dump($role_config[$role_id]);
 		$securityid = 0;
 		if ($role_id == '-99'){
 			$securityid = 1;
 		} elseif(isset($role_config[$role_id])){
 			if(array_key_exists($role_id,$role_config)){
-				if(array_key_exists($tokenid, $role_config[$role_id])){
+			 // var_dump(array_key_exists($user_id,$role_username_config));die();
+			  // var_dump(in_array($user_id,$role_username_config));die();
+				if (array_key_exists($user_id,$role_username_config)){
+					if(array_key_exists($tokenid, $role_config[$role_id])){
+					   $securityid = 1;
+				    }
+					 if(array_key_exists($tokenid, $role_username_config[$user_id])){
+					  $securityid = 1;
+				    }
+				}else{
+					if(array_key_exists($tokenid, $role_config[$role_id])){
 					$securityid = 1;
-				}
-				if(array_key_exists($tokenid, $role_username_config[$user_id])){
-					$securityid = 1;
-				}
+				     }
+				    
+									  
+				}					
+				
 				
 			} 
 		}
@@ -254,9 +271,10 @@ Class Authentication  {
 							}
 						}
 					} elseif($tokenid == -'1'){
-						//var_dump($this->CI->session->userdata('login'));
+						//var_dump($this->CI->session->userdata('login'));die();
 						//print_r($_SERVER['HTTP_X_REQUESTED_WITH']);
 						if(!$this->CI->session->userdata('login')){
+							//var_dump(isset($_SERVER['HTTP_X_REQUESTED_WITH']));die();
 							if(isset($_SERVER['HTTP_X_REQUESTED_WITH'])){
 							//	$_SERVER['HTTP_X_REQUESTED_WITH']='XMLHttpRequest2';
 							   if($_SERVER['HTTP_X_REQUESTED_WITH'] == 'XMLHttpRequest'){
@@ -274,7 +292,7 @@ Class Authentication  {
 								$this->loginlayout($component);
 							}		
 						} else {
-							
+							//var_dump($this->CI->session->userdata('lockscreen'));die();
 							if($this->CI->session->userdata('lockscreen')){
 								$component = array();
 								$this->lock($component);
@@ -295,7 +313,7 @@ Class Authentication  {
 					}
 				} else {
 					//var_dump($methodid);die();
-				//	var_dump("coba ".$methodid);
+					//var_dump($_SERVER['HTTP_X_REQUESTED_WITH']);die();
 					if($this->CI->session->userdata('role_id') != -99){
 						//print_r($this->CI->session->userdata('role_id'));
 					//print_r($_SERVER);
@@ -343,8 +361,12 @@ Class Authentication  {
 				
 				$data['menu'] = '';
 				$data['class_uri'] = $this->generate_class_uri();
-				
+				//var_dump($data['class_uri']);die();
+				//var_dump($data['class_uri']);die();
+				//var_dump($array);
 				$component = array_merge($this->data,$data,$array);
+				//var_dump($component);
+				//var_dump($component);die();
 				//print_r($this->data['path_template'] ."/ajax");
 				//print_r($this->data['path_template'] ."/ajax");
 				$this->CI->load->view($this->data['path_template'] ."/ajax",$component); 
@@ -688,11 +710,13 @@ Class Authentication  {
 		$class_uri = '';
 		$last_class = '';
 		$last_class2 = '';
+		//var_dump($this->module);
 		if(strlen(trim($this->module)) > 0){
 			$class_uri .= $this->module;
 			$last_class = $this->module;
 		}
 		//print_r($this->class);
+		// var_dump($this->class);
 		if(strlen(trim($this->directory)) > 0){
 			$class_uri .= "/".$this->directory;
 			$explode = explode('/',$this->directory);
@@ -710,6 +734,7 @@ Class Authentication  {
 			}
 		}
          //print_r($class_uri);
+		// var_dump($class_uri);
 		return $class_uri;
 	}
 	
@@ -927,15 +952,16 @@ Class Authentication  {
 	
 	function permission_check($method_id=0){
 		$permission = false;
-		$role_id  = $this->CI->session->userdata('role_id');
-	//	var_dump($method_id);
+		$role_id  = $this->CI->session->userdata('role_id'); //54
+	//	echo $method_id;
+		//var_dump($data_method[25]);
 		if($method_id != 0){
 			$data_method = $this->data['data_method'];
-			//var_dump($data_method[$method_id]);
+			//var_dump($this->role_config[54]);die();
 			if(isset($data_method[$method_id])){
 				$dt_menu = $data_method[$method_id];
-				$token_id = $dt_menu['token_id'];
-				//var_dump($this->role_config);
+				$token_id = $dt_menu['token_id']; //44
+				//var_dump($dt_menu);die();
 				if($token_id == -2){
 					if(!$this->CI->session->userdata('login')){
 						$permission = true;

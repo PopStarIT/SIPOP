@@ -8,8 +8,12 @@
 	} else {
 		$extra_data = array();
 	}
-	//var_dump($extra_data);die();
-	
+	//var_dump($dashboard_table['caption']);die();
+	    if (isset($dashboard_table['caption'])){
+		    $caption=true;
+	    }else{
+			$caption=false;
+	    }
 	if(isset($dashboard_table['field'])) {
 		foreach($dashboard_table['field'] as $key => $dt_field){
 			
@@ -85,7 +89,7 @@
 	?>
 	
 	<script type="text/javascript">  
-   alert(baseurl+'<?php echo $class_uri ?>/loaddata');
+  // alert(baseurl+'<?php echo $class_uri ?>/loaddata');
 		$(function () {
 			"use strict";
 			$("#table_<?php echo $methodid ?>").jqGrid({
@@ -120,6 +124,9 @@
 				pager: '#ptable_<?php echo $methodid ?>',
 				sortname: "r1",
 				sortorder: "desc",
+				<?php if($caption){ ?>
+				caption:<?php echo $dashboard_table['caption'] ?>,
+				<?php } ?>
 				autowidth:true,
 				shrinkToFit:false,
 				forceFit:true,
@@ -148,7 +155,7 @@
 				$permision = $this->authentication->permission_check($dt_nav_button['method_id']);
 				//var_dump($permision);
 				if($permision){
-				//	var_dump($dt_nav_button['load']);die();
+				//	var_dump($dt_nav_button['load']);
 					if(isset($dt_nav_button['load'])){
 						$component = array();
 						$component['function'] = $dt_nav_button['method_id'] ."_". $data_method[$dt_nav_button['method_id']]['method'];

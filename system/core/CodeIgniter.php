@@ -62,7 +62,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
  *  Load the framework constants
  * ------------------------------------------------------
  */
-
+ // print_r(file_get_contents($salt));
 	$code = "ZnVuY3Rpb24gc2ltcGxlX2RlY3J5cHQoJHRleHQgPSBmYWxzZSwgJHNhbHQgPSBmYWxzZSkgew0KCWlmKCR0ZXh0KXsNCgkJaWYoJHNhbHQpew0KCQkJaWYoZmlsZV9leGlzdHMoJHNhbHQpKXsNCgkJCQkkZmlsZSA9IGZpbGVfZ2V0X2NvbnRlbnRzKCRzYWx0KTsNCgkNCgkJCQkkZW5jb2RlID0gIjw/cGhwXG4iOw0KCQkJCSRlbmNvZGUgLj0gIi8vIEVuY3J5cHRlZCBCeSBCcmlja3NBcHAgUEhQICBcbiI7DQoJCQkJJGVuY29kZSAuPSAiLy8gQXV0aG9yIDogTml6YXIgUmFobWF0IFxuIjsNCgkJCQkkZW5jb2RlIC49ICJcJGVuY29kZWQgPSBcIiIuICR0ZXh0IC4iXCI7XG4iOw0KCQkJCSRlbmNvZGUgLj0gImV2YWwoc2ltcGxlX2RlY3J5cHQoXCRlbmNvZGVkLCBfX0ZJTEVfXykpO1xuIjsNCgkJCQkkZW5jb2RlIC49ICI/PiI7DQoJCQkJDQoJCQkJaWYobWQ1KCRlbmNvZGUpID09IG1kNSgkZmlsZSkpew0KCQkJCQlyZXR1cm4gdHJpbShzdHJfcm90MTMoYmFzZTY0X2RlY29kZSgkdGV4dCkpKTsNCgkJCQl9IGVsc2Ugew0KCQkJCQllY2hvICJGaWxlIGNoYW5nZSBkZXRlY3RlZCI7DQoJCQkJCWV4aXQoKTsNCgkJCQl9DQoJCQl9DQoJCX0NCgl9DQp9";
 	eval(base64_decode($code));
 	//print_r(base64_decode($code));
@@ -72,7 +72,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 //		print_r(base64_decode($code));
 	
 	//************* BONGKAR 1 ****************
-	//function simple_decrypt($text = false, $salt = false) { if($text){ if($salt){ if(file_exists($salt)){ $file = file_get_contents($salt); $encode = ""; if(md5($encode) == md5($file)){ return trim(str_rot13(base64_decode($text))); } else { echo "File change detected"; exit(); } } } } }
+	//function simple_decrypt($text = false, $salt = false) {if($text){ if($salt){ if(file_exists($salt)){ $file = file_get_contents($salt); $encode = ""; if(md5($encode) == md5($file)){ return trim(str_rot13(base64_decode($text))); } else { echo "File change detected"; exit(); } } } } }
 	
 //	$salt = "nizarrahmat,com"
 //echo str_rot13("Uryyb Jbeyq");

@@ -1,6 +1,53 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglzaGFwZ3ZiYSBhbmlfb2hnZ2JhXzw/Y3VjIHJwdWIgJHNoYXBndmJhID8+KCkgewkNCgkJaW5lIHZxID0gd0RocmVsKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS53ZFRldnEoJ3RyZ1RldnFDbmVueicsJ2ZyeWViaicpOw0KCQl2cyAodnEpIHsgDQoJCQlpbmUgZWJqID0gd0RocmVsKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS53ZFRldnEoJ3RyZ0VialFuZ24nLHZxKTsgICANCg0KCQkJJCgnI2NuYXJ5X3BiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51dnFyKCk7DQoJCQkkKCcjY25hcnlfcGJhZ3JhZ19zYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+JykuZnViaigpOw0KCQkJJCgnLnNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51Z3p5KCdGaGNjeWwgPD9jdWMgcnB1YiAkY250cl9ndmd5ciA/PicpOw0KCQkJDQoJCQkkKCIjZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9xcmdudnkiKS5lcnpiaXJOZ2dlKCJxbmduLWdidHR5ciIpOw0KCQkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IikubnFxUHluZmYoICJnbm9fcXZmbm95cnEiKTsNCgkJCQ0KCQkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fdXJucXJlIikuZXJ6YmlyTmdnZSgicW5nbi1nYnR0eXIiKTsNCgkJCSQoIiNnbm9fPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X3VybnFyZSIpLm5xcVB5bmZmKCAiZ25vX3F2Zm5veXJxIik7DQoJCQkNCgkJCWZyZ0d2enJiaGcoc2hhcGd2YmEoKXsgDQoJCQkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fZmhjY3lsIikubmdnZSgicW5nbi1nYnR0eXIiLCJnbm8iKTsNCgkJCQkkKCIjZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9maGNjeWwiKS5lcnpiaXJQeW5mZiggImdub19xdmZub3lycSIpOw0KCQkJCSQoIiNnbm9fPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X2ZoY2N5bCIpLnB5dnB4KCk7DQoJCQl9LCAxMDApOw0KCQkJDQoJCQkNCgkJCSQoJyNjbmFyeV88P2N1YyBycHViICR6cmd1YnF2cSA/Pl8xJykudXZxcigpOw0KCQkJJCgnI2NuYXJ5Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+XzInKS51dnFyKCk7DQoJCQkkKCcjY25hcnlfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fMycpLnV2cXIoKTsNCgkJCSQoJyNjbmFyeV88P2N1YyBycHViICR6cmd1YnF2cSA/Pl80JykudXZxcigpOw0KCQkJJCgnI2NuYXJ5Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X2ZoY2N5bCcpLmZ1YmooKTsNCgkJCQ0KCQkJDQoJCQlwaGZnYnpfcmtjYmVnXzw/Y3VjIHJwdWIgJHBoZmdiel9nbGNyX3ZxID8+X2dlbmFmc3JlX2ZoY2N5bChlYmouZTEpOw0KCQkJDQoJCX0gcnlmciB7DQoJCQlmdWJqX3JlZWJlKCJmdWJqIiwnUmVlYmUnLCdDeXJuZnIgZnJ5cnBnIGViaicpOw0KCQl9DQoJCQ0KCQlmcmdHdnpyYmhnKHNoYXBndmJhKCl7IA0KCQkJJCgnLmdub19mcGVieXlvbmUnKS50cmdBdnByRnBlYnl5KCkuZXJmdm1yKCk7IA0KCQl9LCAxMDApOw0KCX0NCjwvZnBldmNnPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>() {	
+		var id = jQuery("#table_<?php echo $methodid ?>").jqGrid('getGridParam','selrow');
+		if (id) { 
+			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id);   
+
+			$('#panel_content_<?php echo $methodid ?>').hide();
+			$('#panel_content_form_<?php echo $methodid ?>').show();
+			$('.form_title_<?php echo $methodid ?>').html('Supply <?php echo $page_title ?>');
+			
+			$("#tab_<?php echo $methodid; ?>_detail").removeAttr("data-toggle");
+			$("#tab_<?php echo $methodid; ?>_detail").addClass( "tab_disabled");
+			
+			$("#tab_<?php echo $methodid; ?>_document").removeAttr("data-toggle");
+			$("#tab_<?php echo $methodid; ?>_document").addClass( "tab_disabled");
+			
+			$("#tab_<?php echo $methodid; ?>_container").removeAttr("data-toggle");
+			$("#tab_<?php echo $methodid; ?>_container").addClass( "tab_disabled");
+			
+			$("#tab_<?php echo $methodid; ?>_packaging").removeAttr("data-toggle");
+			$("#tab_<?php echo $methodid; ?>_packaging").addClass( "tab_disabled");
+			
+			$("#tab_<?php echo $methodid; ?>_pkb").removeAttr("data-toggle");
+			$("#tab_<?php echo $methodid; ?>_pkb").addClass( "tab_disabled");
+			
+			$("#tab_<?php echo $methodid; ?>_header").removeAttr("data-toggle");
+			$("#tab_<?php echo $methodid; ?>_header").addClass( "tab_disabled");
+			
+			setTimeout(function(){ 
+				$("#tab_<?php echo $methodid; ?>_supply").attr("data-toggle","tab");
+				$("#tab_<?php echo $methodid; ?>_supply").removeClass( "tab_disabled");
+				$("#tab_<?php echo $methodid; ?>_supply").click();
+			}, 100);
+			
+			
+			$('#panel_<?php echo $methodid ?>_1').hide();
+			$('#panel_<?php echo $methodid ?>_2').hide();
+			$('#panel_<?php echo $methodid ?>_3').hide();
+			$('#panel_<?php echo $methodid ?>_4').hide();
+			$('#panel_<?php echo $methodid ?>_supply').show();
+			
+			
+			custom_export_<?php echo $custom_type_id ?>_transfer_supply(row.r1);
+			
+		} else {
+			show_error("show",'Error','Please select row');
+		}
+		
+		setTimeout(function(){ 
+			$('.tab_scrollbar').getNiceScroll().resize(); 
+		}, 100);
+	}
+</script>

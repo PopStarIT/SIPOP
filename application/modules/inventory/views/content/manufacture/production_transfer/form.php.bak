@@ -159,7 +159,7 @@
 													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",'work_order_request_id','');			
 													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",'work_order_request_list_id','');			
 													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",'work_order_transfer_detail_id','');			
-													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",'stock_move_id','');		
+													$this->ecc_library->form('text','',"form_".$methodid."_supply",'stock_move_id','');		
 													$this->ecc_library->form('text','From',"form_".$methodid."_supply",'from','','','');
 													$this->ecc_library->form('date','Receive Date',"form_".$methodid."_supply",'receive_date','','','');
 													$this->ecc_library->form('text','Receive No',"form_".$methodid."_supply",'receive_no','','','');
@@ -171,12 +171,8 @@
 														<i class="fa fa-save"></i> ADD / UPDATE
 													</button>
 												</div>
-												<br />										
 											</form>
-											 <?php
-										  	$this->ecc_library->form('readonly','Asset',"form_".$methodid."_supply",'mat_asset_id','','','get_mat_item_id',array('extra_param' => array(0 => array('field' => 'mat_item_id' ))));
-												
-												?>
+											
 										</div>
 									</div>
 									<br>

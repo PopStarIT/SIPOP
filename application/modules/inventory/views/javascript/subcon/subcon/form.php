@@ -1,6 +1,208 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglpbmUgd2lueXZxbmdyID0gJCgiI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS5pbnl2cW5ncih7DQoJCXZ0YWJlcjogW10sDQoJCWVoeXJmOiB7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICANCgkJCXR5X25wcGJoYWdfdGViaGM6IHsNCgkJCQllcmRodmVycTogZ2Vocg0KCQkJfQ0KCQl9IA0KCX0pOw0KCQ0KCXNoYXBndmJhIHJxdmdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4odnEpew0KCQkkLm53bmsoew0KCQkJaGV5OiBvbmZyaGV5Kyd5Ym5xcmUnLA0KCQkJcW5nbjogew0KCQkJCSc8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfZ2J4cmFfYW56cigpID8+JzonPD9jdWMgcnB1YiAkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX3VuZnUoKSA/PicNCgkJCQksY25lbno6ICdxbmduX3BiYWdlbnBnX2Zob3BiYScNCgkJCQksdnEgOiB2cQ0KCQkJfSwNCgkJCXFuZ25HbGNyOiAnd2ZiYScsDQoJCQl6cmd1YnE6ICdjYmZnJywNCgkJCWZocHByZmY6IHNoYXBndmJhKHFuZ24pew0KCQkJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3BiYWdlbnBnX2Zob3BiYV92cScpLmlueShxbmduWzBdLnBiYWdlbnBnX2Zob3BiYV92cSk7DQoJCQkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcGJhZ2VucGdfZmhvcGJhX2FiJykuaW55KHFuZ25bMF0ucGJhZ2VucGdfZmhvcGJhX2FiKTsNCgkJCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9wYmFnZW5wZ19maG9wYmFfcW5ncl9mZ25lZycpLmlueShxbmduWzBdLnBiYWdlbnBnX2Zob3BiYV9xbmdyX2ZnbmVnKTsNCgkJCQkNCgkJCQlwdW5hdHJfc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9jbmVnYXJlX3ZxKHFuZ25bMF0uY25lZ2FyZV92cSk7DQoJCQkJcHVuYXRyX3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fdmFpX3R5X25wcGJoYWdfdnEocW5nblswXS52YWlfdHlfbnBwYmhhZ192cSk7DQoJCQkJDQoJCQkJZnJnR3Z6cmJoZyhzaGFwZ3ZiYSgpeyANCgkJCQkJJCgnLmdub19mcGVieXlvbmUnKS50cmdBdnByRnBlYnl5KCkuZXJmdm1yKCk7IA0KCQkJCX0sIDEwMCk7DQoJCQl9DQoJCX0pOw0KCX0NCgkNCglzaGFwZ3ZiYSBwbmFwcnlfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4oKXsNCgkJJCgnI2NuYXJ5X3BiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS5mdWJqKCk7DQoJCSQoJyNjbmFyeV9wYmFncmFnX3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51dnFyKCk7DQoJfQ0KCQ0KCXNoYXBndmJhIGZuaXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4oKXsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS5maG96dmcoKTsNCgl9DQoJDQoJaW5lIHB1cnB4X2Zob3p2ZyA9IDA7DQoJc2hhcGd2YmEgY2JmZ188P2N1YyBycHViICR6cmd1YnF2cSA/Pigpew0KCQl2cyhwdXJweF9maG96dmcgPT0gMCkgew0KCQkJcHVycHhfZmhvenZnID0gMTsNCgkJCWNudHJfeWJucXZhdCgiZnViaiIsJzw/Y3VjIHJwdWIgJGNudHJfZ3ZneXIgPz4nLCdDeXJuZnIgSm52Zy4uLicpOw0KCQkJaW5lIHFuZ24gPSAkKCIjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/PiIpLmZyZXZueXZtcigpOw0KCQkJJC5ud25rKHsNCgkJCQloZXk6IG9uZnJoZXkrJzw/Y3VjIHJwdWIgJHB5bmZmX2hldiA/Pi9jYmZnX25xcV9ycXZnJywNCgkJCQlxbmduOiBxbmduLA0KCQkJCXFuZ25HbGNyOiAnd2ZiYScsDQoJCQkJenJndWJxOiAnY2JmZycsDQoJCQkJZmhwcHJmZjogc2hhcGd2YmEocW5nbil7DQoJCQkJCWNudHJfeWJucXZhdCgidXZxciIpOw0KCQkJCQlwdXJweF9maG96dmcgPSAwOw0KCQkJCQl2cyhxbmduLmlueXZxKXsNCgkJCQkJCWZ1YmpfZmhwcHJmZigiZnViaiIsJzw/Y3VjIHJwdWIgJGNudHJfZ3ZneXIgPz4nLHFuZ24uenJmZm50cik7CQ0KCQkJCQkJJCgnI2NuYXJ5X3BiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS5mdWJqKCk7DQoJCQkJCQkkKCcjY25hcnlfcGJhZ3JhZ19zYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+JykudXZxcigpOw0KCQkJCQkNCgkJCQkJCSQoIiNnbm95cl88P2N1YyBycHViICR6cmd1YnF2cSA/PiIpLmdldnR0cmUoJ2VyeWJucVRldnEnKTsNCgkJCQkJfSByeWZyIHsNCgkJCQkJCWZ1YmpfcmVlYmUoImZ1YmoiLCdSZWViZScscW5nbi56cmZmbnRyKTsNCgkJCQkJfQ0KCQkJCX0sDQoJCQkJcmVlYmU6IHNoYXBndmJhKGt1ZSxyZWViZSl7DQoJCQkJCWZ1YmpfcmVlYmUoImZ1YmoiLGt1ZS5mZ25naGYuZ2JGZ2V2YXQoKSArICcgJyArIGt1ZS5mZ25naGZHcmtnLCdDeXJuZnIgZ2VsIG50bnZhJyk7DQoJCQkJCXB1cnB4X2Zob3p2ZyA9IDA7DQoJCQkJfQ0KCQkJfSk7DQoJCX0NCgl9DQo8L2ZwZXZjZz4=";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	var jvalidate = $("#form_<?php echo $methodid ?>").validate({
+		ignore: [],
+		rules: {                                            
+			gl_account_group: {
+				required: true
+			}
+		} 
+	});
+	
+	//$("#table_<?php echo $methodid ?>_monitor_contract_subcon").trigger('reloadGrid');
+	//$("#table_<?php echo $methodid ?>_monitor_contract_subcon").setGridWidth($('.grid_container_<?php echo $methodid; ?>_monitor_contract_subcon').width() - 20,true).trigger('resize');
+	
+	function edit_<?php echo $methodid ?>(id){
+		$.ajax({
+			url: baseurl+'loader',
+			data: {
+				'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>'
+				,param: 'data_contract_subcon'
+				,id : id
+			},
+			dataType: 'json',
+			method: 'post',
+			success: function(data){
+				$('#form_<?php echo $methodid ?>_contract_subcon_id').val(data[0].contract_subcon_id);
+				$('#form_<?php echo $methodid ?>_contract_subcon_no').val(data[0].contract_subcon_no);
+				$('#form_<?php echo $methodid ?>_contract_subcon_date_start').val(data[0].contract_subcon_date_start);
+				
+				change_form_<?php echo $methodid ?>_partner_id(data[0].partner_id);
+				change_form_<?php echo $methodid ?>_inv_gl_account_id(data[0].inv_gl_account_id);
+				
+				setTimeout(function(){ 
+					$('.tab_scrollbar').getNiceScroll().resize(); 
+				}, 100);
+			}
+		});
+	}
+	
+	function cancel_<?php echo $methodid ?>(){
+		$('#panel_content_<?php echo $methodid ?>').show();
+		$('#panel_content_form_<?php echo $methodid ?>').hide();
+	}
+	
+	function save_<?php echo $methodid ?>(){
+		$('#form_<?php echo $methodid ?>').submit();
+	}
+	
+	var check_submit = 0;
+	function post_<?php echo $methodid ?>(){
+		if(check_submit == 0) {
+			check_submit = 1;
+			page_loading("show",'<?php echo $page_title ?>','Please Wait...');
+			var data = $("#form_<?php echo $methodid ?>").serialize();
+			$.ajax({
+				url: baseurl+'<?php echo $class_uri ?>/post_add_edit',
+				data: data,
+				dataType: 'json',
+				method: 'post',
+				success: function(data){
+					page_loading("hide");
+					check_submit = 0;
+					if(data.valid){
+						show_success("show",'<?php echo $page_title ?>',data.message);	
+						$('#panel_content_<?php echo $methodid ?>').show();
+						$('#panel_content_form_<?php echo $methodid ?>').hide();
+					
+						$("#table_<?php echo $methodid ?>").trigger('reloadGrid');
+					} else {
+						show_error("show",'Error',data.message);
+					}
+				},
+				error: function(xhr,error){
+					show_error("show",xhr.status.toString() + ' ' + xhr.statusText,'Please try again');
+					check_submit = 0;
+				}
+			});
+		}
+	}
+	
+	 $(function() {
+		"use strict";
+	
+		$("#table_<?php echo $methodid ?>_monitor_contract_subcon").jqGrid({
+			url: baseurl + '<?php echo $class_uri ?>/loaddata_monitor_contract',
+			datatype: "json",
+			mtype: "post",
+			postData: {
+				'q': '1',
+				'<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>',
+				work_order_contract_id: 0
+			},
+			colNames: ['SUBCON ID','CONTRACT SUBCON NO','SUBCON OUT NO','SUBCON OUT DATE','PARTNER CODE','PARTNER NAME','ITEM CODE','ITEM NAME','QTY SUBCON','UNIT'],
+		    colModel: [{name: 'r1',hidden: true,index: 'r1',align: 'center'},
+					{name: 'r2',hidden: true,width:160,index: 'r2'},
+					{name: 'r3',width:200,index:'r3'},
+					{name: 'r4',width:100,index: 'r4'},
+					{name: 'r5',hidden: true,width:100,index: 'r5'},
+					{name: 'r6',width:250,index: 'r6'},
+					{name: 'r7',width:100,index: 'r7'},
+					{name: 'r8',width:250,index: 'r8'},
+					{name: 'r9',width:120,index: 'r9'},
+					{name: 'r10',width:80,index: 'r10',align:'center'}],
+			iconSet: "fontAwesome",
+            caption:".:: MONITORING CONTRACT SUBCON ::.",
+            rownumbers: true,
+			rowNum:10,
+			rowList:[10,20,30],
+			pager: '#ptable_<?php echo $methodid ?>_monitor_contract_subcon',
+            sortname: "r1",
+            sortorder: "asc",
+			shrinkToFit:false,
+			autowidth: true,
+			height: 250,
+            jsonReader: { repeatitems : false },
+			viewrecords : true,
+			gridview:true,
+			footerrow: true,
+			userDataOnFooter: true
+			
+			
+		});
+		$("#table_<?php echo $methodid ?>_monitor_contract_subcon").jqGrid("setColProp", "rn", {
+			hidedlg: false
+		});
+
+		$("#table_<?php echo $methodid ?>_monitor_contract_subcon").jqGrid('navGrid', '#ptable_<?php echo $methodid ?>_monitor_contract_subcon', {
+			edit: false,
+			add: false,
+			del: false,
+			view: false,
+			search: false
+		});
+
+		$("#table_<?php echo $methodid ?>_monitor_contract_subcon").jqGrid('filterToolbar', {
+			stringResult: true,
+			searchOnEnter: false,
+			defaultSearch: 'cn',
+			ignoreCase: false
+		});
+		
+		
+	  // $("#table_<?php echo $methodid ?>_monitor_contract_subcon").trigger('reloadGrid');
+	 
+	});
+	
+	//=============== Table untuk per item  tidak digunakan ================
+		
+	 $(function() {
+		"use strict";
+	
+		$("#table_<?php echo $methodid ?>_monitor_subcon_per_item").jqGrid({
+			url: baseurl + '<?php echo $class_uri ?>/loaddata_monitor_jml_per_item',
+			datatype: "json",
+			mtype: "post",
+			postData: {
+				'q': '1',
+				'<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>',
+				work_order_contract_id: 0
+			},
+			colNames: ['SUBCON ID','ITEM_ID','CONTRACT NO','ITEM CODE','ITEM NAME','QTY TOTAL','UNIT'],
+		    colModel: [{name: 'r1',hidden: true,index: 'r1',align: 'center'},
+					{name: 'r2',hidden: true,index: 'r2'},
+					{name: 'r3',hidden: true,index:'r3'},
+					{name: 'r4',width:100,index: 'r4'},
+					{name: 'r5',width:250,index: 'r5'},
+					{name: 'r6',width:150,index: 'r6'},
+					{name: 'r7',width:80,index: 'r7',align:'center'}],
+			iconSet: "fontAwesome",
+            caption:"Total Quantity Per Item",
+            rownumbers: true,
+			rowNum:10,
+			rowList:[10,20,30],
+			pager: '#ptable_<?php echo $methodid ?>_monitor_subcon_per_item',
+            sortname: "r1",
+            sortorder: "asc",
+			shrinkToFit:false,
+			autowidth: true,
+			height: 200,
+            jsonReader: { repeatitems : false },
+			viewrecords : true,
+			gridview:true,
+			
+			
+		});
+		$("#table_<?php echo $methodid ?>_monitor_subcon_per_item").jqGrid("setColProp", "rn", {
+			hidedlg: false
+		});
+
+		$("#table_<?php echo $methodid ?>_monitor_subcon_per_item").jqGrid('navGrid', '#ptable_<?php echo $methodid ?>_monitor_subcon_per_item', {
+			edit: false,
+			add: false,
+			del: false,
+			view: false,
+			search: false
+		});
+
+		$("#table_<?php echo $methodid ?>_monitor_subcon_per_item").jqGrid('filterToolbar', {
+			stringResult: true,
+			searchOnEnter: false,
+			defaultSearch: 'cn',
+			ignoreCase: false
+		});
+		
+		
+	  // $("#table_<?php echo $methodid ?>_monitor_contract_subcon").trigger('reloadGrid');
+	 
+	});
+</script>

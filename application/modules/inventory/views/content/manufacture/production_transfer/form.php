@@ -171,12 +171,8 @@
 														<i class="fa fa-save"></i> ADD / UPDATE
 													</button>
 												</div>
-												<br />										
 											</form>
-											 <?php
-										  	$this->ecc_library->form('readonly','Perkiraan stock',"form_".$methodid."_supply",'mat_asset_id','','','get_mat_item_id',array('extra_param' => array(0 => array('field' => 'mat_item_id' ))));
-												
-												?>
+											
 										</div>
 									</div>
 									<br>

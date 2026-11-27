@@ -10,8 +10,8 @@
 			break;
 				
 			case 'select_pop':
-			//var_dump($extra_data);die
-?>             
+			//var_dump($form_id."_".$form_param);
+?>            
 				<div class="form-group">
 					<label for="<?php echo $form_param ?>"><?php echo $form_label ?></label>
 					<select class="form-control" id="<?php echo $form_id."_".$form_param ?>" name="<?php echo $form_param ?>">
@@ -85,9 +85,12 @@
 					});
 					
 					function change_<?php echo $form_id."_".$form_param ?>(param_id){
-						
-					    //print_r(param_id)
-				//	alert('<?php echo $form_param_key_1 ?>');
+					//	alert("sfdh");
+						//alert(param_id);
+						//console.log(<?php echo $form_id."_".$form_param ?>);
+					   // print_r(param_id)
+				
+					//alert('<?php echo $form_param_key_1 ?>');
 						$.ajax({
 							url: baseurl+'loader',
 							data: {
@@ -108,7 +111,8 @@
 							dataType: 'json',
 							method: 'post',
 							success: function(data){
-							//	alert(data);
+								//console.log(<?php echo $form_id."_".$form_param ?>);
+								//alert(data);
 								if(data){
 									$.each(data, function(key,value) {
 										//alert(key);
@@ -140,7 +144,7 @@
 			</div>
 <?php 
             break;	
-
+		
 			case 'file_photo':
 ?>
            <div class="form-group">
@@ -152,6 +156,30 @@
 			</div>
 <?php 
             break;	
+			
+			case 'photo_trims_1':
+?>
+           <div class="form-group">
+					<?php if($form_label) { ?>
+					<label for="<?php echo $form_param ?>" class="label_<?php echo $form_id."_".$form_param ?>"><?php echo $form_label ?></label>
+					<?php } ?>
+					<input class="form-control <?php echo $form_param ?>" id="<?php echo $form_id ?>_<?php echo $form_param ?>"  name="<?php echo $form_param ?>" type="file"  onchange="picture_trims_1()" accept="image/x-png,image/gif,image/jpeg"/>
+					
+			</div>
+<?php 
+            break;
+			
+			case 'photo_trims_2':
+?>
+           <div class="form-group">
+					<?php if($form_label) { ?>
+					<label for="<?php echo $form_param ?>" class="label_<?php echo $form_id."_".$form_param ?>"><?php echo $form_label ?></label>
+					<?php } ?>
+					<input class="form-control <?php echo $form_param ?>" id="<?php echo $form_id ?>_<?php echo $form_param ?>"  name="<?php echo $form_param ?>" type="file"  onchange="picture_trims_2()" accept="image/x-png,image/gif,image/jpeg"/>
+					
+			</div>
+<?php 
+            break;
 			
 			case 'file_Excel':
 ?>
@@ -166,13 +194,14 @@
             break;	
 			
 			case 'select':
-?>             
+?>            
 				<div class="form-group">
 					<label for="<?php echo $form_param ?>"><?php echo $form_label ?></label>
 					<select class="form-control" id="<?php echo $form_id."_".$form_param ?>" name="<?php echo $form_param ?>">
 					</select>
 				</div>
 				<script type="text/javascript">
+				//alert('<?php echo $form_param_key_1 ?>');
 				// alert("<?php echo $form_value ?>");
 					$('#<?php echo $form_id."_".$form_param ?>').select2({
 				// alert(<?php echo $form_param_key_1 ?>);
@@ -226,6 +255,7 @@
 						dataType: 'json',
 						method: 'post',
 						success: function(data){
+							//alert(data);
 							$("#<?php echo $form_id."_".$form_param ?>").val(null).trigger('change');
 							
 							if(data){
@@ -238,9 +268,10 @@
 					});
 					
 					function change_<?php echo $form_id."_".$form_param ?>(param_id){
-					  // alert("test");
+					  //alert("test");
+					//  console.log(param_id);
 					   //print_r(param_id)
-					//alert(baseurl+'loader');
+					//alert('fdg');
 						$.ajax({
 							url: baseurl+'loader',
 							data: {
@@ -528,6 +559,33 @@
 <?php			
 			break;
 			
+			case 'date2':
+?>		
+				<div class="form-group">
+					<label for="<?php echo $form_param ?>"><?php echo $form_label ?></label>
+					<div class="input-group">
+						<div class="input-group-prepend">
+							<span class="input-group-text"><i class="fa fa-calendar"></i></span>
+						</div>
+						<input class="form-control <?php echo $form_param ?>" id="<?php echo $form_id ?>_<?php echo $form_param ?>"  name="<?php echo $form_param ?>" type="text"  value="<?php echo $form_value ?>" />
+					</div>
+				</div>
+							
+				<script type="text/javascript">
+					
+					$( document ).ready(function() {
+						$('#<?php echo $form_id."_".$form_param ?>').datepicker(
+							{
+								format: 'yyyy-mm-dd',
+								todayBtn: "linked",
+								autoclose: true
+							}
+						);						
+					});
+				</script>
+<?php			
+			break;
+			
 			case 'text':
 ?>		
 				<div class="form-group">
@@ -739,6 +797,130 @@
 
 <?php
             break;
+			
+			case 'select_pop_shipment':
+			//var_dump($form_id."_".$form_param);
+?>            
+				<div class="form-group">
+					<label for="<?php echo $form_param ?>"><?php echo $form_label ?></label>
+					<select class="form-control" id="<?php echo $form_id."_".$form_param ?>" name="<?php echo $form_param ?>">
+					</select>
+				</div>
+				<script type="text/javascript">
+				//alert(baseurl+"loader_pop");
+					$('#<?php echo $form_id."_".$form_param ?>').select2({
+				// alert(<?php echo $form_param_key_1 ?>);
+					ajax: {
+							url: baseurl+"loader",
+							type: "POST",
+							dataType: "json",
+							data: function (params) {
+								//alert(baseurl+"<?php echo $form_param_key_1 ?>");
+								//alert('<?php echo $form_param ?>');
+							  return {
+								'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>'
+								,param: '<?php echo $form_param_key_1 ?>'
+								,param_pop:'db_pop'
+								,q: params.term
+								,page: params.page
+								<?php foreach($extra_data as $key=>$value){ ?>
+										<?php if($key == 'extra_param'){ ?>
+											<?php foreach($value as $extra_param){ ?>
+												, '<?php echo $extra_param["field"] ?>' : function (){
+													return $('#<?php echo $form_id ?>_<?php echo $extra_param["field"] ?>').val();	
+												}									
+											<?php } ?>
+										<?php } ?>
+									<?php } ?>
+							  };
+							},
+						}
+					});
+					
+					
+					$.ajax({
+						url: baseurl+'loader',
+						data: {
+								'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>'
+								,param: '<?php echo $form_param_key_1 ?>'
+								,param_pop:'db_pop'
+								<?php foreach($extra_data as $key=>$value){ ?>
+									<?php if($key == 'extra_param'){ ?>
+										<?php foreach($value as $extra_param){ ?>
+											, '<?php echo $extra_param["field"] ?>' : function (){
+												return $('#<?php echo $form_id ?>_<?php echo $extra_param["field"] ?>').val();	
+											}									
+										<?php } ?>
+									<?php } ?>
+								<?php } ?>
+								<?php if($form_value){ ?>
+								,id : '<?php echo $form_value ?>'
+								<?php } else { ?>
+								,id : -1
+								<?php } ?>
+							},
+						dataType: 'json',
+						method: 'post',
+						success: function(data){
+							$("#<?php echo $form_id."_".$form_param ?>").val(null).trigger('change');
+							//console.log(data);
+							if(data){
+								$.each(data, function(key,value) {
+									newOption = new Option(data[key].text, data[key].id, false, false);
+									$("#<?php echo $form_id."_".$form_param ?>").append(newOption).trigger('change');
+								});
+							}
+						}
+					});
+					
+					function change_<?php echo $form_id."_".$form_param ?>(param_id){
+					//	alert("sfdh");
+						//alert(param_id);
+						//console.log(<?php echo $form_id."_".$form_param ?>);
+					   // print_r(param_id)
+				//alert("<?php echo $form_param ?>");
+				//	alert('<?php echo $form_param_key_1 ?>');
+						$.ajax({
+							url: baseurl+'loader',
+							data: {
+									'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>'
+									,param: '<?php echo $form_param_key_1 ?>'
+									,param_pop:'db_pop'
+									<?php foreach($extra_data as $key=>$value){ ?>
+										<?php if($key == 'extra_param'){ ?>
+											<?php foreach($value as $extra_param){ ?>
+												, '<?php echo $extra_param["field"] ?>' : function (){
+													return $("#<?php echo $form_id ?>_<?php echo $extra_param['field'] ?>").val();	
+												}									
+											<?php } ?>
+										<?php } ?>
+									<?php } ?>
+									,id : param_id
+									},
+							dataType: 'json',
+							method: 'post',
+							success: function(data){
+								console.log('<?php echo $form_param ?>');
+								//alert("<?php echo $form_param ?>");
+								if(data){
+									$.each(data, function(key,value) {
+										//alert(key);
+										if(key == 0) {
+											newOption = new Option(data[key].text, data[key].id, true, true);
+											//alert(data[key].text);
+											$("#<?php echo $form_id."_".$form_param ?>").append(newOption).trigger('change');
+											//$("#<?php echo $form_id."_".$form_param ?>").val(data[key].id);
+											// $("#<?php echo $form_id."_".$form_param ?>").trigger('change');
+										}
+									});
+								}
+
+							}
+						});
+					}
+				</script>
+<?php				
+			break;
 			
 			default:
 				echo "<div class=\"row field\">";

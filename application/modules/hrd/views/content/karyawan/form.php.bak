@@ -3,7 +3,9 @@
 		<div class="card card-statistics h-100"> 
 			<div class="card-body" style="padding: 1.25rem !important">
 				<h5 class="card-title form_title_<?php echo $methodid ?>"><?php echo $page_title ?></h5>
-			
+				<?php
+				//print_r($methodid);
+				?>
 				<div class="tab tab-border">
 					<ul class="nav nav-tabs form_tab_<?php echo $methodid ?>" role="tablist">
 						<li class="nav-item">
@@ -80,7 +82,7 @@
 														//echo base_url();
 														
 												 				?>
-														<!--<img src="<?php echo base_url('assets/img/profile/default.jpeg'); ?>" alt="" height="170px" width="150px" class="rouded-circle img-thumbnail mt-2 gbrphoto"  id="gambar">-->
+														<!--<img src="<?php // base_url('assets/img/profile/default.jpeg'); ?>" alt="" height="170px" width="150px" class="rouded-circle img-thumbnail mt-2 gbrphoto"  id="gambar">-->
 														<img src="<?php echo base_url('assets/img/profile/default.jpeg'); ?>" alt="" height="170px" width="150px" class="rouded-circle img-thumbnail mt-2 gbrphoto"  id="gambar">
 															</div>
 														</div>
@@ -95,8 +97,8 @@
                                                     $this->ecc_library->form('select_pop','Departement',"form_".$methodid,'departement_id','','','plh_departement');
 													$this->ecc_library->form('select_pop','Jabatan',"form_".$methodid,'jabatan_id','','','plh_jabatan');
 													//$this->ecc_library->form('text','Group / Line',"form_".$methodid,'group','','','');	
-                                                    $this->ecc_library->form('select_pop','Group / Line',"form_".$methodid,'group_id','','','plh_group');											    	 $this->ecc_library->form('select_pop','Jam Kerja',"form_".$methodid,'jam_kerja','','','plh_group');
-                                                    $this->ecc_library->form('select_pop','Keterangan Karyawan',"form_".$methodid,'ket_status','','','plh_group');													
+                                                    $this->ecc_library->form('select_pop','Group / Line',"form_".$methodid,'group_id','','','plh_group');											    	 $this->ecc_library->form('select_pop','Jam Kerja',"form_".$methodid,'jam_kerja','','','plh_jam');
+                                                    $this->ecc_library->form('select_pop','Keterangan Karyawan',"form_".$methodid,'ket_status','','','plh_keterangan');													
 												?>
 											</div>
 										</div>

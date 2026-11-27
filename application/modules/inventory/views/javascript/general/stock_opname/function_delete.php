@@ -1,6 +1,48 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglzaGFwZ3ZiYSBhbmlfb2hnZ2JhXzw/Y3VjIHJwdWIgJHNoYXBndmJhID8+KCl7DQoJCWluZSB2cSA9IHdEaHJlbCgiI2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Iikud2RUZXZxKCd0cmdUZXZxQ25lbnonLCdmcnllYmonKTsNCgkJdnMgKHZxKSB7IA0KCQkJaW5lIGViaiA9IHdEaHJlbCgiI2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Iikud2RUZXZxKCd0cmdFYmpRbmduJyx2cSk7ICANCgkJCWZqbnkoew0KCQkJCWd2Z3lyOiAiUGJhc3ZleiBRcnlyZ3IgPD9jdWMgcnB1YiAkY250cl9ndmd5ciA/PiA/IiwNCgkJCQlnbGNyOiAiZGhyZmd2YmEiLA0KCQkJCXFuYXRyZVpicXI6IGdlaHIsDQoJCQkJZnVialBuYXByeU9oZ2diYTogITAsDQoJCQkJcGJhc3Zlek9oZ2diYVB5bmZmOiAib2dhIG9nYS1xbmF0cmUgei0xIiwNCgkJCQlwbmFwcnlPaGdnYmFQeW5mZjogIm9nYSBvZ2EtZnJwYmFxbmVsIHotMSIsDQoJCQkJcGJhc3Zlek9oZ2diYUdya2c6ICJQYmFzdmV6IiwNCgkJCQlwbmFwcnlPaGdnYmFHcmtnOiAiUG5hcHJ5IiwNCgkJCQlvbnB4cWViYzogZ2VociwNCgkJCQlueXliakJoZ2Z2cXJQeXZweCA6IHNueWZyLA0KCQkJfSkuZ3VyYSgoZXJmaHlnKSA9PiB7DQoJCQkJdnMgKGVyZmh5Zy5pbnlocikgew0KCQkJCQljbnRyX3libnF2YXQoImZ1YmoiLCdRcnlyZ3IgPD9jdWMgcnB1YiAkY250cl9ndmd5ciA/PicsJ0N5cm5mciBKbnZnLi4uJyk7DQoJCQkJCSQubnduayh7DQoJCQkJCQloZXk6IG9uZnJoZXkrJzw/Y3VjIHJwdWIgJHB5bmZmX2hldiA/Pi9xcnlyZ3InLAkJCQkJCQkJDQoJCQkJCQlxbmduOiB7Jzw/Y3VjIHJwdWIgJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc19nYnhyYV9hbnpyKCkgPz4nOic8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfdW5mdSgpID8+JyxmZ2JweF9iY2FuenJfdnE6ZWJqLmUxfSwNCgkJCQkJCXFuZ25HbGNyOiAnd2ZiYScsDQoJCQkJCQl6cmd1YnE6ICdjYmZnJywNCgkJCQkJCWZocHByZmY6IHNoYXBndmJhKHFuZ24pew0KCQkJCQkJCWNudHJfeWJucXZhdCgidXZxciIpOw0KCQkJCQkJCXB1cnB4X2Zob3p2ZyA9IDA7DQoJCQkJCQkJdnMocW5nbi5pbnl2cSl7DQoJCQkJCQkJCWZ1YmpfZmhwcHJmZigiZnViaiIsJ1FyeXJnciA8P2N1YyBycHViICRjbnRyX2d2Z3lyID8+JyxxbmduLnpyZmZudHIpOwkJCQ0KCQkJCQkJCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS5nZXZ0dHJlKCdlcnlibnFUZXZxJyk7DQoJCQkJCQkJfSByeWZyIHsNCgkJCQkJCQkJZnVial9yZWViZSgiZnViaiIsJ1JlZWJlJyxxbmduLnpyZmZudHIpOw0KCQkJCQkJCX0NCgkJCQkJCX0sDQoJCQkJCQlyZWViZTogc2hhcGd2YmEoa3VlLHJlZWJlKXsNCgkJCQkJCQlmdWJqX3JlZWJlKCJmdWJqIixrdWUuZmduZ2hmLmdiRmdldmF0KCkgKyAnICcgKyBrdWUuZmduZ2hmR3JrZywnQ3lybmZyIGdlbCBudG52YScpOw0KCQkJCQkJCXB1cnB4X2Zob3p2ZyA9IDA7DQoJCQkJCQl9DQoJCQkJCX0pOw0KCQkJCX0gcnlmciB2cyAoZXJmaHlnLnF2Znp2ZmYgPT09IGZqbnkuUXZmenZmZkVybmZiYS5wbmFwcnkpIHsNCgkJCQkJZmpueS5weWJmclpicW55KCk7CQ0KCQkJCX0NCgkJCX0pOw0KCQl9IHJ5ZnIgew0KCQkJZnVial9yZWViZSgiZnViaiIsJ1JlZWJlJywnQ3lybmZyIGZyeXJwZyBlYmonKTsNCgkJfQ0KCX0NCjwvZnBldmNnPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		var id = jQuery("#table_<?php echo $methodid ?>").jqGrid('getGridParam','selrow');
+		if (id) { 
+			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id);  
+			swal({
+				title: "Confirm Delete <?php echo $page_title ?> ?",
+				type: "question",
+				dangerMode: true,
+				showCancelButton: !0,
+				confirmButtonClass: "btn btn-danger m-1",
+				cancelButtonClass: "btn btn-secondary m-1",
+				confirmButtonText: "Confirm",
+				cancelButtonText: "Cancel",
+				backdrop: true,
+				allowOutsideClick : false,
+			}).then((result) => {
+				if (result.value) {
+					page_loading("show",'Delete <?php echo $page_title ?>','Please Wait...');
+					$.ajax({
+						url: baseurl+'<?php echo $class_uri ?>/delete',								
+						data: {'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>',stock_opname_id:row.r1},
+						dataType: 'json',
+						method: 'post',
+						success: function(data){
+							page_loading("hide");
+							check_submit = 0;
+							if(data.valid){
+								show_success("show",'Delete <?php echo $page_title ?>',data.message);			
+								$("#table_<?php echo $methodid ?>").trigger('reloadGrid');
+							} else {
+								show_error("show",'Error',data.message);
+							}
+						},
+						error: function(xhr,error){
+							show_error("show",xhr.status.toString() + ' ' + xhr.statusText,'Please try again');
+							check_submit = 0;
+						}
+					});
+				} else if (result.dismiss === swal.DismissReason.cancel) {
+					swal.closeModal();	
+				}
+			});
+		} else {
+			show_error("show",'Error','Please select row');
+		}
+	}
+</script>

@@ -1,6 +1,43 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglzaGFwZ3ZiYSBhbmlfb2hnZ2JhXzw/Y3VjIHJwdWIgJHNoYXBndmJhID8+KCl7DQoJCWFyal9qYmV4X2JlcXJlX2N5bmEgPSAxOw0KCQlqYmV4X2JlcXJlX2N5bmFfdnEgPSAxOw0KCQkNCgkJJCgnLnNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51Z3p5KCdBcmogPD9jdWMgcnB1YiAkY250cl9ndmd5ciA/PicpOw0KCQkNCgkJY250cl95Ym5xdmF0KCJmdWJqIiwnQXJqIDw/Y3VjIHJwdWIgJGNudHJfZ3ZneXIgPz4nLCdDeXJuZnIgSm52Zy4uLicpOw0KCQkNCgkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IikuZXJ6YmlyTmdnZSgicW5nbi1nYnR0eXIiKTsNCgkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IikubnFxUHluZmYoICJnbm9fcXZmbm95cnEiKTsNCgkJDQoJCSQoIiNnbm9fPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X3puZ3Jldm55IikuZXJ6YmlyTmdnZSgicW5nbi1nYnR0eXIiKTsNCgkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fem5ncmV2bnkiKS5ucXFQeW5mZiggImdub19xdmZub3lycSIpOw0KCQkNCgkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fc2JlcnBuZmciKS5lcnpiaXJOZ2dlKCJxbmduLWdidHR5ciIpOw0KCQkkKCIjZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9zYmVycG5mZyIpLm5xcVB5bmZmKCAiZ25vX3F2Zm5veXJxIik7DQoJCQ0KCQkkKCIjZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl91cm5xcmUiKS5weXZweCgpOw0KCQkNCgkJJCgnI2NuYXJ5X3BiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51dnFyKCk7DQoJCSQoJyNjbmFyeV9wYmFncmFnX3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS5mdWJqKCk7DQoJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9qYmV4X2JlcXJlX2N5bmFfdnEnKS5pbnkoJycpOw0KCQl0cmdhcmtnZ2VuYWZhYigyMCwgJ3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5famJleF9iZXFyZV9jeW5hX2FiJyk7DQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X2piZXhfYmVxcmVfY3luYV9xbmdyJykuaW55KCc8P2N1YyBycHViIHFuZ3IoJ0wtei1xJykgPz4nKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5famJleF9iZXFyZV9lcmRodmVycV9xbmdyJykuaW55KCc8P2N1YyBycHViIHFuZ3IoJ0wtei1xJykgPz4nKTsNCgkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9qYmV4X2JlcXJlX2N5bmFfdnEnKS5pbnkoJycpOw0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfamJleF9iZXFyZV92cScpLmlueSgnJyk7DQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9kaG5hZ3ZnbF9jeW5hJykuaW55KDApOw0KCQkNCgkJJCgiI2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eSIpLmdldnR0cmUoJ2VyeWJucVRldnEnKTsNCgkJDQoJCSQoJy5vaGdnYmFfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X3JxdmcnKS51dnFyKCk7DQoJCSQoJy5vaGdnYmFfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X2FyaicpLmZ1YmooKTsNCgkJDQoJCWZyZ0d2enJiaGcoc2hhcGd2YmEoKXsgDQoJCQlwdW5hdHJfc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfb2J6X2NlYnByZmZfdnEoLTEpOw0KCQkJJCgnLmdub19mcGVieXlvbmUnKS50cmdBdnByRnBlYnl5KCkuZXJmdm1yKCk7IA0KCQl9LCA1MDApOw0KCX0NCjwvZnBldmNnPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		new_work_order_plan = 1;
+		work_order_plan_id = 1;
+		
+		$('.form_title_<?php echo $methodid ?>').html('New <?php echo $page_title ?>');
+		
+		page_loading("show",'New <?php echo $page_title ?>','Please Wait...');
+		
+		$("#tab_<?php echo $methodid; ?>_detail").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_detail").addClass( "tab_disabled");
+		
+		$("#tab_<?php echo $methodid; ?>_material").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_material").addClass( "tab_disabled");
+		
+		$("#tab_<?php echo $methodid; ?>_forecast").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_forecast").addClass( "tab_disabled");
+		
+		$("#tab_<?php echo $methodid; ?>_header").click();
+		
+		$('#panel_content_<?php echo $methodid ?>').hide();
+		$('#panel_content_form_<?php echo $methodid ?>').show();
+		
+		$('#form_<?php echo $methodid ?>_work_order_plan_id').val('');
+		getnexttransno(20, 'form_<?php echo $methodid ?>_work_order_plan_no');
+		$('#form_<?php echo $methodid ?>_work_order_plan_date').val('<?php echo date('Y-m-d') ?>');
+		$('#form_<?php echo $methodid ?>_work_order_required_date').val('<?php echo date('Y-m-d') ?>');
+		
+		$('#form_<?php echo $methodid ?>_detail_work_order_plan_id').val('');
+		$('#form_<?php echo $methodid ?>_detail_work_order_id').val('');
+		$('#form_<?php echo $methodid ?>_detail_quantity_plan').val(0);
+		
+		$("#table_<?php echo $methodid ?>_detail").trigger('reloadGrid');
+		
+		$('.button_<?php echo $methodid ?>_detail_edit').hide();
+		$('.button_<?php echo $methodid ?>_detail_new').show();
+		
+		setTimeout(function(){ 
+			//change_form_<?php echo $methodid ?>_detail_bom_process_id(-1);
+			$('.tab_scrollbar').getNiceScroll().resize(); 
+		}, 500);
+	}
+</script>

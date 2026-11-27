@@ -86,16 +86,16 @@
 											
 											      <div class="row">
 												  <div class="col-xl-9 col-md-12 col-lg-12" >
-												   <!-- <div class="col-xs-12 col-lg-9 col-md-12 col-sm-12"> -->
+												   <!-- <div class="col-xs-12 col-lg-9 col-md-12 col-sm-12"> 
 												     <div class="col-xs-12 col-lg-12 col-md-12 col-sm-12">
 												   
-                                                    <canvas id="content_<?php echo $methodid ?>_chart"></canvas>
+                                                    <canvas id="content_<?php //echo $methodid ?>_chart"></canvas>
 												    </div>
-												  
+												  -->
 												 </div>
 												 <div class="col-xl-3" >
 											     <div class="col-xl-12 col-lg-12 col-md-12">
-										           <a href="javascript:add_tab('1057','Report','<?php echo $data_method['1057']['link'] ?>','fa fa-file-text')" class="tile tile-info tile-valign" >
+										           <a href="javascript:add_tab('781057','Report','<?php echo $data_method['781057']['link'] ?>','fa fa-file-text')" class="tile tile-info tile-valign" >
 												   <div class="att att-absen">Attendance & Report</div>
 												   <span class="fa fa-list"></span>
 												   <div class="att att-absen dir-att"></div>
@@ -253,8 +253,8 @@
           <div class="modal-body">
 		     <div class="row">
                 <div class="col-xl-12">
-                 <table id="table_<?php echo $methodid ?>_keterangan_CL"></table>
-                 <div id="ptable_<?php echo $methodid ?>_keterangan_CL"></div>                                                     
+                 <table id="table_<?php echo $methodid ?>_keterangan_P3"></table>
+                 <div id="ptable_<?php echo $methodid ?>_keterangan_P3"></div>                                                     
                 </div>
               </div>
           </div>
@@ -266,35 +266,36 @@
 </div>
  
 <script type="text/javascript">
-//content_<?php echo $methodid ?>_chart
+    //content_<?php echo $methodid ?>_chart
     //var ctx  = $("#content_<?php echo $methodid ?>_chart").getContext('2d');
 	
-	 var ctx = document.getElementById('content_<?php echo $methodid ?>_chart').getContext('2d');
- 	 // alert (ctx);
-	 var chart = new Chart(ctx, {
-        // The type of chart we want to create
-        type: 'bar',
-        // The data for our dataset
-        data: {
-            labels: ['M-(Absen)','S-Sakit','C-cuti','CL-cuti lahir','P2-ijin','P3','Ip'],
-            datasets: [{
-                label:'M',
-                backgroundColor: ['rgb(255, 99, 132)', 'rgba(56, 86, 255, 0.87)', 'rgb(60, 179, 113)','rgb(175, 238, 239)','rgb(184, 134, 11)','rgb (169, 169, 169)',
-				                  'rgb(85, 107, 47)'],
-                borderColor: ['rgb(255, 99, 132)'],
-                data: ['<?php echo $jumlah_M ?>','<?php echo $jumlah_S ?>','<?php echo $jumlah_cuti ?>','<?php echo $jumlah_cuti_lahir ?>',
-				       '<?php echo $jumlah_P2 ?>','<?php echo $jumlah_P3 ?>','<?php echo $jumlah_IP ?>' ]
-            }]
-        },
-        // Configuration options go here
-        options: {
-            scales: {
-                yAxes: [{
-                    ticks: {
-                        beginAtZero:true
-                    }
-                }]
-            }
-        }
-     });
+ // sementara di komentar dahulu karena belum terindetifikasi errornya	
+//	 var ctx = document.getElementById('content_<?php echo $methodid ?>_chart').getContext('2d');
+// 	 // alert (ctx);
+//	 var chart = new Chart(ctx, {
+//        // The type of chart we want to create
+//        type: 'bar',
+//        // The data for our dataset
+//        data: {
+//            labels: ['M-(Absen)','S-Sakit','C-cuti','CL-cuti lahir','P2-ijin','P3','Ip'],
+//            datasets: [{
+//                label:'M',
+//                backgroundColor: ['rgb(255, 99, 132)', 'rgba(56, 86, 255, 0.87)', 'rgb(60, 179, 113)','rgb(175, 238, 239)','rgb(184, 134, 11)','rgb (169, 169, 169)',
+//				                  'rgb(85, 107, 47)'],
+//                borderColor: ['rgb(255, 99, 132)'],
+//                data: ['<?php echo $jumlah_M ?>','<?php echo $jumlah_S ?>','<?php echo $jumlah_cuti ?>','<?php echo $jumlah_cuti_lahir ?>',
+//				       '<?php echo $jumlah_P2 ?>','<?php echo $jumlah_P3 ?>','<?php echo $jumlah_IP ?>' ]
+//            }]
+//        },
+//        // Configuration options go here
+//        options: {
+//            scales: {
+//                yAxes: [{
+//                    ticks: {
+//                        beginAtZero:true
+//                    }
+//                }]
+//            }
+//        }
+//     });
 </script>

@@ -1,6 +1,48 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglzaGFwZ3ZiYSBhbmlfb2hnZ2JhXzw/Y3VjIHJwdWIgJHNoYXBndmJhID8+KCl7DQoJCWluZSB2cSA9IHdEaHJlbCgiI2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Iikud2RUZXZxKCd0cmdUZXZxQ25lbnonLCdmcnllYmonKTsNCgkJdnMgKHZxKSB7IA0KCQkJaW5lIGViaiA9IHdEaHJlbCgiI2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Iikud2RUZXZxKCd0cmdFYmpRbmduJyx2cSk7ICANCgkJCWZqbnkoew0KCQkJCWd2Z3lyOiAiUGJhc3ZleiBQbmFwcnkgTmNjZWJpciA8P2N1YyBycHViICRjbnRyX2d2Z3lyID8+ID8iLA0KCQkJCWdsY3I6ICJkaHJmZ3ZiYSIsDQoJCQkJcW5hdHJlWmJxcjogZ2VociwNCgkJCQlmdWJqUG5hcHJ5T2hnZ2JhOiAhMCwNCgkJCQlwYmFzdmV6T2hnZ2JhUHluZmY6ICJvZ2Egb2dhLXFuYXRyZSB6LTEiLA0KCQkJCXBuYXByeU9oZ2diYVB5bmZmOiAib2dhIG9nYS1mcnBiYXFuZWwgei0xIiwNCgkJCQlwYmFzdmV6T2hnZ2JhR3JrZzogIlBiYXN2ZXoiLA0KCQkJCXBuYXByeU9oZ2diYUdya2c6ICJQbmFwcnkiLA0KCQkJCW9ucHhxZWJjOiBnZWhyLA0KCQkJCW55eWJqQmhnZnZxclB5dnB4IDogc255ZnIsDQoJCQl9KS5ndXJhKChlcmZoeWcpID0+IHsNCgkJCQl2cyAoZXJmaHlnLmlueWhyKSB7DQoJCQkJCWNudHJfeWJucXZhdCgiZnViaiIsJ1BuYXByeSBOY2NlYmlyIDw/Y3VjIHJwdWIgJGNudHJfZ3ZneXIgPz4gJywnQ3lybmZyIEpudmcuLi4nKTsNCgkJCQkJJC5ud25rKHsNCgkJCQkJCWhleTogb25mcmhleSsnPD9jdWMgcnB1YiAkcHluZmZfaGV2ID8+L3BuYXByeV9uY2NlYmlyJywJCQkJCQkJCQ0KCQkJCQkJcW5nbjogeyc8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfZ2J4cmFfYW56cigpID8+JzonPD9jdWMgcnB1YiAkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX3VuZnUoKSA/PicsZmdicHhfYmNhbnpyX3ZxOmViai5lMX0sDQoJCQkJCQlxbmduR2xjcjogJ3dmYmEnLA0KCQkJCQkJenJndWJxOiAnY2JmZycsDQoJCQkJCQlmaHBwcmZmOiBzaGFwZ3ZiYShxbmduKXsNCgkJCQkJCQljbnRyX3libnF2YXQoInV2cXIiKTsNCgkJCQkJCQlwdXJweF9maG96dmcgPSAwOw0KCQkJCQkJCXZzKHFuZ24uaW55dnEpew0KCQkJCQkJCQlmdWJqX2ZocHByZmYoImZ1YmoiLCdQbmFwcnkgTmNjZWJpciA8P2N1YyBycHViICRjbnRyX2d2Z3lyID8+JyxxbmduLnpyZmZudHIpOwkJCQ0KCQkJCQkJCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS5nZXZ0dHJlKCdlcnlibnFUZXZxJyk7DQoJCQkJCQkJfSByeWZyIHsNCgkJCQkJCQkJZnVial9yZWViZSgiZnViaiIsJ1JlZWJlJyxxbmduLnpyZmZudHIpOw0KCQkJCQkJCX0NCgkJCQkJCX0sDQoJCQkJCQlyZWViZTogc2hhcGd2YmEoa3VlLHJlZWJlKXsNCgkJCQkJCQlmdWJqX3JlZWJlKCJmdWJqIixrdWUuZmduZ2hmLmdiRmdldmF0KCkgKyAnICcgKyBrdWUuZmduZ2hmR3JrZywnQ3lybmZyIGdlbCBudG52YScpOw0KCQkJCQkJCXB1cnB4X2Zob3p2ZyA9IDA7DQoJCQkJCQl9DQoJCQkJCX0pOw0KCQkJCX0gcnlmciB2cyAoZXJmaHlnLnF2Znp2ZmYgPT09IGZqbnkuUXZmenZmZkVybmZiYS5wbmFwcnkpIHsNCgkJCQkJZmpueS5weWJmclpicW55KCk7CQ0KCQkJCX0NCgkJCX0pOw0KCQl9IHJ5ZnIgew0KCQkJZnVial9yZWViZSgiZnViaiIsJ1JlZWJlJywnQ3lybmZyIGZyeXJwZyBlYmonKTsNCgkJfQ0KCX0NCjwvZnBldmNnPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		var id = jQuery("#table_<?php echo $methodid ?>").jqGrid('getGridParam','selrow');
+		if (id) { 
+			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id);  
+			swal({
+				title: "Confirm Cancel Approve <?php echo $page_title ?> ?",
+				type: "question",
+				dangerMode: true,
+				showCancelButton: !0,
+				confirmButtonClass: "btn btn-danger m-1",
+				cancelButtonClass: "btn btn-secondary m-1",
+				confirmButtonText: "Confirm",
+				cancelButtonText: "Cancel",
+				backdrop: true,
+				allowOutsideClick : false,
+			}).then((result) => {
+				if (result.value) {
+					page_loading("show",'Cancel Approve <?php echo $page_title ?>','Please Wait...');
+					$.ajax({
+						url: baseurl+'<?php echo $class_uri ?>/cancel_approve',								
+						data: {'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>',stock_opname_id:row.r1},
+						dataType: 'json',
+						method: 'post',
+						success: function(data){
+							page_loading("hide");
+							check_submit = 0;
+							if(data.valid){
+								show_success("show",'Cancel Approve <?php echo $page_title ?>',data.message);			
+								$("#table_<?php echo $methodid ?>").trigger('reloadGrid');
+							} else {
+								show_error("show",'Error',data.message);
+							}
+						},
+						error: function(xhr,error){
+							show_error("show",xhr.status.toString() + ' ' + xhr.statusText,'Please try again');
+							check_submit = 0;
+						}
+					});
+				} else if (result.dismiss === swal.DismissReason.cancel) {
+					swal.closeModal();	
+				}
+			});
+		} else {
+			show_error("show",'Error','Please select row');
+		}
+	}
+</script>

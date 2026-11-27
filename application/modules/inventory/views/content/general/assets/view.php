@@ -51,7 +51,7 @@
 																		</div>
 																	</div>  
 																</form>
-																<button type="button" class="btn btn-default" onclick="javascript:print_<?php echo $methodid ?>_asset('xlsx');">
+															<button type="button" class="btn btn-default" onclick="javascript:print_<?php echo $methodid ?>_asset('xlsx');">
 																	<i class="fa fa-search"></i> Print Xlsx
 																</button>
 															</div>
@@ -113,7 +113,7 @@
 															</div>
 														 </div>  
 													  </form>
-													  <button type="button" class="btn btn-default" onclick="javascript:print_<?php echo $methodid ?>_outgoing('xlsx');">
+													 <button type="button" class="btn btn-default" onclick="javascript:print_<?php echo $methodid ?>_outgoing('xlsx');">
 														<i class="fa fa-search"></i> Print Xlsx
 													  </button>
 												   </div>

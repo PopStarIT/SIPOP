@@ -167,8 +167,9 @@ class Users extends CI_Controller {
 			$this->rpc_service->setSP("dbo.sp_user_login");
 			$this->rpc_service->addField('username',$username);
 			$this->rpc_service->addField('password',md5($password));
-			
-			$result = $this->rpc_service->resultJSON();
+			//var_dump(md5($password)); die();
+			//$result = $this->rpc_service->resultJSON();
+			//$result = $this->rpc_service->resultJSON_pop();
 			//echo $result->XML->saveXML();die;
 			//$kode='p4Lm7578t';
 			//var_dump(md5($kode));
@@ -187,6 +188,7 @@ class Users extends CI_Controller {
 							$nama_pt = $data['nama_pt'];
 							$type_fasilitas_kode = $data['type_fasilitas_kode'];
 							$retained_earning_gl_account_code = $data['retained_earning_gl_account_code'];
+							
 							//var_dump($data);die();
 							$newdata = array(
 								'user_id'  => $user_id,

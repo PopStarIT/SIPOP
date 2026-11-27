@@ -32,12 +32,3 @@
 			</div>
 		</div>
 	</div>
-	
-	<div id="panel_print_<?php echo $methodid ?>" style="display:none"></div>
-	
-	<form id="form_<?php echo $methodid ?>_print" action="<?php echo base_url() . $class_uri ?>/loaddata" method="POST" target="panel_print_<?php echo $methodid ?>" style="display:none">
-		<input type="hidden" id="form_<?php echo $methodid ?>_print_csrf" name="<?php echo $this->security->get_csrf_token_name() ?>" value="<?php echo $this->security->get_csrf_hash() ?>" />
-		<input type="hidden" id="form_<?php echo $methodid ?>_print_format" name="format" value="" />
-		<input type="hidden" id="form_<?php echo $methodid ?>_print_print" name="print" value="1" />
-	</form>
-</div>

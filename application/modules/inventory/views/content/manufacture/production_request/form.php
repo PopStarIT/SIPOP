@@ -1,7 +1,7 @@
 <div class="row">
 	<div class="col-xl-12">     
 		<div class="card card-statistics h-100"> 
-			<div class="card-body" style="padding: 1.25rem !important">
+			<div class="card-body" style="padding: 1.25rem !exportant">
 				<h5 class="card-title form_title_<?php echo $methodid ?>"><?php echo $page_title ?></h5>
 				<div class="tab tab-border">
 					<ul class="nav nav-tabs form_tab_<?php echo $methodid ?>" role="tablist">
@@ -16,6 +16,8 @@
 								Detail
 							</a>	
 						</li>
+						
+						
 					</ul>
 					
 					<div class="tab-content">
@@ -31,18 +33,12 @@
 										<div class="row">
 											<div class="col-xl-6">
 												<?php 
-													$this->ecc_library->form('select','Work Process',"form_".$methodid,'work_process_id','','','work_process_user');
+													$this->ecc_library->form('select','Production Plan',"form_".$methodid,'work_order_plan_id','','','production_plan');
 													$this->ecc_library->form('text','Production Request No',"form_".$methodid,'work_order_request_no','','','');
-													
+													$this->ecc_library->form('date','Production Request Date',"form_".$methodid,'work_order_request_date','','','');													
 												?>
 											</div>
-											
-											<div class="col-xl-6">
-												<?php 
-													$this->ecc_library->form('select','Production Plan',"form_".$methodid,'work_order_plan_id','','','get_work_order_plan_process',array('extra_param' => array(0 => array('field' => 'work_process_id' ))));
-													$this->ecc_library->form('date','Production Request Date',"form_".$methodid,'work_order_request_date','','','');
-												?>
-											</div>
+			
 											
 										</div>
 									</form>
@@ -71,33 +67,42 @@
 										<div class="row">
 											<div class="col-xl-9">
 												<div class="row">
-													<div class="col-xl-6">
+													<div class="col-xl-4">
 														<?php
 															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",$this->security->get_csrf_token_name(),$this->security->get_csrf_hash());
 															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_order_request_id','','','');
 															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_order_request_detail_id','','','');
-															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_order_plan_id','','','');
-															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_process_id','','','');
-															$this->ecc_library->form('select','FG',"form_".$methodid."_detail",'work_order_detail_id','','','get_work_order_detail_item',array('extra_param' => array(0 => array('field' => 'work_order_plan_id' ),1 => array('field' => 'work_process_id' ))));
+															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_order_request_index','','','');
+															$this->ecc_library->form('select','Item Code',"form_".$methodid."_detail",'item_id','','','item_detail');
 														?>
 													</div>
 													
-													<div class="col-xl-6">
+													<div class="col-xl-4 ">
 														<?php
-															$this->ecc_library->form('select','FG / SFG Process',"form_".$methodid."_detail",'item_id','','','get_item_from_work_order_plan_process',array('extra_param' => array(0 => array('field' => 'work_order_plan_id' ),1 => array('field' => 'work_process_id' ),2 => array('field' => 'work_order_detail_id' ))));
+															$this->ecc_library->form('text','Qty Request',"form_".$methodid."_detail",'quantity_work_order_request','','','');
 														?>
 													</div>
 													
-													<div class="col-xl-6">
-														<?php
-															$this->ecc_library->form('select','Bom',"form_".$methodid."_detail",'bom_id','','','get_bom',array('extra_param' => array(0 => array('field' => 'item_id' ))));
-														?>
+													
+												</div>
+											</div>
+											<div class="col-xl-3 ">
+												<label> &nbsp </label>
+												<div class="input-group">
+													<div class="button_<?php echo $methodid ?>_detail_new" style="display:none">
+														<button type="submit" class="btn btn-success">
+															<i class="fa fa-plus"></i> ADD
+														</button>
 													</div>
 													
-													<div class="col-xl-6 ">
-														<?php
-															$this->ecc_library->form('text','Qty Request',"form_".$methodid."_detail",'quantity_request','','','');
-														?>
+													<div class="button_<?php echo $methodid ?>_detail_edit" style="display:none">
+														<button type="submit" class="btn btn-success">
+															<i class="fa fa-check"></i> SAVE
+														</button>
+														
+														<a class="btn btn-danger" onclick="javascript:cancel_detail_<?php echo $methodid ?>()">
+															<i class="fa fa-times"></i> CANCEL
+														</a>
 													</div>
 												</div>
 											</div>
@@ -105,34 +110,13 @@
 									</form>
 								</div>
 							</div>
-							
-							<div class="row">
-								<div class="col-xl-12">
-									<h3>List Material</h3>
-									<div class="row">
-										<div class="col-xl-12 grid_container_<?php echo $methodid ?>_detail">
-											<table id="table_<?php echo $methodid ?>_detail"></table>
-											<div id="ptable_<?php echo $methodid ?>_detail"></div>                                                     
-										</div>
-									</div>
-								</div>
-							</div>
-							<br>
-							<div class="row">
-								<div class="col-xl-12">
-									<button type="button" class="btn btn-info" onclick="javascript:add_<?php echo $methodid ?>()">
-										Submit Request
-									</button>
-								</div>
-							</div>
 							<br>
 							<br>
 							<div class="row">
 								<div class="col-xl-12">
-									<h3>List Request</h3>
 									<?php 
 										$extra_param = array('methodid'=> $methodid,'extra_param' => array(0 => array('field' => 'work_order_request_id','form_id' => 'form_'. $methodid .'_detail_work_order_request_id')));
-										$this->ecc_library->jqgrid($methodid."_list", $dashboard_table['field_detail_total'], $dashboard_table['field_detail_total_loaddata'],$extra_param); 
+										$this->ecc_library->jqgrid($methodid."_detail", $dashboard_table['field_detail'], $dashboard_table['field_detail_loaddata'],$extra_param); 
 									?>
 								</div>
 							</div>

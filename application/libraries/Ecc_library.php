@@ -46,7 +46,7 @@ class Ecc_library {
 	
 	function jqgrid($table_id,$field,$loaddata,$extra_data=array()){
 		$data = array();
-		//var_dump($table_id);
+		//var_dump($loaddata);
 		$data['table_id'] = $table_id;
 		$data['extra_data'] = $extra_data;
 		$data['field'] = $field;
@@ -371,15 +371,17 @@ class Ecc_library {
 	function get_field_data($view,$field,$extra_param=array()){
 		$this->CI->authentication->plainlayout();
 		$return = array();
-		
+	     //var_dump($_POST['filters']);
 		$page = isset($_POST['page'])?$_POST['page']:1; // get the requested page 
         $rows = isset($_POST['rows'])?$_POST['rows']:10; // get how many rows we want to have into the grid 
         $sidx = isset($_POST['sidx'])?$_POST['sidx']:'r1'; // get index row - i.e. user click to sort 
         $sord = isset($_POST['sord'])?$_POST['sord']:'desc'; // get the direction 
 		$search = isset($_REQUEST['_search'])?$_REQUEST['_search']:false; 
 		$filterRules =  isset($_POST['filters'])?$_POST['filters']:false;
-		
+		//var_dump($filterRules);
 		$decode_filterRules = json_decode($filterRules,true);
+		//var_dump($field);
+		//var_dump($decode_filterRules);
 		if(isset($decode_filterRules)){
 			if(isset($decode_filterRules['rules'])){
 				$rules = $decode_filterRules['rules'];
@@ -390,7 +392,7 @@ class Ecc_library {
 			$decode_filterRules['groupOp'] = 'AND';
 			$rules = array();
 		}
-	
+	    // var_dump(isset($extra_param['where']));
 		if(isset($extra_param['where'])){
 			foreach($extra_param['where'] as $dt_where){
 				$have_key = false;
@@ -415,9 +417,11 @@ class Ecc_library {
 			}
 		}
 	
+	     // var_dump($rules);
 		$decode_filterRules['rules'] = $rules;
 		$filterRules = json_encode($decode_filterRules);
 		
+		 //var_dump($filterRules);
 		$limit =  $rows;
 		$offset =  $rows * ($page - 1);
 		
@@ -445,7 +449,7 @@ class Ecc_library {
 		//$this->CI->rpc_service_portal->addField('offset',$offset);
 		//$this->CI->rpc_service_portal->setWhere($search,$filterRules,$field);
 		//$result = $this->CI->rpc_service_portal->resultJSON();
-
+       // var_dump($filterRules);
         $this->CI->rpc_service->setSP($sp);
 		$this->CI->rpc_service->addField('view',$view);
 		$this->CI->rpc_service->addField('sort',$sort);
@@ -540,6 +544,8 @@ function get_field_data_pop($view2,$field,$extra_param=array()){
 			$decode_filterRules['groupOp'] = 'AND';
 			$rules = array();
 		}
+		
+	//	var_dump($extra_param);
 			
 		if(isset($extra_param['where'])){
 			foreach($extra_param['where'] as $dt_where){
@@ -606,7 +612,7 @@ function get_field_data_pop($view2,$field,$extra_param=array()){
 		
 		//$result = $this->CI->rpc_service->resultJSON();	
 		$result = $this->CI->rpc_service->resultJSON_pop();
-		
+		//var_dump($result);die();
 		$data_result = json_decode($result['data'],true);
 		//var_dump($data_result['xrow']);
 		
@@ -619,6 +625,10 @@ function get_field_data_pop($view2,$field,$extra_param=array()){
 		}
 		
 		$responce = new stdclass();
+		if(isset($extra_param['jml_qty'])){
+			$nilai_total= $extra_param['jml_qty'];
+			$responce->total_qty_contract=$nilai_total;
+		}
 		$responce->page = $page;
 		$responce->records = $records;
 		$responce->total = $total;
@@ -647,7 +657,7 @@ function get_field_data_pop($view2,$field,$extra_param=array()){
 		}
 		
 		if(isset($extra_param['sp_sum'])){
-			$userdata = $this->get_field_data_sum($extra_param['sp_sum'],$field,$extra_param);
+			$userdata = $this->get_field_data_sum_pop($extra_param['sp_sum'],$field,$extra_param);
 			foreach($field as $key => $value){
 				if(isset($value['footer'])){
 					if($value['footer'] != 'sum'){
@@ -1091,6 +1101,96 @@ function get_field_data_pop_spec_temporary($view2,$field,$extra_param=array()){
 		$this->CI->rpc_service->setWhere($search,$filterRules,$field);
 		
 		$result = $this->CI->rpc_service->resultJSON();	
+		$data_result = json_decode($result['data'],true);
+		
+		$userdata = new stdclass();
+		$i=0; 
+		if($data_result){
+			if(isset($data_result['xrow'])){
+				foreach($data_result['xrow'] as $key=>$value){			
+					foreach ($value as $k => $v) {
+						$userdata->$k  = $v;
+					}
+					$i++;
+				}
+			}
+		}
+		
+		
+		return $userdata;
+	}
+	
+	function get_field_data_sum_pop($sp,$field,$extra_param=array()){
+		$this->CI->authentication->plainlayout();
+		$return = array();
+		
+		$page = isset($_POST['page'])?$_POST['page']:1; // get the requested page 
+        $rows = isset($_POST['rows'])?$_POST['rows']:10; // get how many rows we want to have into the grid 
+        $sidx = isset($_POST['sidx'])?$_POST['sidx']:'r1'; // get index row - i.e. user click to sort 
+        $sord = isset($_POST['sord'])?$_POST['sord']:'desc'; // get the direction 
+		$search = isset($_REQUEST['_search'])?$_REQUEST['_search']:false; 
+		$filterRules =  isset($_POST['filters'])?$_POST['filters']:false;
+		
+		$decode_filterRules = json_decode($filterRules,true);
+		if(isset($decode_filterRules)){
+			if(isset($decode_filterRules['rules'])){
+				$rules = $decode_filterRules['rules'];
+			} else {
+				$rules = array();
+			}
+		} else {
+			$decode_filterRules['groupOp'] = 'AND';
+			$rules = array();
+		}
+			
+		
+		if(isset($extra_param['where'])){
+			foreach($extra_param['where'] as $dt_where){
+				$have_key = false;
+				
+				foreach($rules as $key => $value){
+					if($value['field'] == $dt_where['field']){
+						$have_key = true;
+						$rules[$key]['data'] = $dt_where['data'];
+						break;
+					}
+				}
+				
+				if(!$have_key){
+					$data_where = array();
+					$data_where['field'] = $dt_where['field'];
+					$data_where['op'] = 'eq';
+					$data_where['data'] = $dt_where['data'];
+					$rules[] = $data_where;
+				}
+			}
+		}
+		
+		$decode_filterRules['rules'] = $rules;
+		$filterRules = json_encode($decode_filterRules);
+		
+		$limit =  $rows;
+		$offset =  $rows * ($page - 1);
+		
+		$order = isset($_REQUEST['order']) ? $_REQUEST['order'] : array();
+		
+		if($sord == 'asc'){
+			$sord = 1;
+		} else {
+			$sord = 2;
+		}
+		
+		$sort =	$sidx. '='.$sord;	
+	
+		$this->CI->rpc_service->setSP($sp);
+		$this->CI->rpc_service->addField('sort',$sort);
+		$this->CI->rpc_service->addField('limit',$limit);
+		$this->CI->rpc_service->addField('offset',$offset);
+		
+		
+		$this->CI->rpc_service->setWhere($search,$filterRules,$field);
+		
+		$result = $this->CI->rpc_service->resultJSON_pop();	
 		$data_result = json_decode($result['data'],true);
 		
 		$userdata = new stdclass();

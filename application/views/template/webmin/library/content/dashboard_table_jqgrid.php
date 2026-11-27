@@ -1,6 +1,6 @@
 <div class="row">
 	<div class="col-xl-12 grid_container_<?php echo $table_id ?>">
-		<table id="table_<?php echo $table_id ?>" max-width="3000"></table>
+		<table id="table_<?php echo $table_id ?>"></table>
 		<div id="ptable_<?php echo $table_id ?>"></div>
 	</div>
 </div>
@@ -170,11 +170,18 @@ if (isset($field)) {
 				n = $.isArray(colModel) ? colModel.length : 0,
 				idColHeadPrexif = "jqgh_" + this.id + "_";
 
-			$cells.wrapInner("<span class='mywrapping'></span>");
-			$colHeaders.wrapInner("<span class='mywrapping'></span>");
-
-			// $cells.wrapInner("");
-			// $colHeaders.wrapInner("");
+			//$cells.wrapInner("<span class='mywrapping'></span>");
+			//$colHeaders.wrapInner("<span class='mywrapping'></span>");
+			var namatabel="<?php echo $table_id ?>" ;
+			if(namatabel=='781145_detail_scan'){
+               $cells.wrapInner("");
+			   $colHeaders.wrapInner("");
+			 }else{
+				$cells.wrapInner("<span class='mywrapping'></span>");
+			    $colHeaders.wrapInner("<span class='mywrapping'></span>");
+			 }
+			  // $cells.wrapInner("");
+			  // $colHeaders.wrapInner("");
 
 			for (iCol = 0; iCol < n; iCol++) {
 				cm = colModel[iCol];

@@ -14,6 +14,9 @@
 			
 			$("#table_<?php echo $methodid ?>_purchase_request").trigger('reloadGrid');
 			$("#table_<?php echo $methodid ?>_purchase_request").setGridWidth($('.grid_container_<?php echo $methodid; ?>_purchase_request').width() - 20,true).trigger('resize');
+			
+			$("#table_<?php echo $methodid ?>_proforma").trigger('reloadGrid');
+			$("#table_<?php echo $methodid ?>_proforma").setGridWidth($('.grid_container_<?php echo $methodid; ?>_proforma').width() - 20,true).trigger('resize');
 						
 			$('.tab_scrollbar').getNiceScroll().resize(); 
 		}, 1000);
@@ -70,6 +73,10 @@
 	
 	function save_<?php echo $methodid ?>(){
 		$('#form_<?php echo $methodid ?>').submit();
+	}
+	
+	function save_<?php echo $methodid ?>_proforma(){
+		$('#form_<?php echo $methodid ?>_proforma').submit();
 	}
 	
 	var jvalidate = $("#form_<?php echo $methodid ?>").validate({
@@ -161,7 +168,7 @@
 							$("#tab_<?php echo $methodid; ?>_detail").removeClass( "tab_disabled");
 							$("#tab_<?php echo $methodid; ?>_detail").click();
 							purchase_order_id = data.purchase_order_id;
-							$('#form_<?php echo $methodid ?>_purchase_order_id').val(purchase_order_id);
+							$('#form_<?php echo $methodid ?>').val(purchase_order_id);
 							$('#form_<?php echo $methodid ?>_detail_purchase_order_id').val(purchase_order_id);
 								
 							setTimeout(function(){ 
@@ -197,10 +204,80 @@
 		}
 	}
 	
+	function post_<?php echo $methodid ?>_proforma(){
+		if(check_submit == 0) {
+			check_submit = 1;
+			page_loading("show",'Save <?php echo $page_title ?>','Please Wait...');
+			var data = $("#form_<?php echo $methodid ?>_proforma").serialize();
+						
+			$.ajax({
+				url: baseurl+'<?php echo $class_uri ?>/post_add_edit',
+				data: data,
+				dataType: 'json',
+				method: 'post',
+				success: function(data){
+					page_loading("hide");
+					check_submit = 0;
+					alert(data.purchase_order_id);
+					if(data.valid){
+						show_success("show",'<?php echo $page_title ?>',data.message);	
+						
+						if(new_purchase_order == 1){
+							new_purchase_order = 0;
+							$("#tab_<?php echo $methodid; ?>_detail").attr("data-toggle","tab");
+							$("#tab_<?php echo $methodid; ?>_detail").removeClass( "tab_disabled");
+							$("#tab_<?php echo $methodid; ?>_detail").click();
+							purchase_order_id = data.purchase_order_id;
+							$('#form_<?php echo $methodid ?>_purchase_order_id').val(purchase_order_id);
+							$('#form_<?php echo $methodid ?>_detail_purchase_order_id').val(purchase_order_id);
+							$('#form_<?php echo $methodid ?>_proforma_performa_id').val(data.sales_performa_id);
+							$('#form_<?php echo $methodid ?>_proforma_purchase_order_id').val('');
+								
+							setTimeout(function(){ 
+								$("#table_<?php echo $methodid ?>_detail").trigger('reloadGrid');
+								$("#table_<?php echo $methodid ?>_detail").setGridWidth($('.grid_container_<?php echo $methodid; ?>_detail').width() - 20,true).trigger('resize');
+								$('.tab_scrollbar').getNiceScroll().resize(); 
+							}, 500);
+							
+							$('.panel_<?php echo $methodid ?>_proforma_invoice').show();
+							$('.panel_<?php echo $methodid ?>_panel_detail').hide();
+							$('.panel_<?php echo $methodid ?>_panel_purchase_request').hide();
+						//	if(purchase_type_id == 1){
+						//		$('.panel_<?php echo $methodid ?>_panel_detail').show();
+						//		$('.panel_<?php echo $methodid ?>_panel_purchase_request').hide();
+						//	} else {
+						//		$('.panel_<?php echo $methodid ?>_panel_detail').hide();
+						//		$('.panel_<?php echo $methodid ?>_panel_purchase_request').show();
+						//								
+						//	}
+							
+						} else {
+							new_purchase_order = 1;
+							$('#panel_content_<?php echo $methodid ?>').show();
+							$('#panel_content_form_<?php echo $methodid ?>').hide();
+							$("#table_<?php echo $methodid ?>").trigger('reloadGrid');
+						}
+					} else {
+						show_error("show",'Error',data.message);
+					}
+				},
+				error: function(xhr,error){
+					show_error("show",xhr.status.toString() + ' ' + xhr.statusText,'Please try again');
+					check_submit = 0;
+				}
+			});
+		}
+	}
+	
 	/* Detail Function */
 	
 	var beforeclick_<?php echo $methodid ?>_purchase_request = function (rowid, e) {
 		$("#table_<?php echo $methodid ?>_purchase_request").jqGrid('resetSelection');
+		return(true);
+	}
+	
+	var beforeclick_<?php echo $methodid ?>_proforma = function (rowid, e) {
+		$("#table_<?php echo $methodid ?>_proforma").jqGrid('resetSelection');
 		return(true);
 	}
 	

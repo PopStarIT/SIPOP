@@ -1,6 +1,48 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICAKCXNoYXBndmJhIGFuaV9vaGdnYmFfPD9jdWMgcnB1YiAkc2hhcGd2YmEgPz4oKXsKCQlpbmUgZWJqOwkJCgkJdnMoZWJqID0gZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4ubmN2KCkuZWJqKCcuZnJ5cnBncnEnKS5xbmduKCkpewoJCQlmam55KHsKCQkJCWd2Z3lyOiAiUGJhc3ZleiBQbmFwcnkgTmNjZWJpciA/IiwKCQkJCWdsY3I6ICJkaHJmZ3ZiYSIsCgkJCQlxbmF0cmVaYnFyOiBnZWhyLAoJCQkJZnVialBuYXByeU9oZ2diYTogITAsCgkJCQlwYmFzdmV6T2hnZ2JhUHluZmY6ICJvZ2Egb2dhLXFuYXRyZSB6LTEiLAoJCQkJcG5hcHJ5T2hnZ2JhUHluZmY6ICJvZ2Egb2dhLWZycGJhcW5lbCB6LTEiLAoJCQkJcGJhc3Zlek9oZ2diYUdya2c6ICJQYmFzdmV6IiwKCQkJCXBuYXByeU9oZ2diYUdya2c6ICJQbmFwcnkiLAoJCQkJb25weHFlYmM6IGdlaHIsCgkJCQlueXliakJoZ2Z2cXJQeXZweCA6IHNueWZyLAoJCQl9KS5ndXJhKChlcmZoeWcpID0+IHsKCQkJCXZzIChlcmZoeWcuaW55aHIpIHsKCQkJCQljbnRyX3libnF2YXQoImZ1YmoiLCdQbmFwcnkgTmNjZWJpcicsJ0N5cm5mciBKbnZnLi4uJyk7CgkJCQkJJC5ud25rKHsKCQkJCQkJaGV5OiBvbmZyaGV5Kyc8P2N1YyBycHViICRweW5mZl9oZXYgPz4vcG5hcHJ5X25jY2ViaXInLAkJCQkJCQkJCgkJCQkJCXFuZ246IHsnPD9jdWMgcnB1YiAkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX2dieHJhX2FuenIoKSA/Pic6Jzw/Y3VjIHJwdWIgJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc191bmZ1KCkgPz4nLHFyeXZpcmVsX3ZxOmVialswXX0sCgkJCQkJCXFuZ25HbGNyOiAnd2ZiYScsCgkJCQkJCXpyZ3VicTogJ2NiZmcnLAoJCQkJCQlmaHBwcmZmOiBzaGFwZ3ZiYShxbmduKXsKCQkJCQkJCWNudHJfeWJucXZhdCgidXZxciIpOwoJCQkJCQkJcHVycHhfZmhvenZnID0gMDsKCQkJCQkJCXZzKHFuZ24uaW55dnEpewoJCQkJCQkJCWZ1YmpfZmhwcHJmZigiZnViaiIsJ1BuYXByeSBOY2NlYmlyJyxxbmduLnpyZmZudHIpOwkJCQoJCQkJCQkJCSQoJyNnbm95cl88P2N1YyBycHViICR6cmd1YnF2cSA/PicpLlFuZ25Hbm95cigpLnFlbmooKTsKCQkJCQkJCX0gcnlmciB7CgkJCQkJCQkJZnVial9yZWViZSgiZnViaiIsJ1JlZWJlJyxxbmduLnpyZmZudHIpOwoJCQkJCQkJfQoJCQkJCQl9LAoJCQkJCQlyZWViZTogc2hhcGd2YmEoa3VlLHJlZWJlKXsKCQkJCQkJCWZ1YmpfcmVlYmUoImZ1YmoiLGt1ZS5mZ25naGYuZ2JGZ2V2YXQoKSArICcgJyArIGt1ZS5mZ25naGZHcmtnLCdDeXJuZnIgZ2VsIG50bnZhJyk7CgkJCQkJCQlwdXJweF9maG96dmcgPSAwOwoJCQkJCQl9CgkJCQkJfSk7CgkJCQl9IHJ5ZnIgdnMgKGVyZmh5Zy5xdmZ6dmZmID09PSBmam55LlF2Znp2ZmZFcm5mYmEucG5hcHJ5KSB7CgkJCQkJZmpueS5weWJmclpicW55KCk7CQoJCQkJfQoJCQl9KTsKCQl9IHJ5ZnIgewoJCQlmdWJqX3JlZWJlKCJmdWJqIiwnUmVlYmUnLCdDeXJuZnIgZnJ5cnBnIGViaicpOwoJCX0KCX0KPC9mcGV2Y2c+";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		var id = jQuery("#table_<?php echo $methodid ?>").jqGrid('getGridParam','selrow');
+		if (id) { 
+			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id);  
+			swal({
+				title: "Confirm Cancel Approve <?php echo $page_title ?> ?",
+				type: "question",
+				dangerMode: true,
+				showCancelButton: !0,
+				confirmButtonClass: "btn btn-danger m-1",
+				cancelButtonClass: "btn btn-secondary m-1",
+				confirmButtonText: "Confirm",
+				cancelButtonText: "Cancel",
+				backdrop: true,
+				allowOutsideClick : false,
+			}).then((result) => {
+				if (result.value) {
+					page_loading("show",'Cancel Approve <?php echo $page_title ?> ','Please Wait...');
+					$.ajax({
+						url: baseurl+'<?php echo $class_uri ?>/cancel_approve',								
+						data: {'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>',delivery_id:row.r1},
+						dataType: 'json',
+						method: 'post',
+						success: function(data){
+							page_loading("hide");
+							check_submit = 0;
+							if(data.valid){
+								show_success("show",'Cancel Approve <?php echo $page_title ?>',data.message);			
+								$("#table_<?php echo $methodid ?>").trigger('reloadGrid');
+							} else {
+								show_error("show",'Error',data.message);
+							}
+						},
+						error: function(xhr,error){
+							show_error("show",xhr.status.toString() + ' ' + xhr.statusText,'Please try again');
+							check_submit = 0;
+						}
+					});
+				} else if (result.dismiss === swal.DismissReason.cancel) {
+					swal.closeModal();	
+				}
+			});
+		} else {
+			show_error("show",'Error','Please select row');
+		}
+	}
+</script>

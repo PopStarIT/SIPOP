@@ -16,17 +16,12 @@
 								Detail
 							</a>	
 						</li>
-						
-						<li class="nav-item">
-							<a class="nav-link" id="tab_<?php echo $methodid; ?>_forecast" data-toggle="tab" href="#content_<?php echo $methodid; ?>_forecast" role="tab" aria-controls="content_<?php echo $methodid; ?>_forecast" aria-selected="true">
-								Forecast Material
-							</a>	
-						</li>
 						<li class="nav-item">
 							<a class="nav-link" id="tab_<?php echo $methodid; ?>_material" data-toggle="tab" href="#content_<?php echo $methodid; ?>_material" role="tab" aria-controls="content_<?php echo $methodid; ?>_material" aria-selected="true">
 								List Material
 							</a>	
 						</li>
+						
 					</ul>
 					
 					<div class="tab-content">
@@ -121,12 +116,7 @@
 														?>
 													</div>
 													
-													<div class="col-xl-6 ">
-														<?php
-													//	print_r(array('extra_param' => array(0 => array('field' => 'item_id' ))));
-															$this->ecc_library->form('select','Bom Process',"form_".$methodid."_detail",'bom_process_id','','','get_bom_process',array('extra_param' => array(0 => array('field' => 'item_id' ))));
-														?>
-													</div>
+													
 													
 													<div class="col-xl-6">
 														<?php
@@ -143,7 +133,7 @@
 											</div>
 											
 											<div class="col-xl-3">
-												<label> &nbsp </label>
+												<label>   </label>
 												<div class="input-group">
 													<div class="button_<?php echo $methodid ?>_detail_new" style="display:none">
 														<button type="submit" class="btn btn-success">

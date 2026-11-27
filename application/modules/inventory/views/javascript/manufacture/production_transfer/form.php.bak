@@ -1,4 +1,4 @@
-<script type="text/javascript">
+?><script type="text/javascript">
 	var new_work_order_transfer = 1;
 	var work_order_transfer_id = 0;
 	var work_order_request_id = 0;
@@ -19,7 +19,6 @@
     });
 	
 	var click_transfer_<?php echo $methodid ?> = function (id, isSelected) {
-		
 		$('#form_<?php echo $methodid ?>_supply_stock_move_id').val('');
 		$('#form_<?php echo $methodid ?>_supply_work_order_transfer_detail_id').val('');
 		$('#form_<?php echo $methodid ?>_supply_quantity_supply').val(0);
@@ -31,33 +30,8 @@
 			$('#form_<?php echo $methodid ?>_supply_item_work_order_request_list_id').val('');
 		} else {
 			var row = jQuery("#table_<?php echo $methodid ?>_supply").jqGrid('getRowData',id);
-			
-			//---- tambahan untuk cek nilai stock yang ada -----------
-			item_code =unwrap_cell_value(row.r7).replace(/,/g, '');
-			//alert(item_code+' loader');
-			$.ajax({
-				url: baseurl+'loader',
-				data: {
-					'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>'
-				    ,param:'get_stock_transfer'
-					,id :id
-				    ,code_id : item_code
-				},
-				dataType: 'json',
-			    method: 'post',
-			    success: function(data){
-					//alert ('test');
-					//console.log(data[1]['quantity']);
-				$('#form_<?php echo $methodid ?>_supply_mat_asset_id').val(data[1]['quantity']);
-				}
-			});
-			//$data_table = $this->main->getData('dbo.view_data_assets', null, $where, null, $order , $limit, $offset);
-		
-			//---------------------------------------
-			
 			work_order_request_list_id = parseInt(unwrap_cell_value(row.r1).replace(/,/g, ''));
 			$('#form_<?php echo $methodid ?>_supply_work_order_request_list_id').val(work_order_request_list_id);
-			//alert(row);
 		}
 		
 		$("#table_<?php echo $methodid ?>_available").trigger('reloadGrid');	
@@ -65,7 +39,6 @@
 	}
 	
 	var click_item_<?php echo $methodid ?> = function (id, isSelected) {	
-	//alert('item');
 		if (!isSelected) {
 			var row_supply = $("#table_<?php echo $methodid ?>_list_transfer").jqGrid('getRowData',id);
 			if(unwrap_cell_value(row_supply.r1) == id){
@@ -115,7 +88,6 @@
 	}
 	
 	var click_supply_<?php echo $methodid ?> = function (id, isSelected) {
-		//alert(id);
 		if (!isSelected) {	
 			var row_available = $("#table_<?php echo $methodid ?>_available").jqGrid('getRowData',id);
 			if(unwrap_cell_value(row_available.r1) == id){

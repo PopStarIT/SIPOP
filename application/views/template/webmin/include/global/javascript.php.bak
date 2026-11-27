@@ -25,11 +25,30 @@
 		}	
 	}
 	
+	function download_file_copy(form_id,filename,address,token_name,token_val){
+			var dialog = jQuery('<form hidden id="frmDownload' + form_id +'"   method="POST" action="' + baseurl + 'loader/download_file_copy" />')
+			dialog.appendTo('body'); 
+			$("#frmDownload" + form_id).append($("<input>").attr({"value":address , "name":'saveAs'})); 
+			$("#frmDownload" + form_id).append($("<input>").attr({"value":filename , "name":'filename'})); 
+			$("#frmDownload" + form_id).append($("<input>").attr({"value":token_val , "name":token_name}));  
+			$("#frmDownload" + form_id).submit();  
+			dialog.remove(); 
+	} 
 	function download_file(form_id,filename,address,token_name,token_val){
 			var dialog = jQuery('<form hidden id="frmDownload' + form_id +'"   method="POST" action="' + baseurl + 'loader/download_file" />')
 			dialog.appendTo('body'); 
 			$("#frmDownload" + form_id).append($("<input>").attr({"value":address , "name":'saveAs'})); 
 			$("#frmDownload" + form_id).append($("<input>").attr({"value":filename , "name":'filename'})); 
+			$("#frmDownload" + form_id).append($("<input>").attr({"value":token_val , "name":token_name}));  
+			$("#frmDownload" + form_id).submit();  
+			dialog.remove(); 
+	} 
+	
+	function download_file_2(form_id,filename2,address2,token_name,token_val){
+			var dialog = jQuery('<form hidden id="frmDownload' + form_id +'"   method="POST" action="' + baseurl + 'loader/download_file" />')
+			dialog.appendTo('body'); 
+			$("#frmDownload" + form_id).append($("<input>").attr({"value":address2 , "name":'saveAs'})); 
+			$("#frmDownload" + form_id).append($("<input>").attr({"value":filename2 , "name":'filename'})); 
 			$("#frmDownload" + form_id).append($("<input>").attr({"value":token_val , "name":token_name}));  
 			$("#frmDownload" + form_id).submit();  
 			dialog.remove(); 
@@ -133,7 +152,8 @@
 <script src="<?php echo BASEDIR . "assets/" . $path_template ."/" ?>js/toastr.js"></script>
 <script src="<?php echo BASEDIR . "assets/" . $path_template ."/" ?>js/validation.js"></script>
 <script src="<?php echo BASEDIR . "assets/" . $path_template ."/" ?>js/lobilist.js"></script>
-<script src="<?php echo BASEDIR . "assets/" . $path_template ."/" ?>js/nicescroll/jquery.nicescroll.js"></script>
+<!-- SEMENTARA DIMATIKAN DAHULU -->
+<!--<script src="<?php //echo BASEDIR . "assets/" . $path_template ."/" ?>js/nicescroll/jquery.nicescroll.js"></script> -->
 
 <script src="<?php echo BASEDIR . "assets/" . $path_template ."/" ?>js/custom.js"></script>
 
@@ -149,7 +169,8 @@
 <script src="<?php echo BASEDIR . "assets/" . $path_template ."/" ?>plugins/jqgrid/js/jquery.jqgrid.min.js"></script>
 <!-- <script src="<?php //echo BASEDIR . "assets/" . $path_template ."/" ?>plugins/jqgrid/js/js_dynamicLink.js"></script> -->
 
-<script src="<?php echo BASEDIR . "assets/" . $path_template ."/" ?>js/chart/Chart.js"></script>
+<!-- SEMENTARA DIMATIKAN DAHULU UNTUK CHART-->
+<!--<script src="<?php //echo BASEDIR . "assets/" . $path_template ."/" ?>js/chart/Chart.js"></script> -->
 
 
 
@@ -300,7 +321,7 @@
 		var tabId = 'tab_' + methodid;
 		var new_tab = 0;
 		var i = 1;
-		//alert(baseurl+link);
+		//alert(tab_length);
 		while (tab_length > 0) {
 			if ($('.maintab li:nth-child(' + i + ') a').hasClass(tabId)) {
 				new_tab = 0;
@@ -312,12 +333,12 @@
 			i++;
 			tab_length--;
 		}
-		
+		//alert(baseurl+link);
 		if (new_tab == 0) {
 			setTimeout(function(){$('.'+tabId).click()},1);
 		} else {
 			$('.close-all-tabs').closest('li').before('<li class="nav-item"><a class="nav-link '+ tabId +'" href="#tab_' + methodid + '"><i class="'+ icon +'"></i>'+ title +'</a> <span> <i class="fa fa-window-close" style="color:red !important"></i> </span></li>');
-			
+		
 			if($("#" + tabId).length == 0) {
 				$('.tab-main-content').append('<div class="tab_custom_ecc tab-pane" id="' + tabId + '"><div style="text-align:center"><img src="<?php echo BASEDIR . "assets/" . $path_template ."/" ?>images/pre-loader/loader-01.svg" alt=""></div></div>');
 				tab_auto_resize();
@@ -327,7 +348,8 @@
 					dataType: 'html',
 					method: 'post',
 					success: function(data){
-							// alert('coba ');
+						//	 alert(data);
+						//	 console.log(data);
 						$('#'+tabId).html(data);
 						setTimeout(function(){ 
 							$('.tab_scrollbar').getNiceScroll().resize(); 
@@ -450,7 +472,31 @@
 		
 	$.extend($.fn.fmatter , {
 		formatOperations : function(cellvalue, options, rowObject) {
-			return '<button class="btn btn-xs btn-info" onclick="javascript:edit_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-pencil"></i> Edit_old</button> <button class="btn btn-xs btn-danger" onclick="javascript:delete_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-trash-o"></i> Delete</button>';
+			return '<button class="btn btn-xs btn-info" onclick="javascript:edit_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-pencil"></i> Edit</button> <button class="btn btn-xs btn-danger" onclick="javascript:delete_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-trash-o"></i> Delete</button>';
+		}
+	});
+	
+	$.extend($.fn.fmatter , {
+		formatOperations_shipment_detail : function(cellvalue, options, rowObject) {
+			return '<button class="btn btn-xs btn-info" onclick="javascript:edit_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-pencil"></i> Edit</button> <button class="btn btn-xs btn-warning" onclick="javascript:view_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-eye"></i> Detail</button> <button class="btn btn-xs btn-danger" onclick="javascript:delete_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-trash-o"></i> Delete</button>';
+		}
+	});
+	
+	$.extend($.fn.fmatter , {
+		formatOperations_list_receive : function(cellvalue, options, rowObject) {
+			return '<button class="btn btn-xs btn-success" onclick="javascript:receive_list_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-sign-in"></i> Receive</button>';
+		}
+	});
+	
+	$.extend($.fn.fmatter , {
+		formatOperations_temp_fabric_receive : function(cellvalue, options, rowObject) {
+			return '<button class="btn btn-xs btn-info" onclick="javascript:temp_receive_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-pencil"></i> Receive</button> <button class="btn btn-xs btn-warning" onclick="javascript:edit_temp_scan_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-pencil"></i> Edit</button> <button class="btn btn-xs btn-danger" onclick="javascript:temp_delete_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-trash-o"></i> Delete</button>';
+		}
+	});
+	
+	$.extend($.fn.fmatter , {
+		formatOperations_detil_excel : function(cellvalue, options, rowObject) {
+			return '<button class="btn btn-xs btn-info" onclick="javascript:edit_detail_excel_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-pencil"></i> Edit</button> <button class="btn btn-xs btn-danger" onclick="javascript:delete_detail_upload_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-trash-o"></i> Delete</button>';
 		}
 	});
 	
@@ -473,6 +519,18 @@
 			} else {
 				return '<button class="btn btn-xs btn-info" onclick="javascript:add_list_' + rowObject.methodid +'(' + rowObject.rh_id +')"><i class="fa fa-pencil"></i> Update</button> <button class="btn btn-xs btn-danger" onclick="javascript:cancel_detail_' + rowObject.methodid +'()"><i class="fa fa-back"></i> Cancel</button>';
 			}
+		}
+	});
+	
+	$.extend($.fn.fmatter , {
+		formatOperations_sales_performa : function(cellvalue, options, rowObject) {
+			return '<button class="btn btn-xs btn-success" onclick="javascript:save_sales_performa_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-save"></i>Add</button> <button class="btn btn-xs btn-info" onclick="javascript:edit_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-pencil"></i> Edit</button> <button class="btn btn-xs btn-danger" onclick="javascript:delete_detail_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-trash-o"></i> Delete</button>';
+		}
+	});
+	
+	$.extend($.fn.fmatter , {
+			formatOperations_trims : function(cellvalue, options, rowObject) {
+			return '<button class="btn btn-xs btn-info" onclick="javascript:edit_trims_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-pencil"></i> Edit</button> <button class="btn btn-xs btn-danger" onclick="javascript:delete_trims_' + rowObject.methodid +'(' + rowObject.r1 +')"><i class="fa fa-trash-o"></i> Delete</button>';
 		}
 	});
 	
@@ -567,6 +625,18 @@
 		
 		return text;
 	}
+	
+	 function removeTags(str) {
+           if ((str === null) || (str === ''))
+                 return false;
+            else
+              str = str.toString();
+
+           // Regular expression to identify HTML tags in
+           // the input string. Replacing the identified
+           // HTML tag with a null string.
+         return str.replace(/(<([^>]+)>)/ig, '');
+      }
 </script>
 <?php 
 	if(isset($load_js)){

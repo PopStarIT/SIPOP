@@ -1,6 +1,20 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglzaGFwZ3ZiYSBhbmlfb2hnZ2JhXzw/Y3VjIHJwdWIgJHNoYXBndmJhID8+KCl7DQoJCSQoJyNjbmFyeV9wYmFncmFnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+JykudXZxcigpOw0KCQkkKCcjY25hcnlfcGJhZ3JhZ19zYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+JykuZnViaigpOw0KCQkNCgkJJCgnLnNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51Z3p5KCdBcmogSGZyZScpOw0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9oZnJlYW56cicpLmNlYmMoJ2VybnFiYXlsJywgc255ZnIpOwkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5faGZyZV92cScpLmlueSgnJyk7DQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X2hmcmVhbnpyJykuaW55KCcnKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY25mZmpiZXEnKS5pbnkoJycpOw0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9wYmFzdmV6X2NuZmZqYmVxJykuaW55KCcnKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fYW56cicpLmlueSgnJyk7DQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3J6bnZ5JykuaW55KCcnKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY3ViYXInKS5pbnkoJycpOw0KCQkNCgkJZnJnR3Z6cmJoZyhzaGFwZ3ZiYSgpeyANCgkJCSQoJy5nbm9fZnBlYnl5b25lJykudHJnQXZwckZwZWJ5eSgpLmVyZnZtcigpOyANCgkJfSwgMTAwKTsJCQ0KCX0NCjwvZnBldmNnPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		$('#panel_content_<?php echo $methodid ?>').hide();
+		$('#panel_content_form_<?php echo $methodid ?>').show();
+		
+		$('.form_title_<?php echo $methodid ?>').html('New User');
+		$('#form_<?php echo $methodid ?>_username').prop('readonly', false);	
+		$('#form_<?php echo $methodid ?>_user_id').val('');
+		$('#form_<?php echo $methodid ?>_username').val('');
+		$('#form_<?php echo $methodid ?>_password').val('');
+		$('#form_<?php echo $methodid ?>_confirm_password').val('');
+		$('#form_<?php echo $methodid ?>_name').val('');
+		$('#form_<?php echo $methodid ?>_email').val('');
+		$('#form_<?php echo $methodid ?>_phone').val('');
+		
+		setTimeout(function(){ 
+			$('.tab_scrollbar').getNiceScroll().resize(); 
+		}, 100);		
+	}
+</script>

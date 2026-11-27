@@ -1,6 +1,267 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48cXZpIHB5bmZmPSJlYmoiPg0KCTxxdmkgcHluZmY9InBieS1reS0xMiI+ICAgICANCgkJPHF2aSBweW5mZj0icG5lcSBwbmVxLWZnbmd2Zmd2cGYgdS0xMDAiPiANCgkJCTxxdmkgcHluZmY9InBuZXEtb2JxbCIgZmdseXI9ImNucXF2YXQ6IDEuMjVlcnogIXJrY2JlZ25hZyI+DQoJCQkJPHU1IHB5bmZmPSJwbmVxLWd2Z3lyIHNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iPjw/Y3VjIHJwdWIgJGNudHJfZ3ZneXIgPz48L3U1Pg0KCQkJCTxxdmkgcHluZmY9ImdubyBnbm8tb2JlcXJlIj4NCgkJCQkJPGh5IHB5bmZmPSJhbmkgYW5pLWdub2Ygc2Jlel9nbm9fPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iIGVieXI9Imdub3l2ZmciPg0KCQkJCQkJPHl2IHB5bmZmPSJhbmktdmdyeiI+DQoJCQkJCQkJPG4gcHluZmY9ImFuaS15dmF4IG5wZ3ZpciBmdWJqIiB2cT0iZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl91cm5xcmUiIHFuZ24tZ2J0dHlyPSJnbm8iIHVlcnM9IiNwYmFncmFnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl91cm5xcmUiIGVieXI9ImdubyIgbmV2bi1wYmFnZWJ5Zj0icGJhZ3JhZ188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fdXJucXJlIiBuZXZuLWZyeXJwZ3JxPSJnZWhyIj4NCgkJCQkJCQkJVXJucXJlDQoJCQkJCQkJPC9uPgkNCgkJCQkJCTwveXY+DQoJCQkJCQkNCgkJCQkJCTx5diBweW5mZj0iYW5pLXZncnoiPg0KCQkJCQkJCTxuIHB5bmZmPSJhbmkteXZheCIgdnE9Imdub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IiBxbmduLWdidHR5cj0iZ25vIiB1ZXJzPSIjcGJhZ3JhZ188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IiBlYnlyPSJnbm8iIG5ldm4tcGJhZ2VieWY9InBiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X3FyZ252eSIgbmV2bi1mcnlycGdycT0iZ2VociI+DQoJCQkJCQkJCVFyZ252eQ0KCQkJCQkJCTwvbj4JDQoJCQkJCQk8L3l2Pg0KCQkJCQkJDQoJCQkJCQk8eXYgcHluZmY9ImFuaS12Z3J6Ij4NCgkJCQkJCQk8biBweW5mZj0iYW5pLXl2YXgiIHZxPSJnbm9fPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X2ZoY2N5bCIgcW5nbi1nYnR0eXI9ImdubyIgdWVycz0iI3BiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X2ZoY2N5bCIgZWJ5cj0iZ25vIiBuZXZuLXBiYWdlYnlmPSJwYmFncmFnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9maGNjeWwiIG5ldm4tZnJ5cnBncnE9ImdlaHIiPg0KCQkJCQkJCQlGaGNjeWwNCgkJCQkJCQk8L24+CQ0KCQkJCQkJPC95dj4NCgkJCQkJPC9oeT4NCgkJCQkJDQoJCQkJCTxxdmkgcHluZmY9Imduby1wYmFncmFnIj4NCgkJCQkJCTxxdmkgcHluZmY9Imdub19waGZnYnpfcnBwIGduby1jbmFyIHNucXIgbnBndmlyIGZ1YmoiIHZxPSJwYmFncmFnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl91cm5xcmUiIGVieXI9Imdub2NuYXJ5IiBuZXZuLXlub3J5eXJxb2w9Imdub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fdXJucXJlIj4NCgkJCQkJCQk8cXZpIHB5bmZmPSJlYmoiPg0KCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktMTIgem8tMTAgenktMTAiPg0KCQkJCQkJCQkJPHNiZXogcHluZmY9Imh2IHRldnEgcnBwX3NiZXoiIHZxPSJzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+IiBucGd2YmE9InduaW5mcGV2Y2c6Y2JmZ188P2N1YyBycHViICR6cmd1YnF2cSA/PigpIj4NCgkJCQkJCQkJCQk8P2N1YyANCgkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCd1dnFxcmEnLCcnLCJzYmV6XyIuJHpyZ3VicXZxLCRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfZ2J4cmFfYW56cigpLCRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfdW5mdSgpKTsNCgkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCd1dnFxcmEnLCcnLCJzYmV6XyIuJHpyZ3VicXZxLCdqYmV4X2JlcXJlX2NlYnFocGd2YmFfdnEnLCcnKTsNCgkJCQkJCQkJCQk/Pg0KCQkJCQkJCQkJCQ0KCQkJCQkJCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCQkJCQkJCTxxdmkgcHluZmY9InBieS1reS02Ij4NCgkJCQkJCQkJCQkJCTw/Y3VjIA0KCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignZ3JrZycsJ0NlYnFocGd2YmEgQWInLCJzYmV6XyIuJHpyZ3VicXZxLCdqYmV4X2JlcXJlX2NlYnFocGd2YmFfYWInLCcnLCcnLCcnKTsNCgkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3FuZ3InLCdDZWJxaHBndmJhIFFuZ3InLCJzYmV6XyIuJHpyZ3VicXZxLCdqYmV4X2JlcXJlX2NlYnFocGd2YmFfcW5ncicsJycsJycsJycpOw0KCQkJCQkJCQkJCQkJCQ0KCQkJCQkJCQkJCQkJPz4NCgkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCQ0KCQkJCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktNSI+DQoJCQkJCQkJCQkJCQk8P2N1YyANCgkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ2ZyeXJwZycsJ0piZXggQ2VicHJmZicsInNiZXpfIi4kenJndWJxdnEsJ2piZXhfY2VicHJmZl92cScsJycsJycsJ2piZXhfY2VicHJmZl9oZnJlJyk7DQoJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdmcnlycGcnLCdDZWJxaHBndmJhIEN5bmEnLCJzYmV6XyIuJHpyZ3VicXZxLCdqYmV4X2JlcXJlX2N5bmFfdnEnLCcnLCcnLCd0cmdfamJleF9iZXFyZV9jeW5hX2NlYnByZmYnLG5lZW5sKCdya2dlbl9jbmVueicgPT4gbmVlbmwoMCA9PiBuZWVubCgnc3ZyeXEnID0+ICdqYmV4X2NlYnByZmZfdnEnICkpKSk7DQoJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdmcnlycGcnLCdDZWJxaHBndmJhIEdsY3InLCJzYmV6XyIuJHpyZ3VicXZxLCdqYmV4X2JlcXJlX2NlYnFocGd2YmFfZ2xjcl92cScsJycsJycsJ2piZXhfYmVxcmVfY2VicWhwZ3ZiYV9nbGNyJyk7DQoJCQkJCQkJCQkJCQk/Pg0KCQkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQkJDQoJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQk8L3NiZXo+DQoJCQkJCQkJCQkNCgkJCQkJCQkJCTxxdmkgcHluZmY9Imh2IHRldnEgc2JleiI+DQoJCQkJCQkJCQkJPHF2aSBweW5mZj0iZWJqIHN2cnlxIj4NCgkJCQkJCQkJCQkJPHF2aSBweW5mZj0iZ2pyeWlyIGp2cXIgcGJ5aHphIj4NCgkJCQkJCQkJCQkJCTxvaGdnYmEgZ2xjcj0ib2hnZ2JhIiBweW5mZj0ib2dhIG9nYS1maHBwcmZmIiBiYXB5dnB4PSJmbmlyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+KCkiPg0KCQkJCQkJCQkJCQkJCTx2IHB5bmZmPSJzbiBzbi1mbmlyIj48L3Y+IEZuaXIgVXJucXJlDQoJCQkJCQkJCQkJCQk8L29oZ2diYT4NCgkJCQkJCQkJCQkJCQ0KCQkJCQkJCQkJCQkJPG9oZ2diYSBnbGNyPSJvaGdnYmEiIHB5bmZmPSJvZ2Egb2dhLXZhc2IiIGJhcHl2cHg9InBuYXByeV88P2N1YyBycHViICR6cmd1YnF2cSA/PigpIj4NCgkJCQkJCQkJCQkJCQk8diBweW5mZj0ic24gc24tbmVlYmoteXJzZyI+PC92PiBPbnB4DQoJCQkJCQkJCQkJCQk8L29oZ2diYT4NCgkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJPC9xdmk+DQoJCQkJCQk8L3F2aT4NCgkJCQkJCQ0KCQkJCQkJPHF2aSBweW5mZj0iZ25vX3BoZmdiel9ycHAgZ25vLWNuYXIgc25xciIgdnE9InBiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X3FyZ252eSIgZWJ5cj0iZ25vY25hcnkiIG5ldm4teW5vcnl5cnFvbD0iZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9xcmdudnkiPg0KCQkJCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCQkJCTxxdmkgcHluZmY9InBieS1reS0xMiI+DQoJCQkJCQkJCQk8c2JleiBweW5mZj0iaHYgdGV2cSBycHBfc2JleiIgdnE9InNiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5IiBucGd2YmE9InduaW5mcGV2Y2c6bnFxXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+KCkiPg0KCQkJCQkJCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCQkJCQkJCTxxdmkgcHluZmY9InBieS1reS05Ij4NCgkJCQkJCQkJCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCQkJCQkJCQkJPHF2aSBweW5mZj0icGJ5LWt5LTQiPg0KCQkJCQkJCQkJCQkJCQk8P2N1Yw0KCQkJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCd1dnFxcmEnLCcnLCJzYmV6XyIuJHpyZ3VicXZxLiJfcXJnbnZ5IiwkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX2dieHJhX2FuenIoKSwkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX3VuZnUoKSk7DQoJCQkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9xcmdudnkiLCdqYmV4X2JlcXJlX2NlYnFocGd2YmFfdnEnLCcnLCcnLCcnKTsNCgkJCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleigndXZxcXJhJywnJywic2Jlel8iLiR6cmd1YnF2cS4iX3FyZ252eSIsJ2piZXhfYmVxcmVfY2VicWhwZ3ZiYV9xcmdudnlfdnEnLCcnLCcnLCcnKTsNCgkJCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleigndXZxcXJhJywnJywic2Jlel8iLiR6cmd1YnF2cS4iX3FyZ252eSIsJ2piZXhfYmVxcmVfY2VicWhwZ3ZiYV92YXFyaycsJycsJycsJycpOw0KCQkJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCd1dnFxcmEnLCcnLCJzYmV6XyIuJHpyZ3VicXZxLiJfcXJnbnZ5IiwnamJleF9iZXFyZV9jeW5hX3ZxJywnJywnJywnJyk7DQoJCQkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9xcmdudnkiLCdqYmV4X2NlYnByZmZfdnEnLCcnLCcnLCcnKTsNCgkJCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignZnJ5cnBnJywnU1QnLCJzYmV6XyIuJHpyZ3VicXZxLiJfcXJnbnZ5IiwnamJleF9iZXFyZV9xcmdudnlfdnEnLCcnLCcnLCd0cmdfamJleF9iZXFyZV9xcmdudnlfdmdyeicsbmVlbmwoJ3JrZ2VuX2NuZW56JyA9PiBuZWVubCgwID0+IG5lZW5sKCdzdnJ5cScgPT4gJ2piZXhfYmVxcmVfY3luYV92cScgKSwxID0+IG5lZW5sKCdzdnJ5cScgPT4gJ2piZXhfY2VicHJmZl92cScgKSkpKTsNCgkJCQkJCQkJCQkJCQkJPz4NCgkJCQkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQkJCQkNCgkJCQkJCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktNCI+DQoJCQkJCQkJCQkJCQkJCTw/Y3VjDQoJCQkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ2ZyeXJwZycsJ1NUIC8gRlNUJywic2Jlel8iLiR6cmd1YnF2cS4iX3FyZ252eSIsJ3ZncnpfdnEnLCcnLCcnLCd0cmdfdmdyel9zZWJ6X2piZXhfYmVxcmVfY3luYV9jZWJwcmZmJyxuZWVubCgncmtnZW5fY25lbnonID0+IG5lZW5sKDAgPT4gbmVlbmwoJ3N2cnlxJyA9PiAnamJleF9iZXFyZV9jeW5hX3ZxJyApLDEgPT4gbmVlbmwoJ3N2cnlxJyA9PiAnamJleF9jZWJwcmZmX3ZxJyApLDIgPT4gbmVlbmwoJ3N2cnlxJyA9PiAnamJleF9iZXFyZV9xcmdudnlfdnEnICkpKSk7DQoJCQkJCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCQkJDQoJCQkJCQkJCQkJCQkJPHF2aSBweW5mZj0icGJ5LWt5LTQiPg0KCQkJCQkJCQkJCQkJCQk8P2N1Yw0KCQkJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdmcnlycGcnLCdPYnonLCJzYmV6XyIuJHpyZ3VicXZxLiJfcXJnbnZ5Iiwnb2J6X3ZxJywnJywnJywndHJnX29ieicsbmVlbmwoJ3JrZ2VuX2NuZW56JyA9PiBuZWVubCgwID0+IG5lZW5sKCdzdnJ5cScgPT4gJ3ZncnpfdnEnICkpKSk7DQoJCQkJCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCQkJDQoJCQkJCQkJCQkJCQkJPHF2aSBweW5mZj0icGJ5LWt5LTQgIj4NCgkJCQkJCQkJCQkJCQkJPD9jdWMNCgkJCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignZ3JrZycsJ0RnbCBDZWJxaHBndmJhJywic2Jlel8iLiR6cmd1YnF2cS4iX3FyZ252eSIsJ2RobmFndmdsX2NlYnFocGd2YmEnLCcnLCcnLCcnKTsNCgkJCQkJCQkJCQkJCQkJPz4NCgkJCQkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQkJCQkNCgkJCQkJCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktNCB2YWNoZ188P2N1YyBycHViICR6cmd1YnF2cSA/Pl9lcndycGciPg0KCQkJCQkJCQkJCQkJCQk8P2N1Yw0KCQkJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdmcnlycGcnLCdFcndycGcgVmdyeicsInNiZXpfIi4kenJndWJxdnEuIl9xcmdudnkiLCdlcndycGdfdmdyel92cScsJycsJycsJ3ZncnpfZXJ3cnBnJyk7DQoJCQkJCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCTxxdmkgcHluZmY9InBieS1reS0zICI+DQoJCQkJCQkJCQkJCQk8eW5vcnk+ICZhb2ZjIDwveW5vcnk+DQoJCQkJCQkJCQkJCQk8cXZpIHB5bmZmPSJ2YWNoZy10ZWJoYyI+DQoJCQkJCQkJCQkJCQkJPHF2aSBweW5mZj0ib2hnZ2JhXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9hcmoiIGZnbHlyPSJxdmZjeW5sOmFiYXIiPg0KCQkJCQkJCQkJCQkJCQk8b2hnZ2JhIGdsY3I9ImZob3p2ZyIgcHluZmY9Im9nYSBvZ2EtZmhwcHJmZiI+DQoJCQkJCQkJCQkJCQkJCQk8diBweW5mZj0ic24gc24tY3loZiI+PC92PiBOUVENCgkJCQkJCQkJCQkJCQkJPC9vaGdnYmE+DQoJCQkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCQkJDQoJCQkJCQkJCQkJCQkJPHF2aSBweW5mZj0ib2hnZ2JhXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9ycXZnIiBmZ2x5cj0icXZmY3lubDphYmFyIj4NCgkJCQkJCQkJCQkJCQkJPG9oZ2diYSBnbGNyPSJmaG96dmciIHB5bmZmPSJvZ2Egb2dhLWZocHByZmYiPg0KCQkJCQkJCQkJCQkJCQkJPHYgcHluZmY9InNuIHNuLXB1cnB4Ij48L3Y+IEZOSVINCgkJCQkJCQkJCQkJCQkJPC9vaGdnYmE+DQoJCQkJCQkJCQkJCQkJCQ0KCQkJCQkJCQkJCQkJCQk8biBweW5mZj0ib2dhIG9nYS1xbmF0cmUiIGJhcHl2cHg9InduaW5mcGV2Y2c6cG5hcHJ5X3FyZ252eV88P2N1YyBycHViICR6cmd1YnF2cSA/PigpIj4NCgkJCQkJCQkJCQkJCQkJCTx2IHB5bmZmPSJzbiBzbi1ndnpyZiI+PC92PiBQTkFQUlkNCgkJCQkJCQkJCQkJCQkJPC9uPg0KCQkJCQkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJPC9zYmV6Pg0KCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQk8L3F2aT4NCgkJCQkJCQk8b2U+DQoJCQkJCQkJPG9lPg0KCQkJCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCQkJCTxxdmkgcHluZmY9InBieS1reS0xMiI+DQoJCQkJCQkJCQk8P2N1YyANCgkJCQkJCQkJCQkkcmtnZW5fY25lbnogPSBuZWVubCgnenJndWJxdnEnPT4gJHpyZ3VicXZxLCdya2dlbl9jbmVueicgPT4gbmVlbmwoMCA9PiBuZWVubCgnc3ZyeXEnID0+ICdqYmV4X2JlcXJlX2NlYnFocGd2YmFfdnEnLCdzYmV6X3ZxJyA9PiAnc2Jlel8nLiAkenJndWJxdnEgLidfcXJnbnZ5X2piZXhfYmVxcmVfY2VicWhwZ3ZiYV92cScpKSk7DQoJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT53ZHRldnEoJHpyZ3VicXZxLiJfcXJnbnZ5IiwgJHFuZnVvYm5lcV9nbm95clsnc3ZyeXFfcXJnbnZ5J10sICRxbmZ1b2JuZXFfZ25veXJbJ3N2cnlxX3FyZ252eV95Ym5xcW5nbiddLCRya2dlbl9jbmVueik7IA0KCQkJCQkJCQkJPz4NCgkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJPC9xdmk+DQoJCQkJCQk8L3F2aT4NCgkJCQkJCQ0KCQkJCQkJPHF2aSBweW5mZj0iZ25vX3BoZmdiel9ycHAgZ25vLWNuYXIgc25xciIgdnE9InBiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnE7ID8+X2ZoY2N5bCIgZWJ5cj0iZ25vY25hcnkiIG5ldm4teW5vcnl5cnFvbD0iZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9maGNjeWwiPg0KCQkJCQkJCTxxdmkgcHluZmY9ImViaiBjbmFyeV88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9jbmFyeV9maGNjeWwiPg0KCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktMTIiPg0KCQkJCQkJCQkJPHF2aSBweW5mZj0iZWJqIj4NCgkJCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktNiI+DQoJCQkJCQkJCQkJCTw/Y3VjIA0KCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdlcm5xYmF5bCcsJ0NlYnFocGd2YmEgQWInLCJzYmV6XyIuJHpyZ3VicXZxLiJfZmhjY3lsIiwnamJleF9iZXFyZV9jZWJxaHBndmJhX2FiJywnJywnJywnJyk7DQoJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ2VybnFiYXlsJywnQ2VicWhwZ3ZiYSBRbmdyJywic2Jlel8iLiR6cmd1YnF2cS4iX2ZoY2N5bCIsJ2piZXhfYmVxcmVfY2VicWhwZ3ZiYV9xbmdyJywnJywnJywnJyk7DQoJCQkJCQkJCQkJCQkNCgkJCQkJCQkJCQkJPz4NCgkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQkNCgkJCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktNiI+DQoJCQkJCQkJCQkJCTw/Y3VjIA0KCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdlcm5xYmF5bCcsJ0piZXggQ2VicHJmZicsInNiZXpfIi4kenJndWJxdnEuIl9maGNjeWwiLCdqYmV4X2NlYnByZmZfYW56cicsJycsJycsJycpOw0KCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdlcm5xYmF5bCcsJ0NlYnFocGd2YmEgR2xjcicsInNiZXpfIi4kenJndWJxdnEuIl9maGNjeWwiLCdqYmV4X2JlcXJlX2NlYnFocGd2YmFfZ2xjcicsJycsJycsJycpOw0KCQkJCQkJCQkJCQk/Pg0KCQkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkNCgkJCQkJCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCQkJCQkJPHF2aSBweW5mZj0icGJ5LWt5LTEyIHpvLTMwIj4NCgkJCQkJCQkJCQkJPG9oZ2diYSBnbGNyPSJvaGdnYmEiIHB5bmZmPSJvZ2Egb2dhLXZhc2IiIGJhcHl2cHg9InduaW5mcGV2Y2c6ZmhjY3lsX3N2c2JfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4oKSI+DQoJCQkJCQkJCQkJCQk8diBweW5mZj0ic24gc24tbmVwdXZpciI+PC92PiBOaGdiIEZoY2N5bCBTVlNCDQoJCQkJCQkJCQkJCTwvb2hnZ2JhPg0KCQkJCQkJCQkJCQkNCgkJCQkJCQkJCQkJPG9oZ2diYSBnbGNyPSJvaGdnYmEiIHB5bmZmPSJvZ2Egb2dhLXZhc2IiIGJhcHl2cHg9InduaW5mcGV2Y2c6ZmhjY3lsX3l2c2JfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4oKSI+DQoJCQkJCQkJCQkJCQk8diBweW5mZj0ic24gc24tbmVwdXZpciI+PC92PiBOaGdiIEZoY2N5bCBZVlNCDQoJCQkJCQkJCQkJCTwvb2hnZ2JhPg0KCQkJCQkJCQkJCQk8b2U+DQoJCQkJCQkJCQkJCTxvZT4NCgkJCQkJCQkJCQkJPHF2aSBweW5mZj0iZWJqIj4NCgkJCQkJCQkJCQkJCTxxdmkgcHluZmY9InBieS1reS0xMiI+DQoJCQkJCQkJCQkJCQkJPD9jdWMgDQoJCQkJCQkJCQkJCQkJCSRya2dlbl9jbmVueiA9IG5lZW5sKCd6cmd1YnF2cSc9PiAkenJndWJxdnEsJ2JhcHl2cHgnPT4gJ3B5dnB4X2dlbmFmc3JlXycuJHpyZ3VicXZxLCdya2dlbl9jbmVueicgPT4gbmVlbmwoMCA9PiBuZWVubCgnc3ZyeXEnID0+ICdqYmV4X2JlcXJlX2NlYnFocGd2YmFfdnEnLCdzYmV6X3ZxJyA9PiAnc2Jlel8nLiAkenJndWJxdnEgLidfZmhjY3lsX2piZXhfYmVxcmVfY2VicWhwZ3ZiYV92cScpKSk7DQoJCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+d2R0ZXZxKCR6cmd1YnF2cS4iX2ZoY2N5bCIsICRxbmZ1b2JuZXFfZ25veXJbJ3N2cnlxX3FyZ252eV9maGNjeWwnXSwgJHFuZnVvYm5lcV9nbm95clsnc3ZyeXFfcXJnbnZ5X2ZoY2N5bF95Ym5xcW5nbiddLCRya2dlbl9jbmVueik7IA0KCQkJCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQk8L3F2aT4JDQoJCQkJCQkJCQkNCgkJCQkJCQkJCTxvZT4NCgkJCQkJCQkJCQ0KCQkJCQkJCQkJPHF2aSBweW5mZj0iZWJqIj4NCgkJCQkJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktOCB6by0zMCI+DQoJCQkJCQkJCQkJCTx1Mz5OaW52eW5veXIgRmdicHg8L3UzPg0KCQkJCQkJCQkJCQk8cXZpIHB5bmZmPSJlYmoiPg0KCQkJCQkJCQkJCQkJPHF2aSBweW5mZj0icGJ5LWt5LTEyIj4NCgkJCQkJCQkJCQkJCQk8P2N1YyANCgkJCQkJCQkJCQkJCQkJJHJrZ2VuX3N2cnlxID0gbmVlbmwoKTsNCgkJCQkJCQkJCQkJCQkJJHJrZ2VuX3N2cnlxW10gPSBuZWVubCgnc3ZyeXEnID0+ICdqYmV4X2JlcXJlX2NlYnFocGd2YmFfeXZmZ192cScsJ3NiZXpfdnEnID0+ICdzYmV6XycuICR6cmd1YnF2cSAuJ19maGNjeWxfamJleF9iZXFyZV9jZWJxaHBndmJhX3l2ZmdfdnEnKTsNCgkJCQkJCQkJCQkJCQkJJHJrZ2VuX3N2cnlxW10gPSBuZWVubCgnc3ZyeXEnID0+ICdqYmV4X2JlcXJlX2NlYnFocGd2YmFfZmhjY3lsX3ZxJywnc2Jlel92cScgPT4gJ3NiZXpfJy4gJHpyZ3VicXZxIC4namJleF9iZXFyZV9jZWJxaHBndmJhX2ZoY2N5bF92cScpOw0KCQkJCQkJCQkJCQkJCQkkcmtnZW5fY25lbnogPSBuZWVubCgnenJndWJxdnEnPT4gJHpyZ3VicXZxLCdiYXB5dnB4Jz0+ICdweXZweF92Z3J6XycuJHpyZ3VicXZxICwncmtnZW5fY25lbnonID0+ICRya2dlbl9zdnJ5cSk7DQoJCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+d2R0ZXZxKCR6cmd1YnF2cS4iX25pbnZ5bm95ciIsICRxbmZ1b2JuZXFfZ25veXJbJ3N2cnlxX2dlbmFmc3JlX3ZncnonXSwgJHFuZnVvYm5lcV9nbm95clsnc3ZyeXFfZ2VuYWZzcmVfdmdyel95Ym5xcW5nbiddLCRya2dlbl9jbmVueik7IA0KCQkJCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCTxvZT4NCgkJCQkJCQkJCQkJPHUzPll2ZmcgRmhjY3lsPC91Mz4NCgkJCQkJCQkJCQkJPHF2aSBweW5mZj0iZWJqIj4NCgkJCQkJCQkJCQkJCTxxdmkgcHluZmY9InBieS1reS0xMiI+DQoJCQkJCQkJCQkJCQkJPD9jdWMgDQoJCQkJCQkJCQkJCQkJCSRya2dlbl9zdnJ5cSA9IG5lZW5sKCk7DQoJCQkJCQkJCQkJCQkJCSRya2dlbl9zdnJ5cVtdID0gbmVlbmwoJ3N2cnlxJyA9PiAnamJleF9iZXFyZV9jZWJxaHBndmJhX3l2ZmdfdnEnLCdzYmV6X3ZxJyA9PiAnc2Jlel8nLiAkenJndWJxdnEgLidfZmhjY3lsX2piZXhfYmVxcmVfY2VicWhwZ3ZiYV95dmZnX3ZxJyk7DQoJCQkJCQkJCQkJCQkJCSRya2dlbl9zdnJ5cVtdID0gbmVlbmwoJ3N2cnlxJyA9PiAnamJleF9iZXFyZV9jZWJxaHBndmJhX2ZoY2N5bF92cScsJ3NiZXpfdnEnID0+ICdzYmV6XycuICR6cmd1YnF2cSAuJ2piZXhfYmVxcmVfY2VicWhwZ3ZiYV9maGNjeWxfdnEnKTsNCgkJCQkJCQkJCQkJCQkJJHJrZ2VuX2NuZW56ID0gbmVlbmwoJ3pyZ3VicXZxJz0+ICR6cmd1YnF2cSwnYmFweXZweCc9PiAncHl2cHhfZmhjY3lsXycuJHpyZ3VicXZxICwncmtnZW5fY25lbnonID0+ICRya2dlbl9zdnJ5cSk7DQoJCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+d2R0ZXZxKCR6cmd1YnF2cS4iX3l2ZmdfZ2VuYWZzcmUiLCAkcW5mdW9ibmVxX2dub3lyWydzdnJ5cV9maGNjeWxfdmdyeiddLCAkcW5mdW9ibmVxX2dub3lyWydzdnJ5cV9maGNjeWxfdmdyel95Ym5xcW5nbiddLCRya2dlbl9jbmVueik7IA0KCQkJCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJPHF2aSBweW5mZj0icGJ5LWt5LTQgem8tMzAiPg0KCQkJCQkJCQkJCQk8c2JleiBweW5mZj0iaHYgdGV2cSBycHBfc2JleiIgdnE9InNiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fZmhjY3lsIiBucGd2YmE9InduaW5mcGV2Y2c6Y2JmZ188P2N1YyBycHViICR6cmd1YnF2cSA/Pl9maGNjeWwoKSI+DQoJCQkJCQkJCQkJCQk8P2N1YyANCgkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9maGNjeWwiLCRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfZ2J4cmFfYW56cigpLCRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfdW5mdSgpKTsNCgkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9maGNjeWwiLCdqYmV4X2JlcXJlX2NlYnFocGd2YmFfdnEnLCcnKTsNCgkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9maGNjeWwiLCdmZ2JweF96YmlyX3ZxJywnJyk7DQoJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCd1dnFxcmEnLCcnLCJzYmV6XyIuJHpyZ3VicXZxLiJfZmhjY3lsIiwnamJleF9iZXFyZV9jZWJxaHBndmJhX3l2ZmdfdnEnLCcnKTsNCgkJCQkJCQkJCQkJCQkkZ3V2Zi0+cnBwX3l2b2VuZWwtPnNiZXooJ3V2cXFyYScsJycsInNiZXpfIi4kenJndWJxdnEuIl9maGNjeWwiLCdqYmV4X2JlcXJlX2NlYnFocGd2YmFfZmhjY3lsX3ZxJywnJyk7DQoJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdncmtnJywnU2VieicsInNiZXpfIi4kenJndWJxdnEuIl9maGNjeWwiLCdzZWJ6JywnJywnJywnJyk7DQoJCQkJCQkJCQkJCQkJJGd1dmYtPnJwcF95dm9lbmVsLT5zYmV6KCdxbmdyJywnRXJwcnZpciBRbmdyJywic2Jlel8iLiR6cmd1YnF2cS4iX2ZoY2N5bCIsJ2VycHJ2aXJfcW5ncicsJycsJycsJycpOw0KCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignZ3JrZycsJ0VycHJ2aXIgQWInLCJzYmV6XyIuJHpyZ3VicXZxLiJfZmhjY3lsIiwnZXJwcnZpcl9hYicsJycsJycsJycpOw0KCQkJCQkJCQkJCQkJCSRndXZmLT5ycHBfeXZvZW5lbC0+c2JleignZ3JrZycsJ0RobmFndmdsIEZoY2N5bCcsInNiZXpfIi4kenJndWJxdnEuIl9maGNjeWwiLCdkaG5hZ3ZnbF9maGNjeWwnLCcnLCcnLCcnKTsNCgkJCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQkJCQkNCgkJCQkJCQkJCQkJCTxxdmkgcHluZmY9InZhY2hnLXRlYmhjIj4NCgkJCQkJCQkJCQkJCQk8b2hnZ2JhIGdsY3I9ImZob3p2ZyIgcHluZmY9Im9nYSBvZ2EtZmhwcHJmZiI+DQoJCQkJCQkJCQkJCQkJCTx2IHB5bmZmPSJzbiBzbi1mbmlyIj48L3Y+IE5RUSAvIEhDUU5HUg0KCQkJCQkJCQkJCQkJCTwvb2hnZ2JhPg0KCQkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJCTwvc2Jlej4NCgkJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJPG9lPg0KCQkJCQkJCQkJPHF2aSBweW5mZj0iaHYgdGV2cSBzYmV6Ij4NCgkJCQkJCQkJCQk8cXZpIHB5bmZmPSJlYmogc3ZyeXEiPg0KCQkJCQkJCQkJCQk8cXZpIHB5bmZmPSJnanJ5aXIganZxciBwYnloemEiPg0KCQkJCQkJCQkJCQkJPG9oZ2diYSBnbGNyPSJvaGdnYmEiIHB5bmZmPSJvZ2Egb2dhLXZhc2IiIGJhcHl2cHg9InBuYXByeV88P2N1YyBycHViICR6cmd1YnF2cSA/PigpIj4NCgkJCQkJCQkJCQkJCQk8diBweW5mZj0ic24gc24tbmVlYmoteXJzZyI+PC92PiBPbnB4DQoJCQkJCQkJCQkJCQk8L29oZ2diYT4NCgkJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJPC9xdmk+DQoJCQkJCQk8L3F2aT4NCgkJCQkJPC9xdmk+DQoJCQkJPC9xdmk+DQoJCQk8L3F2aT4NCgkJPC9xdmk+ICAgDQoJPC9xdmk+DQo8L3F2aT4=";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<div class="row">
+	<div class="col-xl-12">     
+		<div class="card card-statistics h-100"> 
+			<div class="card-body" style="padding: 1.25rem !exportant">
+				<h5 class="card-title form_title_<?php echo $methodid ?>"><?php echo $page_title ?></h5>
+				<div class="tab tab-border">
+					<ul class="nav nav-tabs form_tab_<?php echo $methodid ?>" role="tablist">
+						<li class="nav-item">
+							<a class="nav-link active show" id="tab_<?php echo $methodid; ?>_header" data-toggle="tab" href="#content_<?php echo $methodid; ?>_header" role="tab" aria-controls="content_<?php echo $methodid; ?>_header" aria-selected="true">
+								Header
+							</a>	
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" id="tab_<?php echo $methodid; ?>_detail" data-toggle="tab" href="#content_<?php echo $methodid; ?>_detail" role="tab" aria-controls="content_<?php echo $methodid; ?>_detail" aria-selected="true">
+								Detail
+							</a>	
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" id="tab_<?php echo $methodid; ?>_supply" data-toggle="tab" href="#content_<?php echo $methodid; ?>_supply" role="tab" aria-controls="content_<?php echo $methodid; ?>_supply" aria-selected="true">
+								Supply
+							</a>	
+						</li>
+					</ul>
+					
+					<div class="tab-content">
+						<div class="tab_custom_ecc tab-pane fade active show" id="content_<?php echo $methodid; ?>_header" role="tabpanel" aria-labelledby="tab_<?php echo $methodid; ?>_header">
+							<div class="row">
+								<div class="col-xl-12 mb-10 ml-10">
+									<form class="ui grid ecc_form" id="form_<?php echo $methodid ?>" action="javascript:post_<?php echo $methodid ?>()">
+										<?php 
+											$this->ecc_library->form('hidden','',"form_".$methodid,$this->security->get_csrf_token_name(),$this->security->get_csrf_hash());
+											$this->ecc_library->form('hidden','',"form_".$methodid,'work_order_production_id','');
+										?>
+										
+										<div class="row">
+											<div class="col-xl-6">
+												<?php 
+													$this->ecc_library->form('text','Production No',"form_".$methodid,'work_order_production_no','','','');
+													$this->ecc_library->form('date','Production Date',"form_".$methodid,'work_order_production_date','','','');
+													
+												?>
+											</div>
+											
+											<div class="col-xl-5">
+												<?php 
+													$this->ecc_library->form('select','Work Process',"form_".$methodid,'work_process_id','','','work_process_user');
+													$this->ecc_library->form('select','Production Plan',"form_".$methodid,'work_order_plan_id','','','get_work_order_plan_process',array('extra_param' => array(0 => array('field' => 'work_process_id' ))));
+													$this->ecc_library->form('select','Production Type',"form_".$methodid,'work_order_production_type_id','','','work_order_production_type');
+												?>
+											</div>
+											
+										</div>
+									</form>
+									
+									<div class="ui grid form">
+										<div class="row field">
+											<div class="twelve wide column">
+												<button type="button" class="btn btn-success" onclick="save_<?php echo $methodid ?>()">
+													<i class="fa fa-save"></i> Save Header
+												</button>
+												
+												<button type="button" class="btn btn-info" onclick="cancel_<?php echo $methodid ?>()">
+													<i class="fa fa-arrow-left"></i> Back
+												</button>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						
+						<div class="tab_custom_ecc tab-pane fade" id="content_<?php echo $methodid; ?>_detail" role="tabpanel" aria-labelledby="tab_<?php echo $methodid; ?>_detail">
+							<div class="row">
+								<div class="col-xl-12">
+									<form class="ui grid ecc_form" id="form_<?php echo $methodid ?>_detail" action="javascript:add_<?php echo $methodid ?>()">
+										<div class="row">
+											<div class="col-xl-9">
+												<div class="row">
+													<div class="col-xl-4">
+														<?php
+															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",$this->security->get_csrf_token_name(),$this->security->get_csrf_hash());
+															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_order_production_id','','','');
+															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_order_production_detail_id','','','');
+															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_order_production_index','','','');
+															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_order_plan_id','','','');
+															$this->ecc_library->form('hidden','',"form_".$methodid."_detail",'work_process_id','','','');
+															$this->ecc_library->form('select','FG',"form_".$methodid."_detail",'work_order_detail_id','','','get_work_order_detail_item',
+															array('extra_param' => array(0 => array('field' => 'work_order_plan_id' ),1 => array('field' => 'work_process_id' ))));
+														?>
+													</div>
+													
+													<div class="col-xl-4">
+														<?php
+															$this->ecc_library->form('select','FG / SFG',"form_".$methodid."_detail",'item_id','','','get_item_from_work_order_plan_process',array('extra_param' => array(0 => array('field' => 'work_order_plan_id' ),1 => array('field' => 'work_process_id' ),2 => array('field' => 'work_order_detail_id' ))));
+														?>
+													</div>
+													
+													<div class="col-xl-4">
+														<?php
+															$this->ecc_library->form('select','Bom',"form_".$methodid."_detail",'bom_id','','','get_bom',array('extra_param' => array(0 => array('field' => 'item_id' ))));
+														?>
+													</div>
+													
+													<div class="col-xl-4 ">
+														<?php
+															$this->ecc_library->form('text','Qty Production',"form_".$methodid."_detail",'quantity_production','','','');
+														?>
+													</div>
+													
+													<div class="col-xl-4 input_<?php echo $methodid ?>_reject">
+														<?php
+															$this->ecc_library->form('select','Reject Item',"form_".$methodid."_detail",'reject_item_id','','','item_reject');
+														?>
+													</div>
+												</div>
+											</div>
+											<div class="col-xl-3 ">
+												<label> &nbsp </label>
+												<div class="input-group">
+													<div class="button_<?php echo $methodid ?>_detail_new" style="display:none">
+														<button type="submit" class="btn btn-success">
+															<i class="fa fa-plus"></i> ADD
+														</button>
+													</div>
+													
+													<div class="button_<?php echo $methodid ?>_detail_edit" style="display:none">
+														<button type="submit" class="btn btn-success">
+															<i class="fa fa-check"></i> SAVE
+														</button>
+														
+														<a class="btn btn-danger" onclick="javascript:cancel_detail_<?php echo $methodid ?>()">
+															<i class="fa fa-times"></i> CANCEL
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+									</form>
+								</div>
+							</div>
+							<br>
+							<br>
+							<div class="row">
+								<div class="col-xl-12">
+									<?php 
+										$extra_param = array('methodid'=> $methodid,'extra_param' => array(0 => array('field' => 'work_order_production_id','form_id' => 'form_'. $methodid .'_detail_work_order_production_id')));
+										$this->ecc_library->jqgrid($methodid."_detail", $dashboard_table['field_detail'], $dashboard_table['field_detail_loaddata'],$extra_param); 
+									?>
+								</div>
+							</div>
+						</div>
+						
+						<div class="tab_custom_ecc tab-pane fade" id="content_<?php echo $methodid; ?>_supply" role="tabpanel" aria-labelledby="tab_<?php echo $methodid; ?>_supply">
+							<div class="row panel_<?php echo $methodid ?>_panel_supply">
+								<div class="col-xl-12">
+									<div class="row">
+										<div class="col-xl-6">
+											<?php 
+												$this->ecc_library->form('readonly','Production No',"form_".$methodid."_supply",'work_order_production_no','','','');
+												$this->ecc_library->form('readonly','Production Date',"form_".$methodid."_supply",'work_order_production_date','','','');
+												
+											?>
+										</div>
+										
+										<div class="col-xl-6">
+											<?php 
+												$this->ecc_library->form('readonly','Work Process',"form_".$methodid."_supply",'work_process_name','','','');
+												$this->ecc_library->form('readonly','Production Type',"form_".$methodid."_supply",'work_order_production_type','','','');
+											?>
+										</div>
+									</div>
+									
+									<div class="row">
+										<div class="col-xl-12 mb-30">
+											<button type="button" class="btn btn-info" onclick="javascript:supply_fifo_<?php echo $methodid ?>()">
+												<i class="fa fa-archive"></i> Auto Supply FIFO
+											</button>
+											
+											<button type="button" class="btn btn-info" onclick="javascript:supply_lifo_<?php echo $methodid ?>()">
+												<i class="fa fa-archive"></i> Auto Supply LIFO
+											</button>
+											<br>
+											<br>
+											<div class="row">
+												<div class="col-xl-12">
+													<?php 
+														$extra_param = array('methodid'=> $methodid,'onclick'=> 'click_transfer_'.$methodid,'extra_param' => array(0 => array('field' => 'work_order_production_id','form_id' => 'form_'. $methodid .'_supply_work_order_production_id')));
+														$this->ecc_library->jqgrid($methodid."_supply", $dashboard_table['field_detail_supply'], $dashboard_table['field_detail_supply_loaddata'],$extra_param); 
+													?>
+												</div>
+											</div>
+										</div>
+									</div>	
+									
+									<br>
+									
+									<div class="row">
+										<div class="col-xl-8 mb-30">
+											<h3>Available Stock</h3>
+											<div class="row">
+												<div class="col-xl-12">
+													<?php 
+														$extra_field = array();
+														$extra_field[] = array('field' => 'work_order_production_list_id','form_id' => 'form_'. $methodid .'_supply_work_order_production_list_id');
+														$extra_field[] = array('field' => 'work_order_production_supply_id','form_id' => 'form_'. $methodid .'work_order_production_supply_id');
+														$extra_param = array('methodid'=> $methodid,'onclick'=> 'click_item_'.$methodid ,'extra_param' => $extra_field);
+														$this->ecc_library->jqgrid($methodid."_available", $dashboard_table['field_transfer_item'], $dashboard_table['field_transfer_item_loaddata'],$extra_param); 
+													?>
+												</div>
+											</div>
+											<br>
+											<h3>List Supply</h3>
+											<div class="row">
+												<div class="col-xl-12">
+													<?php 
+														$extra_field = array();
+														$extra_field[] = array('field' => 'work_order_production_list_id','form_id' => 'form_'. $methodid .'_supply_work_order_production_list_id');
+														$extra_field[] = array('field' => 'work_order_production_supply_id','form_id' => 'form_'. $methodid .'work_order_production_supply_id');
+														$extra_param = array('methodid'=> $methodid,'onclick'=> 'click_supply_'.$methodid ,'extra_param' => $extra_field);
+														$this->ecc_library->jqgrid($methodid."_list_transfer", $dashboard_table['field_supply_item'], $dashboard_table['field_supply_item_loaddata'],$extra_param); 
+													?>
+												</div>
+											</div>
+										</div>
+										<div class="col-xl-4 mb-30">
+											<form class="ui grid ecc_form" id="form_<?php echo $methodid ?>_supply" action="javascript:post_<?php echo $methodid ?>_supply()">
+												<?php 
+													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",$this->security->get_csrf_token_name(),$this->security->get_csrf_hash());
+													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",'work_order_production_id','');
+													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",'stock_move_id','');
+													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",'work_order_production_list_id','');
+													$this->ecc_library->form('hidden','',"form_".$methodid."_supply",'work_order_production_supply_id','');
+													$this->ecc_library->form('text','From',"form_".$methodid."_supply",'from','','','');
+													$this->ecc_library->form('date','Receive Date',"form_".$methodid."_supply",'receive_date','','','');
+													$this->ecc_library->form('text','Receive No',"form_".$methodid."_supply",'receive_no','','','');
+													$this->ecc_library->form('text','Quantity Supply',"form_".$methodid."_supply",'quantity_supply','','','');
+												?>
+												
+												<div class="input-group">
+													<button type="submit" class="btn btn-success">
+														<i class="fa fa-save"></i> ADD / UPDATE
+													</button>
+												</div>
+											</form>
+										</div>
+									</div>
+									<br>
+									<div class="ui grid form">
+										<div class="row field">
+											<div class="twelve wide column">
+												<button type="button" class="btn btn-info" onclick="cancel_<?php echo $methodid ?>()">
+													<i class="fa fa-arrow-left"></i> Back
+												</button>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>   
+	</div>
+</div>

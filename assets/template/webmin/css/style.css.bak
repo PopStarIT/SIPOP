@@ -4361,6 +4361,10 @@ button.close {
   .modal-lg {
     max-width: 800px; } }
 
+@media (min-width: 1000px) {
+  .modal-xl {
+    max-width: 1200px; } }
+
 .tooltip {
   position: absolute;
   z-index: 1070;
@@ -20835,7 +20839,9 @@ footer {
   border-bottom: 1px solid #eeeeee;
   padding-bottom: 1rem;
   font-weight: 600;
-  text-transform: capitalize; }
+  text-transform: capitalize;
+  text-shadow: 2px 2px 3px #c6c5df;  /* Sebelumnya tidak ada */
+  }
 
 .card-detail-list li {
   font-size: 14px;
@@ -22115,7 +22121,7 @@ select.form-control-sm:not([size]):not([multiple]) {
   color: red; }
 
 /*form-control*/
-.form-control {
+.form-control_awal {
   border-radius: 3px;
   font-size: 13px;
   height: auto;
@@ -22126,6 +22132,19 @@ select.form-control-sm:not([size]):not([multiple]) {
   border: 0px solid transparent;
   box-shadow: none; 
  }
+ 
+ .form-control {
+  border-radius: 3px;
+  font-size: 13px;
+  height: auto;
+  line-height: 1.33333;
+  padding: 5px 5px 5px 10px;
+  background: #e7e8f3;
+  color: #323232;
+  box-sizing: border-box;
+  box-shadow: none; 
+ }
+ 
   .form-control label {
     color: #323232;
     margin-top: 8px;
@@ -23314,7 +23333,7 @@ div.style-customizer .content-chooser input[type=radio]:checked ~ label {
   left: 5px;
   top: 5px;
   font-size: 12px;
-  font-weight:450;
+  font-weight:400;
   color: #FFF;
   line-height: 15px;
 }

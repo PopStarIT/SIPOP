@@ -1,6 +1,42 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICAKCXNoYXBndmJhIGFuaV9vaGdnYmFfPD9jdWMgcnB1YiAkc2hhcGd2YmEgPz4oKXsKCQlxcnl2aXJlbF9nbGNyX3ZxID0gMTsKCQkKCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9vcF9iaGdfdXJucXJlX3ZxJykudWd6eSgnJyk7CgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fb3BfYmhnX3VybnFyZV92cScpLmZyeXJwZ2N2cHhyZSgnZXJzZXJmdScpOwoJCQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X2ZueXJmX2JlcXJlX3ZxJykudWd6eSgnJyk7CgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fZm55cmZfYmVxcmVfdnEnKS5mcnlycGdjdnB4cmUoJ2Vyc2VyZnUnKTsKCQkKCQkkKCcjY25hcnlfcGJhZ3JhZ188P2N1YyBycHViICR6cmd1YnF2cSA/PicpLnV2cXIoKTsKCQkkKCcjY25hcnlfcGJhZ3JhZ19zYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+JykuZnViaigpOwoJCQkJCgkJJCgnLnNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51Z3p5KCdBcmogPD9jdWMgcnB1YiAkY250cl9ndmd5ciA/PiBTZWJ6IENoZXB1bmZyJyk7CgkJCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJ5dmlyZWxfdnEnKS5pbnkoJycpOwoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyeXZpcmVsX2dsY3JfdnEnKS5pbnkocXJ5dmlyZWxfZ2xjcl92cSk7CgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJ5dmlyZWxfYWInKS5pbnkoJycpOwoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyeXZpcmVsX3FuZ3InKS5pbnkoJycpOwoJCQoJCSQoJy5mcnlycGdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fc2Viel9mbnlyZicpLmZ1YmooKTsKCQkkKCcuZnJ5cnBnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3NlYnpfcGhmZ2J6JykudXZxcigpOwoJCSQoJy5jbmFyeV88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9zZWJ6X2ZueXJmJykuZnViaigpOwoJCSQoJy5jbmFyeV88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9zZWJ6X3BoZmdieicpLnV2cXIoKTsKCQkKCQlhcmpfcXJ5dmlyZWwgPSAxOwoJCWdub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyeXZpcmVsX2JlcXJlX3NlYnpfZm55cmYubmN2KCkucWVuaigpOwoJCQoJCWZyZ0d2enJiaGcoc2hhcGd2YmEoKXsgCgkJCSQoJy5nbm9fZnBlYnl5b25lJykudHJnQXZwckZwZWJ5eSgpLmVyZnZtcigpOyAKCQl9LCAxMDApOwoJfQo8L2ZwZXZjZz4=";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		new_delivery = 1;
+		delivery_lock_data = 0;
+		delivery_type_id = 1;
+		
+		$('.form_title_<?php echo $methodid ?>').html('New <?php echo $page_title ?>');
+		
+		page_loading("show",'New <?php echo $page_title ?>','Please Wait...');
+		
+		$("#tab_<?php echo $methodid; ?>_detail").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_detail").addClass( "tab_disabled");
+		
+		$('#panel_content_<?php echo $methodid ?>').hide();
+		$('#panel_content_form_<?php echo $methodid ?>').show();
+		
+		$('#form_<?php echo $methodid ?>_bc_out_header_id').html('');
+		$('#form_<?php echo $methodid ?>_bc_out_header_id').selectpicker('refresh');
+		
+		$('#form_<?php echo $methodid ?>_sales_order_transfer_id').html('');
+		$('#form_<?php echo $methodid ?>_sales_order_transfer_id').selectpicker('refresh');
+		
+		$('#form_<?php echo $methodid ?>_subcon_out_id').html('');
+		$('#form_<?php echo $methodid ?>_subcon_out_id').selectpicker('refresh');
+		
+		$('#form_<?php echo $methodid ?>_delivery_id').val('');
+		$('#form_<?php echo $methodid ?>_delivery_type_id').val(delivery_type_id);
+		getnexttransno(39, 'form_<?php echo $methodid ?>_delivery_no');
+		$('#form_<?php echo $methodid ?>_delivery_date').val('<?php echo date('Y-m-d') ?>');
+		
+		$('.select_<?php echo $methodid ?>_from_sales').show();
+		$('.select_<?php echo $methodid ?>_from_custom').hide();
+		$('.select_<?php echo $methodid ?>_from_contract').hide();
+		$('.panel_<?php echo $methodid ?>_from_sales').show();
+		$('.panel_<?php echo $methodid ?>_from_custom').hide();
+		$('.panel_<?php echo $methodid ?>_from_contract').hide();
+		
+		setTimeout(function(){ 
+			$('.tab_scrollbar').getNiceScroll().resize(); 
+		}, 100);
+	}
+</script>

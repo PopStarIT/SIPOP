@@ -59,7 +59,7 @@ $autoload['packages'] = array();
 |	$autoload['libraries'] = array('user_agent' => 'ua');
 */
 //$autoload['libraries'] = array('session','database','rpc_service','rpc_service_portal','clientapi','mainconfig','authentication','ecc_library');
-$autoload['libraries'] = array('session','database','rpc_service','mainconfig','authentication','ecc_library');
+$autoload['libraries'] = array('session','database','rpc_service_portal','rpc_service','mainconfig','authentication','ecc_library','barcode');
 // $autoload['libraries'] = array('session','language','database','mainconfig','authentication','dbfunc');
 
 /*

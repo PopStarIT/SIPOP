@@ -283,34 +283,35 @@ function search_dashboard_<?php echo $methodid ?>(){
 					  
 					
 					// ===== untuk grafik =========
-					 var ctx = document.getElementById('content_<?php echo $methodid ?>_chart').getContext('2d');
-                    	 // alert (ctx);
-  	                  var chart = new Chart(ctx, {
-                           // The type of chart we want to create
-                           type: 'bar',
-                           // The data for our dataset
-                           data: {
-                               labels: ['M-(Absen)','S-Sakit','C-cuti','CL-cuti lahir','P2-ijin','P3','Ip'],
-                               datasets: [{
-                                   label:'M',
-                                   backgroundColor: ['rgb(255, 99, 132)', 'rgba(56, 86, 255, 0.87)', 'rgb(60, 179, 113)','rgb(175, 238, 239)','rgb(184, 134, 11)','rgb (169, 169, 169)',
-  	                 			                  'rgb(85, 107, 47)'],
-                                   borderColor: ['rgb(255, 99, 132)'],
-                                   data: [data['jumlah_M'],data['jumlah_S'],data['jumlah_cuti'],data['jumlah_cuti_lahir'],
-  	                 			       data['jumlah_P2'],data['jumlah_P3'],data['jumlah_IP'] ]
-                               }]
-                           },
-                           // Configuration options go here
-                           options: {
-                               scales: {
-                                   yAxes: [{
-                                       ticks: {
-                                           beginAtZero:true
-                                       }
-                                   }]
-                               }
-                           }
-                        });
+				// sementara di komentar dahulu karena belum terindetifikasi errornya	
+				//	 var ctx = document.getElementById('content_<?php echo $methodid ?>_chart').getContext('2d');
+                //    	 // alert (ctx);
+  	            //      var chart = new Chart(ctx, {
+                //           // The type of chart we want to create
+                //           type: 'bar',
+                //           // The data for our dataset
+                //           data: {
+                //               labels: ['M-(Absen)','S-Sakit','C-cuti','CL-cuti lahir','P2-ijin','P3','Ip'],
+                //               datasets: [{
+                //                   label:'M',
+                //                   backgroundColor: ['rgb(255, 99, 132)', 'rgba(56, 86, 255, 0.87)', 'rgb(60, 179, 113)','rgb(175, 238, 239)','rgb(184, 134, 11)','rgb (169, 169, 169)',
+  	            //     			                  'rgb(85, 107, 47)'],
+                //                   borderColor: ['rgb(255, 99, 132)'],
+                //                   data: [data['jumlah_M'],data['jumlah_S'],data['jumlah_cuti'],data['jumlah_cuti_lahir'],
+  	            //     			       data['jumlah_P2'],data['jumlah_P3'],data['jumlah_IP'] ]
+                //               }]
+                //           },
+                //           // Configuration options go here
+                //           options: {
+                //               scales: {
+                //                   yAxes: [{
+                //                       ticks: {
+                //                           beginAtZero:true
+                //                       }
+                //                   }]
+                //               }
+                //           }
+                //        });
 					
 				},
 				error: function(xhr,error){

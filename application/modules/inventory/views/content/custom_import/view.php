@@ -1,6 +1,151 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48cXZpIHB5bmZmPSJwYmFnbnZhcmUtc3lodnEiPg0KCTxxdmkgcHluZmY9ImViaiI+DQoJCTxxdmkgcHluZmY9InBieS1reS0xMiI+DQoJCQk8cXZpIHB5bmZmPSJwbmVxIHBuZXEtZmduZ3ZmZ3ZwZiI+IA0KCQkJCTxxdmkgcHluZmY9InBuZXEtb2JxbCI+DQoJCQkJCTxxdmkgcHluZmY9ImViaiI+DQoJCQkJCQk8cXZpIHB5bmZmPSJwYnkta3ktMTIiPg0KCQkJCQkJCTxxdmkgdnE9Im5wcGJlcXZiYSI+DQoJCQkJCQkJCTxxdmkgcHluZmY9InBuZXEiPg0KCQkJCQkJCQkJPHF2aSBweW5mZj0icG5lcS11cm5xcmUiIHZxPSJ1cm5xdmF0QmFyIj4NCgkJCQkJCQkJCQk8dTUgcHluZmY9InpvLTAiPg0KCQkJCQkJCQkJCQk8P2N1YyBycHViICRjbnRyX2d2Z3lyID8+DQoJCQkJCQkJCQkJPC91NT4NCgkJCQkJCQkJCTwvcXZpPg0KCQkJCQkJCQkJDQoJCQkJCQkJCQk8cXZpIHZxPSJjbmFyeV9wYmFncmFnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Ij4NCgkJCQkJCQkJCQk8P2N1YyAkZ3V2Zi0+eWJucS0+aXZyaigkY25ndV9ncnpjeW5nci4nL3l2b2VuZWwvcGJhZ3JhZy9xbmZ1b2JuZXFfZ25veXIyJyk7ID8+DQoJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJCQ0KCQkJCQkJCQkJPHF2aSB2cT0iY25hcnlfcGJhZ3JhZ19zYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+IiBmZ2x5cj0icXZmY3lubDphYmFyIj4NCgkJCQkJCQkJCQk8P2N1Yw0KCQkJCQkJCQkJCQl2cyh2ZmZyZygkaXZyal95Ym5xX3NiZXopKXsNCgkJCQkJCQkJCQkJCSRndXZmLT55Ym5xLT5pdnJqKCdwYmFncmFnLycuJGl2cmpfeWJucV9zYmV6KTsNCgkJCQkJCQkJCQkJfQ0KCQkJCQkJCQkJCT8+DQoJCQkJCQkJCQk8L3F2aT4NCgkJCQkJCQkJPC9xdmk+DQoJCQkJCQkJPC9xdmk+DQoJCQkJCQk8L3F2aT4NCgkJCQkJPC9xdmk+DQoJCQkJPC9xdmk+DQoJCQk8L3F2aT4NCgkJPC9xdmk+DQoJPC9xdmk+DQoJDQoJPHF2aSB2cT0iY25hcnlfY2V2YWdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iIGZnbHlyPSJxdmZjeW5sOmFiYXIiPjwvcXZpPg0KCQ0KCTxzYmV6IHZxPSJzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X2NldmFnIiBucGd2YmE9Ijw/Y3VjIHJwdWIgb25mcl9oZXkoKSAuICRweW5mZl9oZXYgPz4veWJucXFuZ24iIHpyZ3VicT0iQ0JGRyIgZ25ldHJnPSJjbmFyeV9jZXZhZ188P2N1YyBycHViICR6cmd1YnF2cSA/PiIgZmdseXI9InF2ZmN5bmw6YWJhciI+DQoJCTx2YWNoZyBnbGNyPSJ1dnFxcmEiIHZxPSJzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X2NldmFnX3BmZXMiIGFuenI9Ijw/Y3VjIHJwdWIgJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc19nYnhyYV9hbnpyKCkgPz4iIGlueWhyPSI8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfdW5mdSgpID8+IiAvPg0KCQk8dmFjaGcgZ2xjcj0idXZxcXJhIiB2cT0ic2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9jZXZhZ19zYmV6bmciIGFuenI9InNiZXpuZyIgaW55aHI9IiIgLz4NCgkJPHZhY2hnIGdsY3I9InV2cXFyYSIgdnE9InNiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY2V2YWdfY2V2YWciIGFuenI9ImNldmFnIiBpbnlocj0iMSIgLz4NCgk8L3NiZXo+DQo8L3F2aT4=";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<style>
+	.modal-ku {
+	  width: 700px;
+	  margin: auto;
+	}
+	
+	.modal-log {
+	  width: 1500px;
+	  margin: auto;
+	  height: 50;
+	}
+</style>
+
+<div class="container-fluid">
+	<div class="row">
+		<div class="col-xl-12">
+			<div class="card card-statistics"> 
+				<div class="card-body">
+					<div class="row">
+						<div class="col-xl-12">
+							<div id="accordion">
+								<div class="card">
+									<div class="card-header" id="headingOne">
+										<h5 class="mb-0">
+											<?php echo $page_title ?>
+										</h5>
+									</div>
+									<input type="hidden"id="txt_<?php echo $methodid ?>_header"  value="0" />
+									<div id="panel_content_<?php echo $methodid ?>">
+										<?php $this->load->view($path_template.'/library/content/dashboard_table2'); ?>
+									</div>
+									
+									<div id="panel_content_form_<?php echo $methodid ?>" style="display:none">
+										<?php
+											if(isset($view_load_form)){
+												$this->load->view('content/'.$view_load_form);
+											}
+										?>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div id="panel_print_<?php echo $methodid ?>" style="display:none"></div>
+	
+	<form id="form_<?php echo $methodid ?>_print" action="<?php echo base_url() . $class_uri ?>/loaddata" method="POST" target="panel_print_<?php echo $methodid ?>" style="display:none">
+		<input type="hidden" id="form_<?php echo $methodid ?>_print_csrf" name="<?php echo $this->security->get_csrf_token_name() ?>" value="<?php echo $this->security->get_csrf_hash() ?>" />
+		<input type="hidden" id="form_<?php echo $methodid ?>_print_format" name="format" value="" />
+		<input type="hidden" id="form_<?php echo $methodid ?>_print_print" name="print" value="1" />
+	</form>
+</div>
+
+<div class="modal modal-ku fade" id="mdl_pengoloran_<?php echo $methodid ?>" role="dialog" aria-hidden="true" data-toggle="modal" data-backdrop="static" data-keyboard="false">
+	<div class="modal-dialog modal-dialog-centered" role="document">
+		<div class="modal-content">
+			 <div class="modal-header">
+				 <div class="">
+					<h6>Login Ceisa40</h6>
+				  </div>
+			 </div>
+			<div class="modal-body">
+				
+				<div class="form-group">
+					<div class="col-xl-8">
+						<div class="row"  >
+							<label for="inputPassword6">Username : &nbsp </label>
+							<div class="input-group">
+								<input class="form-control" type="text" name="username_<?php echo $methodid ?>" id="username_<?php echo $methodid ?>" value="eximpopstar" />
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-8">
+						<div class="row"  >
+							<label for="inputPassword6">Password : &nbsp </label>
+							<div class="input-group">
+								<input class="form-control" type="password" name="password_<?php echo $methodid ?>" id="password_<?php echo $methodid ?>" value="P0pnanjung99" />
+							</div>
+						</div>
+					</div>	
+				</div>
+				
+			</div>
+			<div class="modal-footer">
+				
+				<div class="btn-group">
+					<button class="btn btn-sm btn-primary" id="btnproseslogin_<?php echo $methodid ?>"><i class="fa fa fa-unlock"></i> Login</button>
+				</div>
+				<div class="btn-group">
+					<button class="btn btn-sm btn-danger" id="btnclose_login_<?php echo $methodid ?>"><i class="fa fa-exclamation"></i> Close</button>
+				</div>
+			</div>
+		</div>
+	</div>	
+</div>
+
+
+<!-- modar log respon -->
+<!----- modal -->
+<div class="modal modal-log fade" id="mdl_log_respon_<?php echo $methodid ?>" tabIndex="-1" role="dialog" aria-hidden="true" data-toggle="modal" data-backdrop="static" data-keyboard="false">
+	<div class="modal-dialog modal-lg  modal-dialog-centered" role="document">
+		<div class="modal-content">
+		  <div class="modal-header">
+			 <div class="">
+				<h6>RESPONSE LOGS CEISA40</h6>
+			  </div>
+		  </div>
+		  <div class="modal-body">
+			<div class="tab-content">
+				<div class="tab-pane fade active show" id="tabheader_<?php echo $methodid ?>" >
+					<div class="row">
+						<div class="form-inline" id="form_<?php echo $methodid ?>">
+							<div class="form-group" >
+								&nbsp &nbsp
+								&nbsp &nbsp
+								<button class="btn btn-sm btn-default" id="btnprint_log_<?php echo $methodid ?>">
+									<i class="fa fa fa-print"></i> Print
+								</button>
+								&nbsp &nbsp
+								<!--
+								<button class="btn btn-sm btn-default" id="btndel_log_<?php echo $methodid ?>">
+									<i class="fa fa fa-trash-o"></i> Delete
+								</button>
+								-->
+								&nbsp &nbsp
+								
+								&nbsp &nbsp
+							</div>	
+						</div>
+					</div>
+					<br />
+					<div class="row"  >
+						<div class="col-xl-12 grid_container_<?php echo $methodid ?>_responlogs" >
+							<table id="table_<?php echo $methodid ?>_responlogs"></table>
+							<div id="ptable_<?php echo $methodid ?>_responlogs"></div>                                        
+						</div>
+					</div>
+				</div>
+			</div> 
+		  </div>
+		  
+			<button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+		  
+		</div>
+	</div>
+</div>
+<!----  -->

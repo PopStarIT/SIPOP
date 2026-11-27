@@ -86,14 +86,21 @@
 			border-radius:50%;
 			position: relative;
 			width: 150px;
+						
+		}
+		
+		#id imgold{
+			border-radius:50%;
+			position: relative;
+			width: 150px;
 			transform: translate(-5%,-10%);
 			
 		}
 	</style>
 </head>
-<body>
+<body onload='window.print();'>
 <script type="text/javascript">
-		window.print();
+	//	window.print();
 	</script>
  <!--  <h2>ID Card <?php //echo $page_title; ?> </h2> -->
    <?php

@@ -62,50 +62,51 @@ defined('BASEPATH') OR exit('No direct script access allowed');
  *  Load the framework constants
  * ------------------------------------------------------
  */
-
+ // print_r(file_get_contents($salt));
 	$code = "ZnVuY3Rpb24gc2ltcGxlX2RlY3J5cHQoJHRleHQgPSBmYWxzZSwgJHNhbHQgPSBmYWxzZSkgew0KCWlmKCR0ZXh0KXsNCgkJaWYoJHNhbHQpew0KCQkJaWYoZmlsZV9leGlzdHMoJHNhbHQpKXsNCgkJCQkkZmlsZSA9IGZpbGVfZ2V0X2NvbnRlbnRzKCRzYWx0KTsNCgkNCgkJCQkkZW5jb2RlID0gIjw/cGhwXG4iOw0KCQkJCSRlbmNvZGUgLj0gIi8vIEVuY3J5cHRlZCBCeSBCcmlja3NBcHAgUEhQICBcbiI7DQoJCQkJJGVuY29kZSAuPSAiLy8gQXV0aG9yIDogTml6YXIgUmFobWF0IFxuIjsNCgkJCQkkZW5jb2RlIC49ICJcJGVuY29kZWQgPSBcIiIuICR0ZXh0IC4iXCI7XG4iOw0KCQkJCSRlbmNvZGUgLj0gImV2YWwoc2ltcGxlX2RlY3J5cHQoXCRlbmNvZGVkLCBfX0ZJTEVfXykpO1xuIjsNCgkJCQkkZW5jb2RlIC49ICI/PiI7DQoJCQkJDQoJCQkJaWYobWQ1KCRlbmNvZGUpID09IG1kNSgkZmlsZSkpew0KCQkJCQlyZXR1cm4gdHJpbShzdHJfcm90MTMoYmFzZTY0X2RlY29kZSgkdGV4dCkpKTsNCgkJCQl9IGVsc2Ugew0KCQkJCQllY2hvICJGaWxlIGNoYW5nZSBkZXRlY3RlZCI7DQoJCQkJCWV4aXQoKTsNCgkJCQl9DQoJCQl9DQoJCX0NCgl9DQp9";
 	eval(base64_decode($code));
 	//print_r(base64_decode($code));
 	$code = "ZnVuY3Rpb24gZGJfZGVjcnlwdFJKMjU2KCRzdHJpbmdfdG9fZGVjcnlwdCl7IA0KCSRrZXlYID0gc3Vic3RyKGhhc2goJ3NoYTI1NicsICJQYWxhcGFUY29UaWRDeWIzckMzeWNsM1YyMDEyWFZJUCIsIHRydWUpLCAwLCAzMik7DQoJJHJ0biA9IG9wZW5zc2xfZGVjcnlwdChiYXNlNjRfZGVjb2RlKCRzdHJpbmdfdG9fZGVjcnlwdCksICJhZXMtMjU2LWNiYyIsICRrZXlYLCBPUEVOU1NMX1JBV19EQVRBLCAiNzQxOTUydWlleHl0NjYjYyIpOw0KLy8gJHJ0biA9IHJ0cmltKCRydG4sICJcNCIpOw0KCXJldHVybigkcnRuKTsgDQp9";
 	eval(base64_decode($code));
+	
 //		print_r(base64_decode($code));
 	
 	//************* BONGKAR 1 ****************
-	//function simple_decrypt($text = false, $salt = false) { if($text){ if($salt){ if(file_exists($salt)){ $file = file_get_contents($salt); $encode = ""; if(md5($encode) == md5($file)){ return trim(str_rot13(base64_decode($text))); } else { echo "File change detected"; exit(); } } } } }
+	//function simple_decrypt($text = false, $salt = false) {if($text){ if($salt){ if(file_exists($salt)){ $file = file_get_contents($salt); $encode = ""; if(md5($encode) == md5($file)){ return trim(str_rot13(base64_decode($text))); } else { echo "File change detected"; exit(); } } } } }
 	
 //	$salt = "nizarrahmat,com"
 //echo str_rot13("Uryyb Jbeyq");
 //--------- OK -----------------
-//	function simple_decrypt($text = false, $salt = false) { 
-//	//print_r($text);
-//  if($text){ 
-//     if($salt){
-//	  if(file_exists($salt)){
-//			  $file = file_get_contents($salt); 
-//			    $encode = "";
-//			 // print_r(md5($encode));
-//			
-//			  //$file=91d0d5acb293f4b421e207762d5d4cd2;
-//			  //md5(encode)=d41d8cd98f00b204e9800998ecf8427e
-//			//    echo md5($encode);
-//			if(md5($encode) =="d41d8cd98f00b204e9800998ecf8427e"){ 
-//			 // if(md5($encode) == md5($file)){ 
-//			   print_r(trim(str_rot13(base64_decode($text)))); 
-//			  // return trim(str_rot13(base64_decode($text))); 
-//			  } else {
-//				  echo "File change detected"; exit(); }
-//			  } 
-//		} 
-//   } 
-//}
+	function simple_decrypt($text = false, $salt = false) { 
+	//print_r($text);
+  if($text){ 
+     if($salt){
+	  if(file_exists($salt)){
+			  $file = file_get_contents($salt); 
+			    $encode = "";
+			 // print_r(md5($encode));
+			
+			  //$file=91d0d5acb293f4b421e207762d5d4cd2;
+			  //md5(encode)=d41d8cd98f00b204e9800998ecf8427e
+			//    echo md5($encode);
+			if(md5($encode) =="d41d8cd98f00b204e9800998ecf8427e"){ 
+			 // if(md5($encode) == md5($file)){ 
+			   print_r(trim(str_rot13(base64_decode($text)))); 
+			  // return trim(str_rot13(base64_decode($text))); 
+			  } else {
+				  echo "File change detected"; exit(); }
+			  } 
+		} 
+   } 
+}
  
  //********* BONGKAR 2*******************
- function db_decryptRJ256($string_to_decrypt){ 
-   $keyX = substr(hash('sha256', "PalapaTcoTidCyb3rC3ycl3V2012XVIP", true), 0, 32); 
-   $rtn = openssl_decrypt(base64_decode($string_to_decrypt), "aes-256-cbc", 
-   $keyX, OPENSSL_RAW_DATA, "741952uiexyt66#c"); 
-   // $rtn = rtrim($rtn, "\4"); return($rtn); 
- }
+ //function db_decryptRJ256($string_to_decrypt){ 
+ //  $keyX = substr(hash('sha256', "PalapaTcoTidCyb3rC3ycl3V2012XVIP", true), 0, 32); 
+ //  $rtn = openssl_decrypt(base64_decode($string_to_decrypt), "aes-256-cbc", 
+ //  $keyX, OPENSSL_RAW_DATA, "741952uiexyt66#c"); 
+ //  // $rtn = rtrim($rtn, "\4"); return($rtn); 
+ //}
  
  
 	if (file_exists(APPPATH.'config/'.ENVIRONMENT.'/constants.php'))

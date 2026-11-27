@@ -36,6 +36,10 @@
 		
 		$('.panel_<?php echo $methodid ?>_panel_detail').show();
 		$('.panel_<?php echo $methodid ?>_panel_purchase_request').hide();
+		
+		$('.panel_<?php echo $methodid ?>_form_proforma').hide();
+		$('.panel_<?php echo $methodid ?>_panel_header').show();
+		$('.panel_<?php echo $methodid ?>_proforma_invoice').hide();
 		$("#table_<?php echo $methodid ?>_detail").trigger('reloadGrid');
 		
 		// change_mat_item(-1);

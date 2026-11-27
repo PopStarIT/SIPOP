@@ -1,4 +1,4 @@
-?><div class="row">
+<div class="row">
 	<div class="col-xl-12">     
 		<div class="card card-statistics h-100"> 
 			<div class="card-body" style="padding: 1.25rem !important">
@@ -7,7 +7,7 @@
 					<ul class="nav nav-tabs form_tab_<?php echo $methodid ?>" role="tablist">
 						<li class="nav-item">
 							<a class="nav-link active show" id="tab_<?php echo $methodid; ?>_header" data-toggle="tab" href="#content_<?php echo $methodid; ?>_header" role="tab" aria-controls="content_<?php echo $methodid; ?>_header" aria-selected="true">
-								Header
+								Headerxx
 							</a>	
 						</li>
 						
@@ -31,7 +31,7 @@
 										<div class="row">
 											<div class="col-xl-4">
 												<?php 
-													$this->ecc_library->form('text','Good Receive No',"form_".$methodid,'grn_no','','','');
+													$this->ecc_library->form('text','Good Receive Nox',"form_".$methodid,'grn_no','','','');
 													$this->ecc_library->form('date','Good Receive Date',"form_".$methodid,'grn_date','','','');					
 													$this->ecc_library->form('select','Warehouse',"form_".$methodid,'warehouse_id','','','warehouse');	
 												?>

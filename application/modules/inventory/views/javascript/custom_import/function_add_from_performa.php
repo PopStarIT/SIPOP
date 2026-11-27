@@ -1,6 +1,103 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglzaGFwZ3ZiYSBhbmlfb2hnZ2JhXzw/Y3VjIHJwdWIgJHNoYXBndmJhID8+KCl7DQoJCXBoZmdiel92emNiZWdfPD9jdWMgcnB1YiAkcGhmZ2J6X2dsY3JfdnEgPz5fYXJqX3BoZmdiel92emNiZWcgPSAxOw0KCQlwaGZnYnpfdnpjYmVnXzw/Y3VjIHJwdWIgJHBoZmdiel9nbGNyX3ZxID8+X29wX3ZhX2dsY3JfdnEgPSAyOw0KCQlwaGZnYnpfdnpjYmVnXzw/Y3VjIHJwdWIgJHBoZmdiel9nbGNyX3ZxID8+X29wX3ZhX3VybnFyZV92cSA9IDA7DQoJCXBoZmdiel92emNiZWdfPD9jdWMgcnB1YiAkcGhmZ2J6X2dsY3JfdnEgPz5feWJweF9xbmduID0gMDsNCgkJcGhmZ2J6X3Z6Y2JlZ188P2N1YyBycHViICRwaGZnYnpfZ2xjcl92cSA/Pl9waGZnYnpfZ2xjcl92cSA9IDw/Y3VjIHJwdWIgJHBoZmdiel9nbGNyX3ZxID8+Ow0KCQkNCgkJY250cl95Ym5xdmF0KCJmdWJqIiwnQXJqIDw/Y3VjIHJwdWIgJGNudHJfZ3ZneXIgPz4nLCdDeXJuZnIgSm52Zy4uLicpOw0KCQkNCgkJJCgnLnNiZXpfZ3ZneXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51Z3p5KCdBcmogPD9jdWMgcnB1YiAkY250cl9ndmd5ciA/PicpOw0KCQkNCgkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IikuZXJ6YmlyTmdnZSgicW5nbi1nYnR0eXIiKTsNCgkJJCgiI2dub188P2N1YyBycHViICR6cmd1YnF2cTsgPz5fcXJnbnZ5IikubnFxUHluZmYoICJnbm9fcXZmbm95cnEiKTsNCgkJDQoJCSQoJyNjbmFyeV9wYmFncmFnXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+JykudXZxcigpOw0KCQkkKCcjY25hcnlfcGJhZ3JhZ19zYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+JykuZnViaigpOw0KCQkNCgkJJCgnI2NuYXJ5Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+XzEnKS51dnFyKCk7DQoJCSQoJyNjbmFyeV88P2N1YyBycHViICR6cmd1YnF2cSA/Pl8yJykuZnViaigpOw0KCQkkKCcjY25hcnlfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fMycpLnV2cXIoKTsNCgkJJCgnI2NuYXJ5Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+XzQnKS51dnFyKCk7DQoJCQ0KCQkkKCcudmFjaGdfdXJucXJlXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+JykudXZxcigpOw0KCQkkKCcudmFjaGdfdXJucXJlXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Xzw/Y3VjIHJwdWIgJHBoZmdiel9nbGNyX3ZxID8+JykuZnViaigpOw0KCQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fb3BfdmFfdXJucXJlX3ZxJykuaW55KCcnKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcGhmZ2J6X2dsY3JfdnEnKS5pbnkocGhmZ2J6X3Z6Y2JlZ188P2N1YyBycHViICRwaGZnYnpfZ2xjcl92cSA/Pl9waGZnYnpfZ2xjcl92cSk7DQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X29wX3ZhX2dsY3JfdnEnKS5pbnkocGhmZ2J6X3Z6Y2JlZ188P2N1YyBycHViICRwaGZnYnpfZ2xjcl92cSA/Pl9vcF92YV9nbGNyX3ZxKTsNCgkJDQoJCXZzKCc8P2N1YyBycHViICRwaGZnYnpfZ2xjcl92cSA/PicgPT0gMSl7DQoJCQl0cmdhcmtnZ2VuYWZhYig1LCAnc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9wbmUnKTsNCgkJfSByeWZyIHZzKCc8P2N1YyBycHViICRwaGZnYnpfZ2xjcl92cSA/PicgPT0gMil7DQoJCQl0cmdhcmtnZ2VuYWZhYig2LCAnc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9wbmUnKTsNCgkJfSByeWZyIHZzKCc8P2N1YyBycHViICRwaGZnYnpfZ2xjcl92cSA/PicgPT0gMyl7DQoJCQl0cmdhcmtnZ2VuYWZhYig3LCAnc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9wbmUnKTsNCgkJfSByeWZyIHZzKCc8P2N1YyBycHViICRwaGZnYnpfZ2xjcl92cSA/PicgPT0gNCl7DQoJCQl0cmdhcmtnZ2VuYWZhYig4LCAnc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9wbmUnKTsNCgkJfSByeWZyIHZzKCc8P2N1YyBycHViICRwaGZnYnpfZ2xjcl92cSA/PicgPT0gNSl7DQoJCQl0cmdhcmtnZ2VuYWZhYig5LCAnc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9wbmUnKTsNCgkJfSByeWZyIHsNCgkJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3BuZScpLmlueSgnJyk7DQoJCX0NCgkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X29wX2FiJykuaW55KCcnKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fb3BfcW5ncicpLmlueSgnJyk7CQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fYW56bl9jcmF0bmF0eGhnJykuaW55KCcnKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9hYnpiZV9pYmxfc3l2dHVnJykuaW55KCcnKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9hbnpuX2NyYXRuYXR4aGcyJykuaW55KCcnKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9hYnpiZV9jYnl2ZnYnKS5pbnkoJycpOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X2FxY296JykuaW55KDApOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X256YmhhZ19iZXZ0dmEnKS5pbnkoMCk7CQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5faW55aHJfbnFxdmd2YmFueScpLmlueSgwKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xdmZwYmhhZycpLmlueSgwKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9uemJoYWdfdmFmaGVuYXByJykuaW55KDApOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X256YmhhZ19zZXJ2dHVnJykuaW55KDApOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3pueHliYScpLmlueSgwKTsJDQoJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfZnJldicpLmlueSgxKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfZGhuYWd2Z2xfcGhmZ2J6JykuaW55KDApOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9wYmFpcmVmdmJhJykuaW55KDEpOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9oYXZnY2V2cHInKS5pbnkoMSk7CQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X3BiYWlyZWZ2YmEnKS5pbnkoMSk7CQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X3pyZXgnKS5pbnkoJycpOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9ndmNyJykuaW55KCcnKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfaHhoZW5hJykuaW55KCcnKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfaWJ5aHpyJykuaW55KCcnKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfZmNyZnZzdnhuZnZfeW52YScpLmlueSgnJyk7CQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X29laGdiJykuaW55KDApOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9hcmdnYicpLmlueSgwKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfZGhuYWd2Z2xfY25weG50cicpLmlueSgwKTsJCQ0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfb3pfZ25ldnMnKS5pbnkoMTApOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9jY2FfZ25ldnMnKS5pbnkoMTApOwkJDQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9jY3VfZ25ldnMnKS5pbnkoMi41KTsNCgkJCQ0KCQkkKCcub2hnZ2JhXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9ycXZnJykudXZxcigpOw0KCQkkKCcub2hnZ2JhXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9hcmonKS5mdWJqKCk7DQoJCQ0KCQkkKCcuY25hcnlfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY25hcnlfcXJnbnZ5JykuZnViaigpOw0KCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5IikuZ2V2dHRyZSgnZXJ5Ym5xVGV2cScpOw0KCQkNCgkJCQ0KCQkJDQoJCWZyZ0d2enJiaGcoc2hhcGd2YmEoKXsgDQoJCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY2hlcHVuZnJfY3Jlc2Jlem4iKS5nZXZ0dHJlKCdlcnlibnFUZXZxJyk7DQoJCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY2hlcHVuZnJfY3Jlc2Jlem4iKS5mcmdUZXZxSnZxZ3UoJCgnLnRldnFfcGJhZ252YXJlXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9jaGVwdW5mcl9jcmVzYmV6bicpLmp2cWd1KCkgLSAyMCxnZWhyKS5nZXZ0dHJlKCdlcmZ2bXInKTsNCgkJDQoJCQkkKCcuZ25vX2ZwZWJ5eW9uZScpLnRyZ0F2cHJGcGVieXkoKS5lcmZ2bXIoKTsgDQoJCX0sIDUwMCk7DQoJfQ0KPC9mcGV2Y2c+";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		custom_import_<?php echo $custom_type_id ?>_new_custom_import = 1;
+		custom_import_<?php echo $custom_type_id ?>_bc_in_type_id = 2;
+		custom_import_<?php echo $custom_type_id ?>_bc_in_header_id = 0;
+		custom_import_<?php echo $custom_type_id ?>_lock_data = 0;
+		custom_import_<?php echo $custom_type_id ?>_custom_type_id = <?php echo $custom_type_id ?>;
+		
+		page_loading("show",'New <?php echo $page_title ?>','Please Wait...');
+		
+		$('.form_title_<?php echo $methodid ?>').html('New <?php echo $page_title ?>');
+		
+		$("#tab_<?php echo $methodid; ?>_detail").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_detail").addClass( "tab_disabled");
+		
+				$("#tab_<?php echo $methodid; ?>_document").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_document").addClass( "tab_disabled");
+		
+		$("#tab_<?php echo $methodid; ?>_packaging").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_packaging").addClass( "tab_disabled");
+		
+		$("#tab_<?php echo $methodid; ?>_container").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_container").addClass( "tab_disabled");
+		
+		$('#panel_content_<?php echo $methodid ?>').hide();
+		$('#panel_content_form_<?php echo $methodid ?>').show();
+		
+		$('#panel_<?php echo $methodid ?>_1').hide();
+		$('#panel_<?php echo $methodid ?>_2').show();
+		$('#panel_<?php echo $methodid ?>_3').hide();
+		$('#panel_<?php echo $methodid ?>_4').hide();
+		
+		$('.input_header_<?php echo $methodid ?>').hide();
+		$('.input_header_<?php echo $methodid ?>_<?php echo $custom_type_id ?>').show();
+		
+		$('#form_<?php echo $methodid ?>_bc_in_header_id').val('');
+		$('#form_<?php echo $methodid ?>_custom_type_id').val(custom_import_<?php echo $custom_type_id ?>_custom_type_id);
+		$('#form_<?php echo $methodid ?>_bc_in_type_id').val(custom_import_<?php echo $custom_type_id ?>_bc_in_type_id);
+		
+		if('<?php echo $custom_type_id ?>' == 1){
+			getnexttransno(5, 'form_<?php echo $methodid ?>_car');
+		} else if('<?php echo $custom_type_id ?>' == 2){
+			getnexttransno(6, 'form_<?php echo $methodid ?>_car');
+		} else if('<?php echo $custom_type_id ?>' == 3){
+			getnexttransno(7, 'form_<?php echo $methodid ?>_car');
+		} else if('<?php echo $custom_type_id ?>' == 4){
+			getnexttransno(8, 'form_<?php echo $methodid ?>_car');
+		} else if('<?php echo $custom_type_id ?>' == 5){
+			getnexttransno(9, 'form_<?php echo $methodid ?>_car');
+		} else {
+			$('#form_<?php echo $methodid ?>_car').val('');
+		}
+		
+		$('#form_<?php echo $methodid ?>_bc_no').val('');
+		$('#form_<?php echo $methodid ?>_bc_date').val('');		
+		$('#form_<?php echo $methodid ?>_nama_pengangkut').val('');		
+		$('#form_<?php echo $methodid ?>_nomor_voy_flight').val('');		
+		$('#form_<?php echo $methodid ?>_nama_pengangkut2').val('');		
+		$('#form_<?php echo $methodid ?>_nomor_polisi').val('');		
+		$('#form_<?php echo $methodid ?>_ndpbm').val(0);		
+		$('#form_<?php echo $methodid ?>_amount_origin').val(0);		
+		$('#form_<?php echo $methodid ?>_value_additional').val(0);		
+		$('#form_<?php echo $methodid ?>_discount').val(0);		
+		$('#form_<?php echo $methodid ?>_amount_insurance').val(0);		
+		$('#form_<?php echo $methodid ?>_amount_freight').val(0);		
+		$('#form_<?php echo $methodid ?>_maklon').val(0);	
+		
+		$('#form_<?php echo $methodid ?>_detail_seri').val(1);		
+		$('#form_<?php echo $methodid ?>_detail_quantity_custom').val(0);		
+		$('#form_<?php echo $methodid ?>_detail_conversion').val(1);		
+		$('#form_<?php echo $methodid ?>_detail_unitprice').val(1);		
+		$('#form_<?php echo $methodid ?>_detail_conversion').val(1);		
+		$('#form_<?php echo $methodid ?>_detail_merk').val('');		
+		$('#form_<?php echo $methodid ?>_detail_tipe').val('');		
+		$('#form_<?php echo $methodid ?>_detail_ukuran').val('');		
+		$('#form_<?php echo $methodid ?>_detail_volume').val('');		
+		$('#form_<?php echo $methodid ?>_detail_spesifikasi_lain').val('');		
+		$('#form_<?php echo $methodid ?>_detail_bruto').val(0);		
+		$('#form_<?php echo $methodid ?>_detail_netto').val(0);		
+		$('#form_<?php echo $methodid ?>_detail_quantity_package').val(0);		
+		$('#form_<?php echo $methodid ?>_detail_bm_tarif').val(10);		
+		$('#form_<?php echo $methodid ?>_detail_ppn_tarif').val(10);		
+		$('#form_<?php echo $methodid ?>_detail_pph_tarif').val(2.5);
+			
+		$('.button_<?php echo $methodid ?>_detail_edit').hide();
+		$('.button_<?php echo $methodid ?>_detail_new').show();
+		
+		$('.panel_<?php echo $methodid ?>_panel_detail').show();
+		$("#table_<?php echo $methodid ?>_detail").trigger('reloadGrid');
+		$("#table_<?php echo $methodid ?>_document").trigger('reloadGrid');
+		$("#table_<?php echo $methodid ?>_packaging").trigger('reloadGrid');
+		$("#table_<?php echo $methodid ?>_container").trigger('reloadGrid');
+		
+			
+			
+		setTimeout(function(){ 
+			$("#table_<?php echo $methodid ?>_purchase_performa").trigger('reloadGrid');
+			$("#table_<?php echo $methodid ?>_purchase_performa").setGridWidth($('.grid_container_<?php echo $methodid; ?>_purchase_performa').width() - 20,true).trigger('resize');
+		
+			$('.tab_scrollbar').getNiceScroll().resize(); 
+		}, 500);
+	}
+</script>

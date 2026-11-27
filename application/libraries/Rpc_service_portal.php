@@ -77,6 +77,7 @@ class Rpc_service_portal{
 		
 		$config = $this->CI->config->config;
 		$PORTAL_PORT = $config['PORTAL_PORT'];
+		//$PORTAL_PORT2='8082';
 		ini_set('default_socket_timeout', $timeout==0?-1:$timeout); 
         // print_r($config['PORTAL_PORT']);
 		$this->XML 				= new DOMDocument( "1.0" );
@@ -99,6 +100,8 @@ class Rpc_service_portal{
 										'use'      => SOAP_LITERAL,
 										'connection_timeout' =>$timeout
 									));
+									
+	 // var_dump($this->my_soap->__getFunctions()); 								
 	//$PORTAL_PORTX='8082';
 	//$this->my_soap = new SoapClient( "http://192.168.99.8:". $PORTAL_PORTX ."/ecc/http?wsdl" , array('trace' => 1,
 	//									"exceptions" => true,                                                  
@@ -261,6 +264,7 @@ class Rpc_service_portal{
 			$param_text= $this->XML->saveXML(); 
 			$params_info = array('Param'=>$this->encryptRJ256($param_text));  
 			$webService_info = $this->my_soap->ExecECC($params_info); 
+			var_dump($webService_info);
 			$strXMLData_info = $webService_info->ExecECCResult; 
 
 			$hasildescript=$this->decryptRJ256($strXMLData_info);

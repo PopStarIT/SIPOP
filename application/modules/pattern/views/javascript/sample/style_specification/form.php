@@ -57,6 +57,13 @@
 			$("#table_<?php echo $methodid ?>_detail_history").setGridWidth($('.grid_container_<?php echo $methodid; ?>_detail_history').width() - 20, true).trigger('resize');
 
 
+			$("#table_<?php echo $methodid ?>_detail_trims").trigger('reloadGrid');
+			$("#table_<?php echo $methodid ?>_detail_trims").setGridWidth($('.grid_container_<?php echo $methodid; ?>_detail_trims').width() - 20, true).trigger('resize');
+
+			$("#table_<?php echo $methodid ?>_picture").trigger('reloadGrid');
+			$("#table_<?php echo $methodid ?>_picture").setGridWidth($('.grid_container_<?php echo $methodid; ?>_picture').width() - 20, true).trigger('resize');
+
+
 			$('.tab_scrollbar').getNiceScroll().resize();
 		}, 1000);
 	});
@@ -119,8 +126,8 @@
 			//	colNames: ['#', 'DETAIL_ID', 'ID', 'SIZE', 'POINT OF MEASURE', 'BASIC', 'SIZE XS', 'SIZE S', 'SIZE M', 'SIZE L', 'SIZE XL', 'SIZE XXL', '#'],
 			colNames: ['#', 'DETAIL_ID', 'ID', 'SIZE', 'POINT OF MEASURE', 'BASIC', 'SIZE XS', 'PATTERN XS', 'ALLOWANCE XS', 'SIZE S', 'PATTERN S', 'ALLOWANCE S', 'SIZE M', 'PATTERN M', 'ALLOWANCE M', 'SIZE L', 'PATTERN L', 'ALLOWANCE L', 'SIZE XL', 'PATTERN XL', 'ALLOWANCE XL', 'SIZE XXL', 'PATTERN XXL', 'ALLOWANCE XXL', '#'],
 			colModel: [{
-					name: 'r13',
-					index: 'r13',
+					name: 'r25',
+					index: 'r25',
 					align: 'center',
 					width: 30,
 					"searchoptions": {
@@ -131,6 +138,7 @@
 					name: 'r1',
 					index: 'r1',
 					width: 50,
+
 					hidden: true,
 					"searchoptions": {
 						"clearSearch": false
@@ -140,6 +148,7 @@
 					name: 'r2',
 					index: 'r2',
 					width: 50,
+
 					hidden: true,
 					"searchoptions": {
 						"clearSearch": false
@@ -149,6 +158,7 @@
 					name: 'r3',
 					index: 'r3',
 					width: 50,
+
 					hidden: true,
 					"searchoptions": {
 						"clearSearch": false
@@ -172,6 +182,7 @@
 				{
 					name: 'r6',
 					index: 'r6',
+					editable: true,
 					width: 30,
 					"searchoptions": {
 						"clearSearch": false
@@ -201,6 +212,7 @@
 					name: 'r7',
 					index: 'r7',
 					width: 50,
+
 					hidden: true,
 					"searchoptions": {
 						"clearSearch": false
@@ -210,6 +222,7 @@
 					name: 'r8',
 					index: 'r8',
 					width: 50,
+
 					hidden: true,
 					"searchoptions": {
 						"clearSearch": false
@@ -218,6 +231,7 @@
 				{
 					name: 'r9',
 					index: 'r9',
+					editable: true,
 					width: 30,
 					"searchoptions": {
 						"clearSearch": false
@@ -251,6 +265,7 @@
 					name: 'r10',
 					index: 'r10',
 					width: 50,
+
 					hidden: true,
 					"searchoptions": {
 						"clearSearch": false
@@ -260,6 +275,7 @@
 					name: 'r11',
 					index: 'r11',
 					width: 50,
+
 					hidden: true,
 					"searchoptions": {
 						"clearSearch": false
@@ -268,6 +284,7 @@
 				{
 					name: 'r12',
 					index: 'r12',
+					editable: true,
 					width: 30,
 					"searchoptions": {
 						"clearSearch": false
@@ -316,6 +333,7 @@
 				{
 					name: 'r15',
 					index: 'r15',
+					editable: true,
 					width: 30,
 					"searchoptions": {
 						"clearSearch": false
@@ -365,6 +383,7 @@
 				{
 					name: 'r18',
 					index: 'r18',
+					editable: true,
 					width: 30,
 					"searchoptions": {
 						"clearSearch": false
@@ -413,6 +432,7 @@
 				{
 					name: 'r21',
 					index: 'r21',
+					editable: true,
 					width: 30,
 					"searchoptions": {
 						"clearSearch": false
@@ -461,6 +481,7 @@
 				{
 					name: 'kode',
 					index: 'kode',
+					editable: true,
 					width: 90,
 					editable: false,
 					formatter: function(cellvalue, options, rowObject) {
@@ -470,7 +491,7 @@
 						//  var rowNum=$("#table_<?php echo $methodid ?>_detail_spec").getRowData(rowNum2);					 
 						//  var optionsRowId = options.rowId;
 						// return  rowObject.methodid;
-						return '<button class="btn btn-xs btn-success" onclick="javascript:simpan_spec_<?php echo $methodid ?>' + '(' + rowObject.r1 + ')"><i class="fa fa-save"></i> Save</button> <button class="btn btn-xs btn-danger" onclick="javascript:delete_spec_<?php echo $methodid ?>' + '(' + rowObject.r1 + ')"><i class="fa fa-trash-o"></i> Delete</button>';
+						return '<button class="btn btn-xs btn-success" onclick="javascript:simpan_spec_<?php echo $methodid ?>' + '(' + rowObject.r1 + ')"><i class="fa fa-save"></i> Save</button> <button class="btn btn-xs btn-danger" onclick="javascript:delete_spec_<?php echo $methodid ?>_detail_spec' + '(' + rowObject.r1 + ')"><i class="fa fa-trash-o"></i> Delete</button>';
 						//delete_spec_
 						//		 return "<input type='button' style=\"background-color:#29b2e1;color:white:padding:0px\" value='Save' onclick=\"javascript:testRow('" + rowObject.r1 + "')\">         <input type='button' style=\"background-color:red;color:white\" value='Deleted' onclick=\"javascript:testRow2('" + rowObject.r1 + "')\" \>";
 					}
@@ -618,6 +639,36 @@
 		$("#table_<?php echo $methodid ?>").trigger('reloadGrid');
 	}
 
+	function cancel_trims_<?php echo $methodid ?>_trims() {
+		// alert('cancel');
+		$('#form_<?php echo $methodid ?>_trims_style_spec_trims_description').val('');
+		$('#form_<?php echo $methodid ?>_trims_style_spec_trims_id').val('');
+		$('#form_detail_<?php echo $methodid ?>_trims_style_spec_trims_description').val('');
+		$('.simpan_trims').show();
+		$('.update_trims').hide();
+		$('.cancel_trims').hide();
+	}
+
+	function cancel_picture_<?php echo $methodid ?>_picture() {
+		// alert('cancel');
+		$('#form_picture_<?php echo $methodid ?>_picture_id_image_pattern').val('');
+		$('#form_picture_<?php echo $methodid ?>_picture_image_description').val('');
+		$('.simpan_picture').show();
+		$('.update_picture').hide();
+		$('.cancel_picture').hide();
+	}
+
+	function cancel_<?php echo $methodid ?>_post_add() {
+		// Reset form
+		$('#form_<?php echo $methodid ?>_post_add')[0].reset();
+
+		// Hide the new measure group
+		$('#new-measure-group').hide();
+
+		// Close the modal
+		$('#newModal').modal('hide');
+	}
+
 	function upload_excel_<?php echo $methodid ?>() {
 		//page_loading("show",'echo $page_title ?>','Please Wait...');
 		const datafrm = new FormData();
@@ -673,6 +724,21 @@
 		$('#form_<?php echo $methodid ?>').submit();
 	}
 
+	function save_<?php echo $methodid ?>_post_add() {
+		$('#form_<?php echo $methodid ?>_post_add').submit();
+	}
+
+	function save_<?php echo $methodid ?>_picture() {
+
+		$('#form_picture_<?php echo $methodid ?>_picture').submit();
+	}
+
+	function save_<?php echo $methodid ?>_trims() {
+		$('#form_<?php echo $methodid ?>_trims').submit();
+	}
+
+	//var_dump(save_<?php echo $methodid ?>_post_add());
+
 	function save_<?php echo $methodid ?>_biodata() {
 		//alert('form_<?php echo $methodid ?>_biodata');
 		$('#form_<?php echo $methodid ?>_biodata').submit();
@@ -702,14 +768,13 @@
 			method: 'post',
 			success: function(data) {
 				page_loading("hide");
+				// console.log(data);
 				//$('.button_<?php echo $methodid ?>_keluarga_edit').hide();
 				//$('.button_<?php echo $methodid ?>_keluarga_new').show();	
 
 				//$('.button_<?php echo $methodid ?>_dokumen_edit').hide();
 				//$('.button_<?php echo $methodid ?>_dokumen_new').show();				
-				//alert(data[0].style_spec_header_id);			
-				//var pic = document.getElementById("picture");
-				//const elementBaru = document.createElement('p');
+
 				$('#form_<?php echo $methodid ?>_style_spec_header_id').val(data[0].style_spec_header_id);
 				$('#form_<?php echo $methodid ?>_style_spec_nomor').val(data[0].nomor);
 				$('#form_<?php echo $methodid ?>_style_spec_pattern').val(data[0].pattern_code);
@@ -723,8 +788,14 @@
 				//detail_style_spec_header_id 
 				//'form_'. $methodid .'_detail_style_spec_header_id
 				$('#form_<?php echo $methodid ?>_detail_style_spec_header_id').val(data[0].style_spec_header_id);
+
+				$('#form_detail_<?php echo $methodid ?>_trims_style_spec_header_id').val(data[0].style_spec_header_id);
+				$('#form_picture_<?php echo $methodid ?>_picture_style_spec_header_id').val(data[0].style_spec_header_id);
+				$('#form_<?php echo $methodid ?>_picture_style_spec_header_id').val(data[0].style_spec_header_id);
+
+
 				$('#form_<?php echo $methodid ?>_detail_info_spec').val('edit');
-				//$('#form_<?php echo $methodid ?>_detail_keterangan_spec').val('EDIT');
+
 
 				$("#tab_<?php echo $methodid; ?>_detail").attr("data-toggle", "tab");
 				$("#tab_<?php echo $methodid; ?>_detail").removeClass("tab_disabled");
@@ -1679,10 +1750,120 @@
 		return result;
 	}
 
-	function delete_spec_<?php echo $methodid ?>(id) {
+	function delete_spec_<?php echo $methodid ?>_detail_spec() {
+		var id = jQuery("#table_<?php echo $methodid ?>_detail_spec").jqGrid('getGridParam', 'selrow'); // Corrected ID selector
+
+		if (id) {
+			var row = jQuery("#table_<?php echo $methodid ?>_detail_spec").jqGrid('getRowData', id); // Corrected ID selector
+			swal({
+				title: "Confirm Delete <?php echo $page_title ?> ?",
+				type: "question",
+				dangerMode: true,
+				showCancelButton: true,
+				confirmButtonClass: "btn btn-danger m-1",
+				cancelButtonClass: "btn btn-secondary m-1",
+				confirmButtonText: "Confirm",
+				cancelButtonText: "Cancel",
+				backdrop: true,
+				allowOutsideClick: false,
+			}).then((result) => {
+				if (result.value) {
+					page_loading("show", 'Delete <?php echo $page_title ?>', 'Please Wait...');
+					$.ajax({
+						url: baseurl + '<?php echo $class_uri ?>/delete_spec',
+						data: {
+							'<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>',
+							style_spec_detail_id: row.r1 // Corrected parameter name
+						},
+						dataType: 'json',
+						method: 'post',
+						success: function(data) {
+							page_loading("hide");
+							if (data.valid) {
+								show_success("show", 'Delete <?php echo $page_title ?>', data.message);
+								$("#table_<?php echo $methodid ?>_detail_spec").trigger('reloadGrid'); // Corrected ID selector
+							} else {
+								show_error("show", 'Error', data.message);
+							}
+						},
+						error: function(xhr, error) {
+							show_error("show", `Error ${xhr.status}: ${xhr.statusText}`, 'Please try again'); // Improved error handling
+						}
+					});
+				}
+			});
+		} else {
+			show_error("show", 'Error', 'Please select a row');
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+	function delete_picture_<?php echo $methodid ?>_picture() {
+		var id = jQuery("#table_<?php echo $methodid ?>_picture").jqGrid('getGridParam', 'selrow'); // Corrected ID selector
+
+		if (id) {
+			var row = jQuery("#table_<?php echo $methodid ?>_picture").jqGrid('getRowData', id); // Corrected ID selector
+			swal({
+				title: "Confirm Delete <?php echo $page_title ?> ?",
+				type: "question",
+				dangerMode: true,
+				showCancelButton: true,
+				confirmButtonClass: "btn btn-danger m-1",
+				cancelButtonClass: "btn btn-secondary m-1",
+				confirmButtonText: "Confirm",
+				cancelButtonText: "Cancel",
+				backdrop: true,
+				allowOutsideClick: false,
+			}).then((result) => {
+				if (result.value) {
+					page_loading("show", 'Delete <?php echo $page_title ?>', 'Please Wait...');
+					$.ajax({
+						url: baseurl + '<?php echo $class_uri ?>/delete_picture',
+						data: {
+							'<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>',
+							id_image_pattern: row.r1 // Corrected parameter name
+						},
+						dataType: 'json',
+						method: 'post',
+						success: function(data) {
+							page_loading("hide");
+							if (data.valid) {
+								show_success("show", 'Delete <?php echo $page_title ?>', data.message);
+								$("#table_<?php echo $methodid ?>_picture").trigger('reloadGrid'); // Corrected ID selector
+							} else {
+								show_error("show", 'Error', data.message);
+							}
+						},
+						error: function(xhr, error) {
+							show_error("show", `Error ${xhr.status}: ${xhr.statusText}`, 'Please try again'); // Improved error handling
+						}
+					});
+				}
+			});
+		} else {
+			show_error("show", 'Error', 'Please select a row');
+		}
+	}
+
+
+
+
+
+
+
+	function delete_trims_<?php echo $methodid ?>(style_spec_trims_id) {
 		if (check_submit == 0) {
 			swal({
-				title: "Confirm Delete <?php echo $page_title ?> Dokumen ?",
+				title: "Confirm Delete  Trims ?",
 				type: "question",
 				dangerMode: true,
 				showCancelButton: !0,
@@ -1694,41 +1875,67 @@
 				allowOutsideClick: false,
 			}).then((result) => {
 				if (result.value) {
-					alert(id);
+					//alert(style_spec_trims_id);
+					page_loading("show", 'Delete Trims', 'Please Wait...');
+					$.ajax({
+						url: baseurl + '<?php echo $class_uri ?>/delete_trims',
+						data: {
+							'<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>',
+							trims_id: style_spec_trims_id
+						},
+						dataType: 'json',
+						method: 'post',
+						success: function(data) {
+							page_loading("hide");
+							check_submit = 0;
+							if (data.valid) {
+								show_success("show", 'Delete Trims', data.message);
+								//$("#table_<?php echo $methodid ?>_keluarga").trigger('reloadGrid');
+								//cancel_keluarga_<?php echo $methodid ?>();
 
-					//   page_loading("show",'Delete <?php echo $page_title ?> Dokumen','Please Wait...');
-					//	 $.ajax({
-					//		 url: baseurl+'<?php echo $class_uri ?>/delete_dokumen',								
-					//		 data: {'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>',dokumen_id:dokumen_id},
-					//		 dataType: 'json',
-					//		 method: 'post',
-					//		success: function(data){
-					//			page_loading("hide");
-					//				check_submit = 0;
-					//				if(data.valid){
-					//					show_success("show",'Delete <?php echo $page_title ?> dokumen',data.message);			
-					//					$("#table_<?php echo $methodid ?>_dokumen").trigger('reloadGrid');
-					//					cancel_dokumen_<?php echo $methodid ?>();
-					//					
-					//					setTimeout(function(){ 
-					//						$('.tab_scrollbar').getNiceScroll().resize(); 
-					//					}, 100);
-					//				} else {
-					//					show_error("show",'Error',data.message);
-					//				}
-					//		},
-					//		 error: function(xhr,error){
-					//		 	show_error("show",xhr.status.toString() + ' ' + xhr.statusText,'Please try again');
-					//		 	check_submit = 0;
-					//		 }
-					//	 });
+								$("#table_<?php echo $methodid ?>_detail_trims").trigger('reloadGrid');
+								$("#table_<?php echo $methodid ?>_detail_trims").setGridWidth($('.grid_container_<?php echo $methodid; ?>_detail_trims').width() - 20, true).trigger('resize');
+								$('.tab_scrollbar').getNiceScroll().resize();
+
+								setTimeout(function() {
+									$('.tab_scrollbar').getNiceScroll().resize();
+								}, 100);
+							} else {
+								show_error("show", 'Error', data.message);
+							}
+						},
+						error: function(xhr, error) {
+							show_error("show", xhr.status.toString() + ' ' + xhr.statusText, 'Please try again');
+							check_submit = 0;
+						}
+
+
+					});
+
 				} else if (result.dismiss === swal.DismissReason.cancel) {
 					swal.closeModal();
 					check_submit = 0;
 				}
-			});
+			})
 		}
 	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 	function simpan_speck_awal_<?php echo $methodid ?>(id) {
 		if (check_submit == 0) {
@@ -1899,5 +2106,280 @@
 		//    alert('coba8 ');
 		//console.log(fjenis);
 		//alert('coba2 '+name + " size: " + ext);
+	}
+
+
+	function post_add_<?php echo $methodid ?>_post_add() {
+		if (check_submit == 0) {
+			check_submit = 1;
+			page_loading("show", '<?php echo $page_title ?>', 'Please Wait...');
+			var data = $("#form_<?php echo $methodid ?>_post_add").serialize();
+			$.ajax({
+				url: baseurl + '<?php echo $class_uri ?>/post_add',
+				data: data,
+				dataType: 'json',
+				method: 'post',
+				success: function(data) {
+					page_loading("hide");
+					check_submit = 0;
+					if (data.valid) {
+						show_success("show", '<?php echo 'point of measure' ?>', data.message, function() {
+							location.reload();
+						});
+						$('#panel_content_<?php echo $methodid ?>_post_add').show();
+						$('#panel_content_form_<?php echo $methodid ?>_post_add').hide();
+						$('#form_<?php echo $methodid ?>_style_spec_detail_id').val(data.style_spec_detail_id);
+					} else {
+						show_error("show", 'Error', data.message);
+					}
+				},
+				error: function(xhr, error) {
+					show_error("show", xhr.status.toString() + ' ' + xhr.statusText, 'Please try again');
+					check_submit = 0;
+				}
+			});
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+	function edit_trims_<?php echo $methodid ?>(style_spec_trims_id) {
+		// alert (style_spec_trims_id);
+		$('.simpan_trims').hide();
+		$('.update_trims').show();
+		$('.cancel_trims').show();
+		page_loading("show", '<?php echo $page_title ?>', 'Please Wait...');
+		$.ajax({
+			url: baseurl + 'loader',
+			data: {
+				'<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>',
+				param: 'data_style_spec_trims',
+				param_pop: 'db_pop',
+				id: style_spec_trims_id
+			},
+			dataType: 'json',
+			method: 'post',
+			success: function(data) {
+				page_loading("hide");
+				//console.log(data[0]);
+				$('#form_detail_<?php echo $methodid ?>_trims_style_spec_trims_description').val(data[0].style_spec_trims_description);
+				$('#form_detail_<?php echo $methodid ?>_trims_style_spec_trims_id').val(data[0].style_spec_trims_id);
+
+
+			}
+		});
+	}
+
+
+
+
+
+
+
+
+
+
+
+	function edit_picture_<?php echo $methodid ?>_picture(id_image_pattern) {
+		$('.simpan_picture').hide();
+		$('.update_picture').show();
+		$('.cancel_picture').show();
+		page_loading("show", '<?php echo $page_title ?>', 'Please Wait...');
+
+		$.ajax({
+			url: baseurl + 'loader',
+			data: {
+				'<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>',
+				param: 'data_image_pattern',
+				param_pop: 'db_pop',
+				id: id_image_pattern
+			},
+			dataType: 'json',
+			method: 'post',
+			success: function(data) {
+				page_loading("hide");
+
+
+
+				$('#form_picture_<?php echo $methodid ?>_picture_id_image_pattern').val(data[0].id_image_pattern);
+				$('#form_picture_<?php echo $methodid ?>_picture_style_spec_header_id').val(data[0].style_spec_header_id);
+				$('#form_picture_<?php echo $methodid ?>_picture_image_description').val(data[0].image_description);
+				$('#form_picture_<?php echo $methodid ?>_picture_style_name_image_pattern').val(data[0].name_image_pattern);
+
+
+
+				$("#tab_<?php echo $methodid; ?>_picture").attr("data-toggle", "tab");
+				$("#tab_<?php echo $methodid; ?>_picture").removeClass("tab_disabled");
+
+				$('.panel_<?php echo $methodid ?>_picture').show();
+
+				$("#table_<?php echo $methodid ?>_picture").trigger('reloadGrid');
+				$("#table_<?php echo $methodid ?>_picture").setGridWidth($('.grid_container_<?php echo $methodid; ?>_picture').width() - 20, true).trigger('resize');
+				$('.tab_scrollbar').getNiceScroll().resize();
+
+				setTimeout(function() {
+					$("#table_<?php echo $methodid ?>_picture").trigger('reloadGrid');
+					$("#table_<?php echo $methodid ?>_picture").setGridWidth($('.grid_container_<?php echo $methodid; ?>_picture').width() - 20, true).trigger('resize');
+					$('.tab_scrollbar').getNiceScroll().resize();
+				}, 500);
+
+				setTimeout(function() {
+					$('.tab_scrollbar').getNiceScroll().resize();
+				}, 90);
+			}
+		});
+	}
+
+
+
+
+
+
+
+
+
+	function post_edit_<?php echo $methodid ?>_trims() {
+
+		if (check_submit == 0) {
+			var data = $("#form_detail_<?php echo $methodid ?>_trims").serialize();
+			check_submit = 1;
+			page_loading("show", 'Save <?php echo $page_title ?>', 'Please Wait...');
+			// console.log(data);
+			$.ajax({
+				url: baseurl + '<?php echo $class_uri ?>/post_add_edit_trims',
+				data: data,
+				dataType: 'json',
+				method: 'post',
+				success: function(data) {
+					page_loading("hide");
+					check_submit = 0;
+					if (data.valid) {
+						show_success("show", 'Trims Berhasil', data.message);
+						if (data.keterangan == 'update') {
+
+							$('#form_detail_<?php echo $methodid ?>_trims_style_spec_trims_id').val('');
+							$('.simpan_trims').show();
+							$('.update_trims').hide();
+							$('.cancel_trims').hide();
+						}
+
+
+						$('#form_<?php echo $methodid ?>_trims_style_spec_trims_description').val('');
+						$('#form_<?php echo $methodid ?>_trims_style_spec_trims_id').val('');
+						$('#form_detail_<?php echo $methodid ?>_trims_style_spec_trims_description').val('');
+
+						setTimeout(function() {
+							$("#table_<?php echo $methodid ?>_detail_trims").trigger('reloadGrid');
+							$("#table_<?php echo $methodid ?>_detail_trims").setGridWidth($('.grid_container_<?php echo $methodid; ?>_detail_trims').width() - 20, true).trigger('resize');
+							$('.tab_scrollbar').getNiceScroll().resize();
+						}, 500);
+					} else {
+						show_error("show", 'Error', data.message);
+					}
+				}
+			})
+		}
+	}
+
+
+
+	var check_submit = 0;
+
+	function post_<?php echo $methodid ?>_picture() {
+		// alert('coba');
+		if (check_submit == 0) {
+			check_submit = 1;
+			// var_dump('coba');
+			page_loading("show", 'Save <?php echo $page_title ?>', 'Please Wait...');
+			var data = $("#form_picture_<?php echo $methodid ?>_picture").serialize();
+
+			let frmdata = new FormData();
+
+			var data2 = $("#form_picture_<?php echo $methodid ?>_picture").serializeArray();
+			$.each(data2, function(key, input) {
+				frmdata.append(input.name, input.value);
+			});
+
+			const file_data = $('#form_picture_<?php echo $methodid ?>_name_image_pattern').prop('files')[0];
+			// console.log(file_data);
+			// console.log(frmdata);
+
+			if (file_data) {
+				frmdata.append('file', file_data);
+				frmdata.append('info', "Yes");
+			} else {
+				frmdata.append('info', "No");
+			}
+			// alert('coba');
+			//console.log(frmdata);
+			//alert(data2);
+			//data: frmdata,
+			//dataType: 'json',
+			//Method: 'post',
+			$.ajax({
+				url: baseurl + '<?php echo $class_uri ?>/post_add_edit_picture',
+				type: 'post',
+				data: frmdata,
+				processData: false,
+				contentType: false,
+				dataType: 'json',
+				success: function(data) {
+					// page_loading("hide");
+					check_submit = 0;
+					if (data.valid) {
+						show_success("show", '<?php echo 'image' ?>', data.message, function() {
+							if (data.keterangan == 'update') {
+
+								$('#form_picture_<?php echo $methodid ?>_picture_id_image_pattern').val('');
+								$('.simpan_picture').show();
+								$('.update_picture').hide();
+								$('.cancel_picture').hide();
+							}
+							// location.reload();
+						});
+						if (new_purchase_order == 1) {
+							new_purchase_order = 0;
+							$("#tab_<?php echo $methodid; ?>_picture").attr("data-toggle", "tab");
+							$("#tab_<?php echo $methodid; ?>_picture").removeClass("tab_disabled");
+							$("#tab_<?php echo $methodid; ?>_picture").click();
+
+							id_image_pattern = data.id_image_pattern;
+							$('#form_picture_<?php echo $methodid ?>_picture_id_image_pattern').val(id_image_pattern);
+							$('#form_picture_<?php echo $methodid ?>_picture_style_spec_header_id').val(style_spec_header_id);
+							$('#form_picture_<?php echo $methodid ?>_picture_image_description').val(image_description);
+							$('#form_picture_<?php echo $methodid ?>_picture_name_image_pattern').val(name_image_pattern);
+
+
+							setTimeout(function() {
+								$("#table_<?php echo $methodid ?>_picture").trigger('reloadGrid');
+								$("#table_<?php echo $methodid ?>_picture").setGridWidth($('.grid_container_<?php echo $methodid; ?>_picture').width() - 20, true).trigger('resize');
+								$('.tab_scrollbar').getNiceScroll().resize();
+							}, 500);
+
+
+
+						} else {
+							new_purchase_order = 1;
+							$('#panel_content_<?php echo $methodid ?>').show();
+							$('#panel_content_form_<?php echo $methodid ?>').hide();
+							$("#table_<?php echo $methodid ?>").trigger('reloadGrid');
+						}
+					} else {
+						show_error("show", 'Error', data.message);
+					}
+				},
+				error: function(xhr, error) {
+					show_error("show", xhr.status.toString() + ' ' + xhr.statusText, 'Please try again');
+					check_submit = 0;
+				}
+			});
+		}
 	}
 </script>

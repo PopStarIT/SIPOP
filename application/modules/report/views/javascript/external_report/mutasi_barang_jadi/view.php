@@ -1,6 +1,112 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCgkkKHNoYXBndmJhICgpIHsNCiAgICAgICAgImhmciBmZ2V2cGciOw0KICAgICAgICAkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS53ZFRldnEoew0KCQkJaGV5OiBvbmZyaGV5Kyc8P2N1YyBycHViICRweW5mZl9oZXYgPz4veWJucXFuZ24nLA0KCQkJemdsY3IgOiAiY2JmZyIsDQoJCQljYmZnUW5nbjp7J2QnOicxJywncW5ncl9mZ25lZyc6Jzw/Y3VjIHJwdWIgcW5ncigiTC16LXEiLCBmZ2VnYmd2enIoIHFuZ3IoICJMLXotcSIsIGZnZWdiZ3Z6ciggcW5ncigiTC16LXEiKSApICkgLiAiLTEgemJhZ3UiICkgKSA/PicsJ3FuZ3JfcmFxJzonPD9jdWMgcnB1YiBxbmdyKCJMLXotcSIpID8+JywnPD9jdWMgcnB1YiAkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX2dieHJhX2FuenIoKSA/Pic6ICc8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfdW5mdSgpID8+J30sDQoJCQlxbmduZ2xjcjogIndmYmEiLA0KCQkJcGJ5QW56cmY6WydYQlFSJywnQU5aTicsICdGTkcnLCAnRk5ZUUIgTkpOWScsICdDUlpORkhYTkEnLCAnQ1JBVFJZSE5FTkEnLCAnQ1JBTFJGSE5WTkEnLCAnRk5ZUUIgTlhVVkUnLCAnRkdCUFggQkNBTlpSJywgJ0ZSWVZGVlUnLCAnWFJHUkVOQVROQSddLA0KCQkJcGJ5WmJxcnk6Ww0KCQkJCXthbnpyOidlMScsdmFxcms6J2UxJywganZxZ3U6OTB9LA0KCQkJCXthbnpyOidlMicsdmFxcms6J2UyJywganZxZ3U6MjAwfSwNCgkJCQl7YW56cjonZTMnLHZhcXJrOidlMycsIGp2cWd1OjM1LG55dnRhOidwcmFncmUnfSwgIA0KCQkJCXthbnpyOidlNCcsdmFxcms6J2U0JywganZxZ3U6ODAsbnl2dGE6J2V2dHVnJyxzYmV6bmdncmU6J3NiZXpuZ0FoenJldnBmJ30sICANCgkJCQl7YW56cjonZTUnLHZhcXJrOidlNScsIGp2cWd1OjgwLG55dnRhOidldnR1Zycsc2Jlem5nZ3JlOidzYmV6bmdBaHpyZXZwZid9LCAgDQoJCQkJe2FuenI6J2U2Jyx2YXFyazonZTYnLCBqdnFndTo4MCxueXZ0YTonZXZ0dWcnLHNiZXpuZ2dyZTonc2Jlem5nQWh6cmV2cGYnfSwgIA0KCQkJCXthbnpyOidlNycsdmFxcms6J2U3JywganZxZ3U6ODAsbnl2dGE6J2V2dHVnJyxzYmV6bmdncmU6J3NiZXpuZ0FoenJldnBmJ30sDQoJCQkJe2FuenI6J2U4Jyx2YXFyazonZTgnLCBqdnFndToxMDAsbnl2dGE6J2V2dHVnJyxzYmV6bmdncmU6J3NiZXpuZ0FoenJldnBmJ30sDQoJCQkJe2FuenI6J2U5Jyx2YXFyazonZTknLCBqdnFndToxMDAsbnl2dGE6J2V2dHVnJyxzYmV6bmdncmU6J3NiZXpuZ0FoenJldnBmJ30sICANCgkJCQl7YW56cjonZTEwJyx2YXFyazonZTEwJywganZxZ3U6NzAsbnl2dGE6J2V2dHVnJyxzYmV6bmdncmU6J3NiZXpuZ0FoenJldnBmJ30sDQoJCQkJe2FuenI6J2UxMScsdmFxcms6J2UxMScsIGp2cWd1OjgwfQ0KCQkJXSwNCgkJCSB2cGJhRnJnOiAic2JhZ05qcmZienIiLA0KICAgICAgICAgICAgdnBiYUZyZzogInNiYWdOanJmYnpyIiwNCiAgICAgICAgICAgIHZxQ2Vyc3ZrOiAidDFfIiwNCiAgICAgICAgICAgIGViamFoem9yZWY6IGdlaHIsDQoJCQllYmpBaHo6MTAsDQoJCQllYmpZdmZnOlsxMCwyMCwzMF0sDQoJCQljbnRyZTogJyNjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nLA0KICAgICAgICAgICAgZmJlZ2FuenI6ICJlMSIsDQogICAgICAgICAgICBmYmVnYmVxcmU6ICJuZnAiLA0KCQkJZnVldmF4R2JTdmc6c255ZnIsDQoJCQluaGdianZxZ3U6IGdlaHIsDQoJCQl1cnZ0dWc6IDI1MCwJCQ0KCQkJd2ZiYUVybnFyZTogeyBlcmNybmd2Z3J6ZiA6IHNueWZyIH0sDQoJCQlpdnJqZXJwYmVxZiA6IGdlaHIsDQoJCQl0ZXZxaXZyajpnZWhyDQoJCX0pOyANCgkJJCgiI2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Iikud2RUZXZxKCJmcmdQYnlDZWJjIiwgImVhIiwge3V2cXJxeXQ6IHNueWZyfSk7DQoJCQ0KCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS53ZFRldnEoJ2ZyZ1RlYmhjVXJucXJlZicsIA0KCQkJeyBoZnJQYnlGY25hRmdseXI6IGdlaHIsIHRlYmhjVXJucXJlZjpbDQoJCQl7ZmduZWdQYnloemFBbnpyOiAnZTEnLCBhaHpvcmVCc1BieWh6YWY6IDIsIGd2Z3lyR3JrZzogJzxyej48cHJhZ3JlPlZHUlo8L3ByYWdyZT48L3J6Pid9DQoJCV0gfSk7DQoJCQ0KCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS53ZFRldnEoJ2FuaVRldnEnLCcjY2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Jyx7cnF2ZzpzbnlmcixucXE6c255ZnIscXJ5OnNueWZyLGl2cmo6c255ZnIsIGZybmVwdTogc255ZnJ9KTsgIA0KCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS53ZFRldnEoJ3N2eWdyZUdiYnlvbmUnLHtmZ2V2YXRFcmZoeWc6IGdlaHIsZnJuZXB1QmFSYWdyZSA6IHNueWZyLCBxcnNuaHlnRnJuZXB1OiAncGEnLCB2dGFiZXJQbmZyOiBzbnlmcn0pOyAgDQoJCQ0KICAgIH0pOw0KCQkJCQkNCgkkKCBxYnBoenJhZyApLmVybnFsKHNoYXBndmJhKCkgew0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xbmdyX2ZnbmVnJykucW5ncmN2cHhyZSgNCgkJCXsNCgkJCQlzYmV6bmc6ICdsbGxsLXp6LXFxJywNCgkJCQlnYnFubE9nYTogInl2YXhycSINCgkJCX0NCgkJKTsJCQ0KCQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcW5ncl9yYXEnKS5xbmdyY3ZweHJlKA0KCQkJew0KCQkJCXNiZXpuZzogJ2xsbGwtenotcXEnLA0KCQkJCWdicW5sT2dhOiAieXZheHJxIg0KCQkJfQ0KCQkpOwkJCQkJCQ0KCX0pOw0KCQ0KCXNoYXBndmJhIGZybmVwdV88P2N1YyBycHViICR6cmd1YnF2cSA/Pigpew0KCQlxbmdyX2ZnbmVnID0gJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcW5ncl9mZ25lZycpLmlueSgpOw0KCQlxbmdyX3JhcSA9ICQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FuZ3JfcmFxJykuaW55KCk7ICANCgkgIA0KCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4iKS53ZFRldnEoJ2ZyZ1RldnFDbmVueicsIA0KCQkJew0KCQkJCWNiZmdRbmduOiB7DQoJCQkJCSc8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfZ2J4cmFfYW56cigpID8+JzogJzw/Y3VjIHJwdWIgJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc191bmZ1KCkgPz4nDQoJCQkJCSAscW5ncl9mZ25lZzpxbmdyX2ZnbmVnDQoJCQkJCSAscW5ncl9yYXE6cW5ncl9yYXENCgkJCQl9IA0KCQkJDQoJCQl9DQoJCSk7DQogICAgICAgICQoJyNnbm95cl88P2N1YyBycHViICR6cmd1YnF2cSA/PicpLmdldnR0cmUoICdlcnlibnFUZXZxJyApOw0KCX0NCgkNCglzaGFwZ3ZiYSBjZXZhZ188P2N1YyBycHViICR6cmd1YnF2cSA/PihzYmV6bmcpew0KICAgICAgcW5ncl9mZ25lZyA9ICQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FuZ3JfZmduZWcnKS5pbnkoKTsNCiAgICAgIHFuZ3JfcmFxID0gJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcW5ncl9yYXEnKS5pbnkoKTsgIA0KICAgICAgaW5lIHFuZ25fZnJhcT17DQogICAgICAgICAnPD9jdWMgcnB1YiAkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX2dieHJhX2FuenIoKSA/Pic6ICc8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfdW5mdSgpID8+Jw0KICAgICAgICAgLHFuZ3JfZmduZWc6cW5ncl9mZ25lZw0KICAgICAgICAgLHFuZ3JfcmFxOnFuZ3JfcmFxDQogICAgICAgICAsc2Jlem5nOnNiZXpuZw0KICAgICAgICAgLGNldmFnOjENCiAgICAgIH07IA0KICAgICAgJC5ud25rKHsNCiAgICAgICAgIGdsY3I6ICJDQkZHIiwNCiAgICAgICAgIGhleTpvbmZyaGV5ICsgJzw/Y3VjIHJwdWIgJHB5bmZmX2hldiA/Pi95Ym5xcW5nbicsDQogICAgICAgICBxbmduOiBxbmduX2ZyYXEsDQogICAgICAgICBxbmduR2xjciA6ICd3ZmJhJywNCiAgICAgICAgIHBiemN5cmdyOiBzaGFwZ3ZiYSgpew0KICAgICAgICAgfSwNCiAgICAgICAgIGZocHByZmY6IHNoYXBndmJhKHpmdCl7DQogICAgICAgICAgICB2cyAoIXpmdC5pbnl2cSl7ICANCiAgICAgICAgICAgICAgIGZ1YmpfcmVlYmUoJ2Z1YmonLCdyZWViZScsemZ0LnFyZik7DQogICAgICAgICAgICAgICBlcmdoZWEgc255ZnI7DQogICAgICAgICAgICB9cnlmcnsNCiAgICAgICAgICAgICAgIHFiamF5Ym5xX3N2eXIoJzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Jyx6ZnQua3N2eXIsemZ0LmFuem5zdnlyLCc8P2N1YyBycHViICRndXZmLT5mcnBoZXZnbC0+dHJnX3BmZXNfZ2J4cmFfYW56cigpID8+JywnPD9jdWMgcnB1YiAkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX3VuZnUoKSA/PicpOyANCiAgICAgICAgICAgICAgIGVyZ2hlYSBzbnlmcjsgDQogICAgICAgICAgICB9IA0KICAgICAgICAgfQ0KICAgICAgfSkgOyAgIA0KCX0JCQ0KPC9mcGV2Y2c+";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	$(function () {
+        "use strict";
+        $("#table_<?php echo $methodid ?>").jqGrid({
+			url: baseurl+'<?php echo $class_uri ?>/loaddata',
+			mtype : "post",
+			postData:{'q':'1','date_start':'<?php echo date("Y-m-d", strtotime( date( "Y-m-d", strtotime( date("Y-m-d") ) ) . "-1 month" ) ) ?>','date_end':'<?php echo date("Y-m-d") ?>','<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>'},
+			datatype: "json",
+			colNames:['KODE','NAMA', 'SAT', 'SALDO AWAL', 'PEMASUKAN', 'PENGELUARAN', 'PENYESUAIAN', 'SALDO AKHIR', 'STOCK OPNAME', 'SELISIH', 'KETERANGAN'],
+			colModel:[
+				{name:'r1',index:'r1', width:90},
+				{name:'r2',index:'r2', width:200},
+				{name:'r3',index:'r3', width:35,align:'center'},  
+				{name:'r4',index:'r4', width:80,align:'right',formatter:'formatNumerics'},  
+				{name:'r5',index:'r5', width:80,align:'right',formatter:'formatNumerics'},  
+				{name:'r6',index:'r6', width:80,align:'right',formatter:'formatNumerics'},  
+				{name:'r7',index:'r7', width:80,align:'right',formatter:'formatNumerics'},
+				{name:'r8',index:'r8', width:100,align:'right',formatter:'formatNumerics'},
+				{name:'r9',index:'r9', width:100,align:'right',formatter:'formatNumerics'},  
+				{name:'r10',index:'r10', width:70,align:'right',formatter:'formatNumerics'},
+				{name:'r11',index:'r11', width:80}
+			],
+			 iconSet: "fontAwesome",
+            iconSet: "fontAwesome",
+            idPrefix: "g1_",
+            rownumbers: true,
+			rowNum:10,
+			rowList:[10,20,30],
+			pager: '#ptable_<?php echo $methodid ?>',
+            sortname: "r1",
+            sortorder: "asc",
+			shrinkToFit:false,
+			autowidth: true,
+			height: 250,		
+			jsonReader: { repeatitems : false },
+			viewrecords : true,
+			gridview:true
+		}); 
+		$("#table_<?php echo $methodid ?>").jqGrid("setColProp", "rn", {hidedlg: false});
+		
+		$("#table_<?php echo $methodid ?>").jqGrid('setGroupHeaders', 
+			{ useColSpanStyle: true, groupHeaders:[
+			{startColumnName: 'r1', numberOfColumns: 2, titleText: '<em><center>ITEM</center></em>'}
+		] });
+		
+		$("#table_<?php echo $methodid ?>").jqGrid('navGrid','#ptable_<?php echo $methodid ?>',{edit:false,add:false,del:false,view:false, search: false});  
+		$("#table_<?php echo $methodid ?>").jqGrid('filterToolbar',{stringResult: true,searchOnEnter : false, defaultSearch: 'cn', ignoreCase: false});  
+		
+    });
+					
+	$( document ).ready(function() {
+		$('#form_<?php echo $methodid ?>_date_start').datepicker(
+			{
+				format: 'yyyy-mm-dd',
+				todayBtn: "linked"
+			}
+		);		
+		
+		$('#form_<?php echo $methodid ?>_date_end').datepicker(
+			{
+				format: 'yyyy-mm-dd',
+				todayBtn: "linked"
+			}
+		);						
+	});
+	
+	function search_<?php echo $methodid ?>(){
+		date_start = $('#form_<?php echo $methodid ?>_date_start').val();
+		date_end = $('#form_<?php echo $methodid ?>_date_end').val();  
+	  
+		$("#table_<?php echo $methodid ?>").jqGrid('setGridParam', 
+			{
+				postData: {
+					'<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>'
+					 ,date_start:date_start
+					 ,date_end:date_end
+				} 
+			
+			}
+		);
+        $('#table_<?php echo $methodid ?>').trigger( 'reloadGrid' );
+	}
+	
+	function print_<?php echo $methodid ?>(format){
+      date_start = $('#form_<?php echo $methodid ?>_date_start').val();
+      date_end = $('#form_<?php echo $methodid ?>_date_end').val();  
+      var data_send={
+         '<?php echo $this->security->get_csrf_token_name() ?>': '<?php echo $this->security->get_csrf_hash() ?>'
+         ,date_start:date_start
+         ,date_end:date_end
+         ,format:format
+         ,print:1
+      }; 
+      $.ajax({
+         type: "POST",
+         url:baseurl + '<?php echo $class_uri ?>/loaddata',
+         data: data_send,
+         dataType : 'json',
+         complete: function(){
+         },
+         success: function(msg){
+            if (!msg.valid){  
+               show_error('show','error',msg.des);
+               return false;
+            }else{
+               download_file('<?php echo $methodid ?>',msg.xfile,msg.namafile,'<?php echo $this->security->get_csrf_token_name() ?>','<?php echo $this->security->get_csrf_hash() ?>'); 
+               return false; 
+            } 
+         }
+      }) ;   
+	}		
+</script>

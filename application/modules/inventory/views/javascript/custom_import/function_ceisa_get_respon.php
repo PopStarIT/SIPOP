@@ -1,6 +1,59 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglzaGFwZ3ZiYSBhbmlfb2hnZ2JhXzw/Y3VjIHJwdWIgJHNoYXBndmJhID8+KCl7DQoJCWluZSB2cSA9IHdEaHJlbCgiI2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Iikud2RUZXZxKCd0cmdUZXZxQ25lbnonLCdmcnllYmonKTsNCgkJdnMgKHZxKSB7IA0KCQkJaW5lIGViaiA9IHdEaHJlbCgiI2dub3lyXzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+Iikud2RUZXZxKCd0cmdFYmpRbmduJyx2cSk7ICANCgkJCWZqbnkoew0KCQkJCWd2Z3lyOiAiVHJnIEVydHZmZ3JlIEFiID8iLA0KCQkJCWdsY3I6ICJkaHJmZ3ZiYSIsDQoJCQkJcW5hdHJlWmJxcjogZ2VociwNCgkJCQlmdWJqUG5hcHJ5T2hnZ2JhOiAhMCwNCgkJCQlwYmFzdmV6T2hnZ2JhUHluZmY6ICJvZ2Egb2dhLXFuYXRyZSB6LTEiLA0KCQkJCXBuYXByeU9oZ2diYVB5bmZmOiAib2dhIG9nYS1mcnBiYXFuZWwgei0xIiwNCgkJCQlwYmFzdmV6T2hnZ2JhR3JrZzogIlBiYXN2ZXoiLA0KCQkJCXBuYXByeU9oZ2diYUdya2c6ICJQbmFwcnkiLA0KCQkJCW9ucHhxZWJjOiBnZWhyLA0KCQkJCW55eWJqQmhnZnZxclB5dnB4IDogc255ZnIsDQoJCQl9KS5ndXJhKChlcmZoeWcpID0+IHsNCgkJCQl2cyAoZXJmaHlnLmlueWhyKSB7DQoJCQkJCWNudHJfeWJucXZhdCgiZnViaiIsJ1RyZyBFcnR2ZmdyZSBBYiA8P2N1YyBycHViICRjbnRyX2d2Z3lyID8+JywnQ3lybmZyIEpudmcuLi4nKTsNCgkJCQkJJC5ud25rKHsNCgkJCQkJCWhleTogb25mcmhleSsnPD9jdWMgcnB1YiAkcHluZmZfaGV2ID8+L3RyZ19lcnR2ZmdyZV9hYicsCQkJCQkJCQkNCgkJCQkJCXFuZ246IHsnPD9jdWMgcnB1YiAkZ3V2Zi0+ZnJwaGV2Z2wtPnRyZ19wZmVzX2dieHJhX2FuenIoKSA/Pic6Jzw/Y3VjIHJwdWIgJGd1dmYtPmZycGhldmdsLT50cmdfcGZlc191bmZ1KCkgPz4nDQoJCQkJCQksZ2NvX3VybnFyZV92cTpjbmVmclZhZyhlYmouZTMuZXJjeW5wcigvLC90LCAnJykpfSwNCgkJCQkJCXFuZ25HbGNyOiAnd2ZiYScsDQoJCQkJCQl6cmd1YnE6ICdjYmZnJywNCgkJCQkJCWZocHByZmY6IHNoYXBndmJhKHFuZ24pew0KCQkJCQkJCWNudHJfeWJucXZhdCgidXZxciIpOw0KCQkJCQkJCXB1cnB4X2Zob3p2ZyA9IDA7DQoJCQkJCQkJdnMocW5nbi5pbnl2cSl7DQoJCQkJCQkJCWZ1YmpfZmhwcHJmZigiZnViaiIsJ1RyZyBFcnR2ZmdyZSBBYiA8P2N1YyBycHViICRjbnRyX2d2Z3lyID8+JyxxbmduLnpyZmZudHIpOwkJCQ0KCQkJCQkJCQkkKCcjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS5RbmduR25veXIoKS5xZW5qKCk7DQoJCQkJCQkJfSByeWZyIHsNCgkJCQkJCQkJZnVial9yZWViZSgiZnViaiIsJ1JlZWJlJyxxbmduLnpyZmZudHIpOw0KCQkJCQkJCX0NCgkJCQkJCX0sDQoJCQkJCQlyZWViZTogc2hhcGd2YmEoa3VlLHJlZWJlKXsNCgkJCQkJCQlmdWJqX3JlZWJlKCJmdWJqIixrdWUuZmduZ2hmLmdiRmdldmF0KCkgKyAnICcgKyBrdWUuZmduZ2hmR3JrZywnQ3lybmZyIGdlbCBudG52YScpOw0KCQkJCQkJCXB1cnB4X2Zob3p2ZyA9IDA7DQoJCQkJCQl9DQoJCQkJCX0pOw0KCQkJCX0gcnlmciB2cyAoZXJmaHlnLnF2Znp2ZmYgPT09IGZqbnkuUXZmenZmZkVybmZiYS5wbmFwcnkpIHsNCgkJCQkJZmpueS5weWJmclpicW55KCk7CQ0KCQkJCX0NCgkJCX0pOw0KCQl9IHJ5ZnIgew0KCQkJZnVial9yZWViZSgiZnViaiIsJ1JlZWJlJywnQ3lybmZyIGZyeXJwZyBlYmonKTsNCgkJfQ0KCX0NCjwvZnBldmNnPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		var id = jQuery("#table_<?php echo $methodid ?>").jqGrid('getGridParam','selrow');
+		if (id) { 
+			var row = jQuery("#table_<?php echo $methodid ?>").jqGrid('getRowData',id); 
+			var form_data = {username:$("#username_<?php echo $methodid ?>").val(), password:$("#password_<?php echo $methodid ?>").val(),'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>'}
+			page_loading("show",'Login Ceisa <?php echo $page_title ?>','Please Wait...');
+			$.ajax({
+				url : baseurl+'<?php echo $class_uri ?>/login_ceisa',
+				type : 'POST',
+				dataType: 'json',
+				data : form_data,
+				success: function(msg){
+					page_loading("hide");
+					if (msg.sts == '00'){
+						page_loading("hide");
+						page_loading("show",'Get Respon Status <?php echo $page_title ?>','Please Wait...');
+						$.ajax({
+							url: baseurl+'<?php echo $class_uri ?>/get_respon_ceisa_new',								
+							data: {'<?php echo $this->security->get_csrf_token_name() ?>':'<?php echo $this->security->get_csrf_hash() ?>'
+							,bc_in_header_id:parseInt(row.r1.replace(/,/g, '')),car:(row.r5.replace(/,/g, ''))},
+							dataType: 'json',
+							method: 'post',
+							success: function(msg){
+								page_loading("hide");
+								if (msg.sts == '00'){
+									$("#table_<?php echo $methodid ?>").trigger('reloadGrid');
+									show_success("show",msg.status +" ! " + '<br>' +" Keterangan : " + msg.message," Status : " + msg.dataStatus );
+								
+								} else if ( msg.sts != '00' ) {
+								
+									show_error("show",msg.status + ' ' + msg.dataStatus,'Get Respon <?php echo $page_title ?>');
+								}
+							},
+							error: function(msg,error){
+								page_loading("hide");
+								show_error("show",msg.status + ' ' + msg.message, 'Please try again');
+								check_submit = 0;
+							}
+						});
+					
+					} else if ( msg.sts != '00' ) {
+						page_loading("hide");
+						show_error("show",msg.status + ' ' + msg.message,$("#username_<?php echo $methodid ?>").val());
+					}
+				},
+				error: function(){
+
+				}
+			
+			}); 
+			
+		} else {
+			show_error("show",'Error','Please select row');
+		}
+	}
+
+	
+</script>

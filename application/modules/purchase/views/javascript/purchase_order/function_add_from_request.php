@@ -1,6 +1,51 @@
-<?php
-// Encrypted By BricksApp PHP  
-// Author : Nizar Rahmat 
-$encoded = "Pz48ZnBldmNnIGdsY3I9Imdya2cvd25pbmZwZXZjZyI+ICANCglzaGFwZ3ZiYSBhbmlfb2hnZ2JhXzw/Y3VjIHJwdWIgJHNoYXBndmJhID8+KCl7DQoJCWFyal9jaGVwdW5mcl9iZXFyZSA9IDE7DQoJCWNoZXB1bmZyX2JlcXJlX3ZxID0gMDsNCgkJY2hlcHVuZnJfZ2xjcl92cSA9IDI7DQoJCWNoZXB1bmZyX2JlcXJlX2d1dmZfenJ6YiA9IDA7DQoJCWNoZXB1bmZyX2JlcXJlX3licHhfcW5nbiA9IDA7DQoJCWNoZXB1bmZyX2JlcXJlX2JjcmFfc2JleiA9IDE7DQoJCQ0KCQkkKCcuc2Jlel9ndmd5cl88P2N1YyBycHViICR6cmd1YnF2cSA/PicpLnVnenkoJ0FyaiA8P2N1YyBycHViICRjbnRyX2d2Z3lyID8+Jyk7DQoJCQ0KCQljbnRyX3libnF2YXQoImZ1YmoiLCdBcmogPD9jdWMgcnB1YiAkY250cl9ndmd5ciA/PicsJ0N5cm5mciBKbnZnLi4uJyk7DQoJCQ0KCQkkKCIjZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9xcmdudnkiKS5lcnpiaXJOZ2dlKCJxbmduLWdidHR5ciIpOw0KCQkkKCIjZ25vXzw/Y3VjIHJwdWIgJHpyZ3VicXZxOyA/Pl9xcmdudnkiKS5ucXFQeW5mZiggImdub19xdmZub3lycSIpOw0KCQkNCgkJJCgnI2NuYXJ5X3BiYWdyYWdfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS51dnFyKCk7DQoJCSQoJyNjbmFyeV9wYmFncmFnX3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz4nKS5mdWJqKCk7DQoJCQ0KCQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY2hlcHVuZnJfYmVxcmVfdnEnKS5pbnkoJycpOw0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9jaGVwdW5mcl9nbGNyX3ZxJykuaW55KGNoZXB1bmZyX2dsY3JfdnEpOw0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9ndXZmX3pyemInKS5pbnkoY2hlcHVuZnJfYmVxcmVfZ3V2Zl96cnpiKTsNCgkJdHJnYXJrZ2dlbmFmYWIoMiwgJ3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY2hlcHVuZnJfYmVxcmVfYWInKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fY2hlcHVuZnJfYmVxcmVfcW5ncicpLmlueSgnPD9jdWMgcnB1YiBxbmdyKCdMLXotcScpID8+Jyk7DQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X2NoZXB1bmZyX2JlcXJlX3pyemInKS5pbnkoJycpOw0KCQkNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X2NoZXB1bmZyX2JlcXJlX3ZxJykuaW55KCcnKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X2NoZXB1bmZyX2JlcXJlX3FyZ252eV92cScpLmlueSgnJyk7DQoJCSQoJyNzYmV6Xzw/Y3VjIHJwdWIgJHpyZ3VicXZxID8+X3FyZ252eV9kaG5hZ3ZnbF9iZXFyZXJxJykuaW55KDApOw0KCQkkKCcjc2Jlel88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9xcmdudnlfcGJhaXJlZnZiYScpLmlueSgxKTsNCgkJJCgnI3NiZXpfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X2hhdmdfY2V2cHInKS5pbnkoMCk7DQoJCQkJDQoJCSQoJy5vaGdnYmFfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X3JxdmcnKS51dnFyKCk7DQoJCSQoJy5vaGdnYmFfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5X2FyaicpLmZ1YmooKTsNCgkJDQoJCSQoJy5jbmFyeV88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9jbmFyeV9xcmdudnknKS51dnFyKCk7DQoJCSQoJy5jbmFyeV88P2N1YyBycHViICR6cmd1YnF2cSA/Pl9jbmFyeV9jaGVwdW5mcl9lcmRocmZnJykuZnViaigpOw0KCQkkKCIjZ25veXJfPD9jdWMgcnB1YiAkenJndWJxdnEgPz5fcXJnbnZ5IikuZ2V2dHRyZSgnZXJ5Ym5xVGV2cScpOw0KCQkNCgkJLy8gcHVuYXRyX3puZ192Z3J6KC0xKTsNCgkJDQoJCWZyZ0d2enJiaGcoc2hhcGd2YmEoKXsgDQoJCQljaGVwdW5mcl9iZXFyZV90cmdfY2hlcHVuZnJfcW5nbigpOw0KCQkJJCgnLmdub19mcGVieXlvbmUnKS50cmdBdnByRnBlYnl5KCkuZXJmdm1yKCk7IA0KCQl9LCAxMDApOw0KCX0NCjwvZnBldmNnPg==";
-eval(simple_decrypt($encoded, __FILE__));
-?>
+<script type="text/javascript">  
+	function nav_button_<?php echo $function ?>(){
+		new_purchase_order = 1;
+		purchase_order_id = 0;
+		purchase_type_id = 2;
+		purchase_order_this_memo = 0;
+		purchase_order_lock_data = 0;
+		purchase_order_open_form = 1;
+		
+		$('.form_title_<?php echo $methodid ?>').html('New <?php echo $page_title ?>');
+		
+		page_loading("show",'New <?php echo $page_title ?>','Please Wait...');
+		
+		$("#tab_<?php echo $methodid; ?>_detail").removeAttr("data-toggle");
+		$("#tab_<?php echo $methodid; ?>_detail").addClass( "tab_disabled");
+		
+		$('#panel_content_<?php echo $methodid ?>').hide();
+		$('#panel_content_form_<?php echo $methodid ?>').show();
+		
+		
+		$('#form_<?php echo $methodid ?>_purchase_order_id').val('');
+		$('#form_<?php echo $methodid ?>_purchase_type_id').val(purchase_type_id);
+		$('#form_<?php echo $methodid ?>_this_memo').val(purchase_order_this_memo);
+		getnexttransno(2, 'form_<?php echo $methodid ?>_purchase_order_no');
+		$('#form_<?php echo $methodid ?>_purchase_order_date').val('<?php echo date('Y-m-d') ?>');
+		$('#form_<?php echo $methodid ?>_purchase_order_memo').val('');
+		
+		$('#form_<?php echo $methodid ?>_detail_purchase_order_id').val('');
+		$('#form_<?php echo $methodid ?>_detail_purchase_order_detail_id').val('');
+		$('#form_<?php echo $methodid ?>_detail_quantity_ordered').val(0);
+		$('#form_<?php echo $methodid ?>_detail_conversion').val(1);
+		$('#form_<?php echo $methodid ?>_detail_unit_price').val(0);
+				
+		$('.button_<?php echo $methodid ?>_detail_edit').hide();
+		$('.button_<?php echo $methodid ?>_detail_new').show();
+		
+		$('.panel_<?php echo $methodid ?>_panel_detail').hide();
+		$('.panel_<?php echo $methodid ?>_form_proforma').hide();
+		$('.panel_<?php echo $methodid ?>_panel_header').show();
+		$('.panel_<?php echo $methodid ?>_panel_purchase_request').show();
+		$('.panel_<?php echo $methodid ?>_proforma_invoice').hide();
+		$("#table_<?php echo $methodid ?>_detail").trigger('reloadGrid');
+		
+		// change_mat_item(-1);
+		
+		setTimeout(function(){ 
+			purchase_order_get_purchase_data();
+			$('.tab_scrollbar').getNiceScroll().resize(); 
+		}, 100);
+	}
+</script>
